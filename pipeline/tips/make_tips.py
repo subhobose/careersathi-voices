@@ -15,6 +15,8 @@ Kinds
           fields: step ("STEP 1"), title, prompt, reply
   card  : one result card (bad/good/plain) with a title
           fields: step, title, card {style, label, text}, note
+  versus: drama/conspiracy format, two stacked boxes
+          fields: step, title, known {label, items[]}, rumour {label, items[]}
   steps : short numbered checklist
           fields: step, title, items [..]
   cta   : 1-2 s close, fields: big, sub
@@ -156,7 +158,9 @@ def render_slide(s, lt, dur):
         fb = font(XBOLD, int(124 * punch))
         y = centered(d, wrap(d, s["big"], fb, X1 - X0), fb, y, ACCENT, gap=1.1) + 60
         if s.get("card"):
-            card(d, s["card"], y, 1.0, strike=(lt - 0.6) / 0.6)
+            b = card(d, s["card"], y, 1.0, strike=(lt - 0.6) / 0.6 if s.get("strike", True) else 0)
+            if s.get("note"):
+                d.text((X0, b + 24), s["note"], font=font(SEMI, 38), fill=MUTED)
     elif k == "chat":
         y = header(d, s.get("step"), s.get("title"), lt)
         fp = font(MONO, 40)
@@ -191,7 +195,28 @@ def render_slide(s, lt, dur):
         y = header(d, s.get("step"), s.get("title"), lt)
         b = card(d, s["card"], y, (lt - 0.05) / 0.35)
         if s.get("note"):
-            d.text((X0, b + 30), s["note"], font=font(SEMI, 40), fill=MUTED)
+            for j, ln in enumerate(wrap(d, s["note"], font(SEMI, 40), X1 - X0)):
+                d.text((X0, b + 30 + j * 52), ln, font=font(SEMI, 40), fill=MUTED)
+    elif k == "versus":
+        # drama format: "what we know" vs "what's rumoured", side by side rows
+        y = header(d, s.get("step"), s.get("title"), lt)
+        fl, fi = font(BOLD, 40), font(SEMI, 46)
+        for col_i, (blk, col) in enumerate([(s["known"], GREEN), (s["rumour"], ACCENT)]):
+            a = ease((lt - col_i * min(1.2, dur * 0.35)) / 0.35)
+            if a <= 0:
+                continue
+            lines = [wrap(d, it, fi, X1 - X0 - 110) for it in blk["items"]]
+            h = 100 + sum(len(l) * 58 + 18 for l in lines) + 20
+            yy0 = y + int((1 - a) * 50)
+            d.rounded_rectangle([X0, yy0, X1, yy0 + h], radius=30, fill=PANEL, outline=col, width=5)
+            d.text((X0 + 36, yy0 + 30), blk["label"].upper(), font=fl, fill=col)
+            yy = yy0 + 96
+            for l in lines:
+                d.ellipse([X0 + 40, yy + 18, X0 + 56, yy + 34], fill=col)
+                for ln in l:
+                    d.text((X0 + 80, yy), ln, font=fi, fill=WHITE); yy += 58
+                yy += 18
+            y = yy0 + h + 36
     elif k == "steps":
         y = header(d, s.get("step"), s.get("title"), lt)
         fi = font(BOLD, 58)

@@ -73,6 +73,38 @@ Max 3 steps. If it needs more, split into two Shorts.
 - Salary negotiation reply when HR asks for your expected CTC
 - 3 VS Code shortcuts that save an hour a week
 
+## Drama and "is it true?" Shorts (added 2026-12-02)
+A second format next to tips: an AI story people already argue about, settled with sources, ending in something the viewer can do. It works because it opens a question everyone has an opinion on ("is my phone listening?") and closes it with a twist.
+
+Rules (non-negotiable):
+- Every claim traces to a primary or reputable source read the same day (regulator press release, court filing, major outlet). Put the source and date on screen ("FTC, May 2026").
+- Show **what we know vs what's rumoured** on its own slide (`versus` kind). Never present an unproven theory as fact.
+- Allegations stay allegations: "Apple says", "OpenAI denies". No accusations about a named person or company beyond what the source states.
+- No "they don't want you to know", no fake urgency, no AI-faked screenshots or voices of real people.
+- End with a step the viewer can take (check a setting, a habit) or a clear takeaway. That keeps it in our niche.
+- YouTube ad-friendliness: debunking misinformation for education can keep full ads; content whose only purpose is to shock gets none; misleading titles and thumbnails count (YouTube advertiser-friendly guidelines, read 2026-12-02 via summary).
+
+Structure (25-30 s):
+1. **Hook (2-3 s)**: the belief or the claim, on screen at frame 0. "They said their AI could hear you." Show the claim as a red card.
+2. **The setup (4-5 s)**: who, when, what was claimed. Name and year on screen.
+3. **The twist (4-5 s)**: "Then the FTC checked." Close the first question and open the next in one line (re-hook).
+4. **Fact vs rumour (4-5 s)**: green box = confirmed with source, amber box = not proven.
+5. **Do this now (4-5 s)**: one practical step.
+6. **Close (2 s)**: "Send this to the friend who..." (sends are Instagram's strongest signal). End right after the payoff; one extra second costs retention (Jenny Hoyos).
+
+Hook lines that fit:
+- "They said X. The FTC says it never happened."
+- "Everyone's arguing about X. Here's what's actually proven."
+- "This sounds like a conspiracy theory. Part of it is true."
+- "Is X true? Yes, no, and it's weirder than that."
+
+Storytelling notes (Jenny Hoyos via creatorscience.com; overseeros.com; clutch.co): set an expectation then twist it; every beat changes the situation ("but... therefore..."); open in the middle of the story, no warm-up; aim for 90%+ retention on a Short and design for the rewatch.
+
+Story bank (checked 2026-12-02):
+- Phone listening for ads: CMG's "Active Listening" pitch (404 Media, Dec 2023); FTC says it never used voice data and was resold data-broker email lists; CMG $880K, MindSift and 1010 Digital Works $25K each; orders final Aug 27, 2026 (ftc.gov). Made 2026-12-02.
+- "Dead internet theory": Thales/Imperva 2026 Bad Bot Report says automated traffic was 53% of web traffic in 2025, bad bots 40%. It measures traffic, not posts or accounts, so say "more than half of web traffic is bots", not "most people online are bots".
+- Apple vs OpenAI trade secrets: Apple sued July 10, 2026 (allegations about recruiting and a kept laptop); OpenAI denies and says Apple hasn't shown anything was stolen (Aug 31 filing); judge allowed expedited discovery (Oct). Still pending; keep every line as "Apple says" / "OpenAI says".
+
 ## Pre-publish checklist
 - [ ] Hook text readable at frame 0, muted.
 - [ ] Payoff on screen before 70% of the runtime.
@@ -82,6 +114,6 @@ Max 3 steps. If it needs more, split into two Shorts.
 - [ ] Caption has the copyable prompt.
 
 ## How to make one
-`python3 -I pipeline/tips/make_tips.py spec.json out.mp4 workdir` (Kokoro model in /tmp/kokoro/; see `pipeline/tips/example-resume-bullets.json` for the spec format and slide kinds: hook, chat, card, steps, cta).
+`python3 -I pipeline/tips/make_tips.py spec.json out.mp4 workdir` (Kokoro model in /tmp/kokoro/; see `pipeline/tips/example-resume-bullets.json` for the spec format and slide kinds: hook, chat, card, versus, steps, cta; drama example: `pipeline/tips/example-phone-listening.json`).
 
 Sources: vidiq.com (Shorts hooks, Shorts algorithm, Jeff Su channel stats), opus.pro (hook formulas), socialmediaexaminer.com (hooks and curiosity loops), overseeros.com (Shorts hooks study), 1of10.com (Shorts analytics benchmarks), bytecap.io (retention benchmarks), buffer.com (Instagram algorithm), dev.to (40 viral AI reels), fluxnote.io (India Shorts strategy). All read 2026-12-02. Creator-reported benchmarks, not YouTube or Instagram figures.
