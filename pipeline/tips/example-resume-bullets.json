@@ -1,0 +1,25 @@
+{
+  "title": "Stop writing resume bullets like this (1 AI prompt fix)",
+  "slides": [
+    {"kind": "hook", "top": "Recruiters skim past this",
+     "big": "Stop writing your resume like this",
+     "card": {"style": "bad", "label": "Your bullet", "text": "Responsible for working on backend APIs."},
+     "lines": [[0.92, "Stop writing your resume like this."]], "min": 2.6},
+    {"kind": "chat", "step": "STEP 1", "title": "Paste this prompt",
+     "prompt": "Rewrite my resume bullet as: action verb + what I built + a number that shows impact. If a number is missing, ask me for it. Bullet:",
+     "lines": [[0.93, "Paste this prompt into ChatGPT, Claude or Gemini."], [0.95, "Then add one of your bullets."]], "min": 5.0},
+    {"kind": "chat", "step": "STEP 2", "title": "Give it real numbers",
+     "prompt": "Responsible for working on backend APIs.",
+     "reply": "How many APIs? How many requests a day? Did anything get faster?",
+     "lines": [[0.93, "It'll ask for the numbers you left out."], [0.95, "How many users? How much faster?"]], "min": 4.6},
+    {"kind": "card", "step": "RESULT", "title": "Now it reads like this",
+     "card": {"style": "good", "label": "New bullet", "text": "Built 6 REST APIs in Node.js serving 20K requests a day; cut response time 40% with Redis caching."},
+     "note": "Example numbers. Use your own.",
+     "lines": [[0.95, "Now your bullet shows what you built, and the impact."]], "min": 4.2},
+    {"kind": "steps", "step": "STEP 3", "title": "Do this tonight",
+     "items": ["Fix your top 3 bullets", "Use only real numbers", "Ask a senior to check it"],
+     "lines": [[0.93, "Do this for your top three bullets."], [0.95, "And never make up a number."]], "min": 3.4},
+    {"kind": "cta", "big": "Save this.", "sub": "Follow CareerSaathi for AI tips you can use today",
+     "lines": [[0.95, "Save this, and fix your resume tonight."]]}
+  ]
+}
