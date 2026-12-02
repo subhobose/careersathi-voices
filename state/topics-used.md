@@ -2,3 +2,4 @@
 - 2026-12-02: OpenAI vs ANI in the Delhi High Court, Indian copyright and AI trained abroad (India x AI explainer)
 - 2026-12-02: Anthropic delays its next Claude model to January for safety (AI news in 30 seconds)
 - 2026-12-02: Resume bullet fixer prompt (tips format, first one)
+- 2026-12-02 drama: phone listening / CMG Active Listening FTC settlement (drafts)
