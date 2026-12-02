@@ -1,0 +1,2 @@
+date_opened,ticker,type,strike,expiry,contracts,entry_premium,cost_usd,rationale,date_closed,exit_premium,proceeds_usd,pnl_usd,status
+2026-12-01,NVDA,call,170,2026-12-04,1,0.925,92.50,"Momentum: NVDA +4% to ~$159 on Huang testimony easing chip-curb fears, 2nd week of AI relief rally after worst Nov since 2008. Premium = mid of 0.91/0.94 (MarketXLS/QuoteMedia, 15-min delayed, ~11:00 ET). QQQ $667.28 at entry. Exit by Dec 3 per day-before-expiry rule.",,,,,open

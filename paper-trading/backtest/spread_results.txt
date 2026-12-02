@@ -1,0 +1,8 @@
+spread +50/-50 momentum: trades 11, P&L $-623 (-73.4%), win 9%, median -82%, worst drawdown $-623, lost>=90% 36%
+spread +50/-50 mean_reversion: trades 13, P&L $-908 (-88.1%), win 0%, median -94%, worst drawdown $-908, lost>=90% 62%
+spread +50/-50 always_calls: trades 14, P&L $-339 (-29.3%), win 29%, median -64%, worst drawdown $-339, lost>=90% 36%
+spread +50/-50 random: mean $-657, 90% of runs $-1096 to $-257
+spread +100/-50 momentum: trades 11, P&L $-623 (-73.4%), win 9%, median -82%, worst drawdown $-623, lost>=90% 36%
+spread +100/-50 mean_reversion: trades 13, P&L $-908 (-88.1%), win 0%, median -94%, worst drawdown $-908, lost>=90% 62%
+spread +100/-50 always_calls: trades 14, P&L $-317 (-27.4%), win 29%, median -64%, worst drawdown $-324, lost>=90% 36%
+spread +100/-50 random: mean $-661, 90% of runs $-1096 to $-264
