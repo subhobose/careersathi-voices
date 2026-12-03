@@ -1,23 +1,23 @@
 {
- "title": "An ad company said it could hear you through your phone",
+ "title": "Is your phone listening? The FTC checked.",
  "slides": [
   {
    "kind": "hook",
-   "top": "Is your phone listening?",
-   "big": "They said their AI could hear you",
+   "big": "Is your phone listening?",
    "card": {
     "style": "bad",
-    "label": "What they claimed",
-    "text": "Their AI listens to what you say near your devices, then targets ads."
+    "label": "An ad company's claim",
+    "text": "Our AI hears what you say near your phone."
    },
    "strike": false,
+   "card_at": 0.9,
    "lines": [
     [
      0.92,
-     "An ad company said its AI could hear you through your phone."
+     "An ad company said its AI could hear you."
     ]
    ],
-   "min": 3.2
+   "min": 2.8
   },
   {
    "kind": "card",
@@ -25,20 +25,20 @@
    "title": "Cox Media Group, 2023",
    "card": {
     "style": "plain",
-    "label": "\"Active Listening\"",
-    "text": "Sold to advertisers as AI that picks up conversations near smart devices."
+    "label": "Active Listening",
+    "text": "Sold to advertisers as AI that hears conversations."
    },
    "lines": [
     [
      0.93,
-     "In 2023, Cox Media Group pitched it as Active Listening."
+     "In 2023, Cox Media Group pitched Active Listening."
     ],
     [
      0.95,
      "Advertisers were told it used what you say."
     ]
    ],
-   "min": 5.0
+   "min": 4.6
   },
   {
    "kind": "card",
@@ -47,75 +47,89 @@
    "card": {
     "style": "good",
     "label": "FTC, May 2026",
-    "text": "It never listened and used no voice data. It was marked-up email lists from data brokers."
+    "text": "It never listened. No voice data at all."
    },
-   "note": "Three firms paid $930,000 to settle.",
    "lines": [
     [
      0.93,
      "Then the FTC said it never listened at all."
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "kind": "card",
+   "step": "WHAT IT REALLY WAS",
+   "title": "Resold email lists",
+   "card": {
+    "style": "plain",
+    "label": "Settlement",
+    "text": "Three firms paid $930,000."
+   },
+   "lines": [
+    [
+     0.93,
+     "It was resold email lists, at a markup."
     ],
     [
      0.95,
-     "It was resold email lists, at a markup."
+     "Three firms paid to settle."
     ]
    ],
-   "min": 5.0
+   "min": 3.8
   },
   {
    "kind": "versus",
-   "step": "WHAT WE KNOW",
-   "title": "Fact vs rumour",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
    "known": {
     "label": "Confirmed",
     "items": [
-     "This pitch was false, per the FTC",
-     "3 firms paid $930,000"
+     "The pitch was fake"
     ]
    },
    "rumour": {
     "label": "Not proven",
     "items": [
-     "Phones secretly record you for ads"
+     "Phones record you for ads"
     ]
    },
    "lines": [
     [
      0.93,
-     "So this case proved the pitch was fake."
+     "This case proved the pitch was fake."
     ],
     [
      0.95,
      "It didn't prove your phone records you."
     ]
    ],
-   "min": 4.6
+   "min": 4.2
   },
   {
    "kind": "steps",
    "step": "DO THIS NOW",
-   "title": "See which apps have your mic",
+   "title": "Check your mic access",
    "items": [
-    "iPhone: Settings > Privacy & Security > Microphone",
-    "Android: Settings > Privacy > Permission manager > Microphone",
-    "Turn off any app that doesn't need it"
+    "Settings, then Privacy, then Microphone",
+    "Turn off unneeded apps"
    ],
    "lines": [
     [
      0.93,
-     "Still worried? Open your microphone permissions."
+     "Open Settings, then Privacy, then Microphone."
     ],
     [
      0.95,
-     "And switch off any app that doesn't need it."
+     "Turn off any app that doesn't need it."
     ]
    ],
-   "min": 4.8
+   "min": 4.2
   },
   {
    "kind": "cta",
    "big": "Send this to that friend.",
-   "sub": "Follow CareerSaathi for AI news, fact-checked",
+   "sub": "Follow CareerSaathi",
    "lines": [
     [
      0.95,

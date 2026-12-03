@@ -23,6 +23,10 @@ Kinds
 
 Voice: Kokoro (af_heart) via ../voice-pipeline/kok.py, model in /tmp/kokoro/.
 Every spoken line is shown as a caption with the current word highlighted.
+Reveal rule: one idea per screen, points appear one by one as the voice reaches them
+(steps item i with spoken line i, versus boxes with lines 1 and 2, card notes with the last
+line, the hook card at card_at seconds, default 0.9). Keep 20 words or fewer on screen,
+3 points max, 6 words per point; the renderer prints TEXT WARNING lines otherwise.
 """
 import json, math, os, subprocess, sys, wave
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -145,6 +149,19 @@ def header(d, step, title, lt):
             y += 98
     return y + 30
 
+def beat(s, i, n, dur):
+    """When reveal i of n starts: on the voice line that talks about it.
+    If the slide has at least n spoken lines, item i appears as line i starts;
+    otherwise reveals are spread evenly across the spoken part of the slide."""
+    caps = s.get("_caps") or []
+    if i == 0:
+        return 0.0
+    if len(caps) >= n:
+        return max(0.0, caps[i][0] - 0.05)
+    a = caps[0][0] if caps else 0.0
+    b = caps[-1][1] if caps else dur
+    return a + i * max(0.4, (b - a)) / n
+
 def render_slide(s, lt, dur):
     img = background(s["_t0"] + lt)
     d = ImageDraw.Draw(img)
@@ -158,7 +175,10 @@ def render_slide(s, lt, dur):
         fb = font(XBOLD, int(124 * punch))
         y = centered(d, wrap(d, s["big"], fb, X1 - X0), fb, y, ACCENT, gap=1.1) + 60
         if s.get("card"):
-            b = card(d, s["card"], y, 1.0, strike=(lt - 0.6) / 0.6 if s.get("strike", True) else 0)
+            ca = s.get("card_at", 0.9)
+            if lt < ca:
+                return img, d
+            b = card(d, s["card"], y, (lt - ca) / 0.3, strike=(lt - ca - 0.5) / 0.6 if s.get("strike", True) else 0)
             if s.get("note"):
                 d.text((X0, b + 24), s["note"], font=font(SEMI, 38), fill=MUTED)
     elif k == "chat":
@@ -180,7 +200,8 @@ def render_slide(s, lt, dur):
             used += len(ln) + 1
             yy += 54
         if s.get("reply") and typed >= 1:
-            ra = ease((lt - 0.2 - max(0.6, min(2.2, dur * 0.45)) - 0.3) / 0.4)
+            r0 = max(0.2 + max(0.6, min(2.2, dur * 0.45)) + 0.3, beat(s, 1, 2, dur))
+            ra = ease((lt - r0) / 0.4)
             if ra > 0:
                 fr = font(SEMI, 42)
                 rl = wrap(d, s["reply"], fr, X1 - X0 - 170)
@@ -194,7 +215,8 @@ def render_slide(s, lt, dur):
     elif k == "card":
         y = header(d, s.get("step"), s.get("title"), lt)
         b = card(d, s["card"], y, (lt - 0.05) / 0.35)
-        if s.get("note"):
+        nl = len(s.get("_caps") or [])
+        if s.get("note") and lt >= (beat(s, nl - 1, nl, dur) if nl > 1 else 0.8):
             for j, ln in enumerate(wrap(d, s["note"], font(SEMI, 40), X1 - X0)):
                 d.text((X0, b + 30 + j * 52), ln, font=font(SEMI, 40), fill=MUTED)
     elif k == "versus":
@@ -202,7 +224,7 @@ def render_slide(s, lt, dur):
         y = header(d, s.get("step"), s.get("title"), lt)
         fl, fi = font(BOLD, 40), font(SEMI, 46)
         for col_i, (blk, col) in enumerate([(s["known"], GREEN), (s["rumour"], ACCENT)]):
-            a = ease((lt - col_i * min(1.2, dur * 0.35)) / 0.35)
+            a = ease((lt - beat(s, col_i, 2, dur)) / 0.35)
             if a <= 0:
                 continue
             lines = [wrap(d, it, fi, X1 - X0 - 110) for it in blk["items"]]
@@ -222,7 +244,7 @@ def render_slide(s, lt, dur):
         fi = font(BOLD, 58)
         n = len(s["items"])
         for i, it in enumerate(s["items"]):
-            a = ease((lt - i * min(0.6, dur / (n + 1))) / 0.3)
+            a = ease((lt - beat(s, i, n, dur)) / 0.3)
             if a <= 0:
                 continue
             x = X0 + int((1 - a) * 60)
@@ -289,6 +311,40 @@ def lint_hook(slides):
         print("HOOK WARNING:", w_, file=sys.stderr)
     return warn
 
+def words(*xs):
+    return sum(len(str(x).split()) for x in xs if x)
+
+def lint_text(slides):
+    """User rule (2026-12-03): one idea per screen, little text, points revealed one by one."""
+    warn = []
+    for n, s in enumerate(slides, 1):
+        k = s.get("kind")
+        c = s.get("card") or {}
+        items = s.get("items") or []
+        if k == "versus":
+            items = s["known"]["items"] + s["rumour"]["items"]
+        if k == "chat":
+            if words(s.get("prompt")) > 30:
+                warn.append(f"slide {n}: prompt over 30 words")
+            if words(s.get("title"), s.get("reply")) > 14:
+                warn.append(f"slide {n}: title + reply over 14 words")
+        else:
+            total = words(s.get("top"), s.get("big"), s.get("sub"), s.get("title"), c.get("label"), c.get("text"),
+                          s.get("note"), *items,
+                          *(s[x]["label"] for x in ("known", "rumour") if k == "versus"))
+            if total > 20:
+                warn.append(f"slide {n}: {total} words on screen (max 20)")
+        if c and words(c.get("text")) > 14:
+            warn.append(f"slide {n}: card text over 14 words")
+        if len(items) > 3:
+            warn.append(f"slide {n}: more than 3 points; split the slide")
+        for it in items:
+            if words(it) > 6:
+                warn.append(f"slide {n}: point over 6 words: {it[:40]}")
+    for w_ in warn:
+        print("TEXT WARNING:", w_, file=sys.stderr)
+    return warn
+
 def main():
     spec_path, out = sys.argv[1], sys.argv[2]
     wd = sys.argv[3] if len(sys.argv) > 3 else out + ".work"
@@ -296,6 +352,7 @@ def main():
     spec = json.load(open(spec_path))
     slides = spec["slides"]
     lint_hook(slides)
+    lint_text(slides)
     LEAD, GAP, TAIL = 0.08, 0.18, 0.15   # tighter than the news pipeline: no dead air
     # 1) voice each line, trim edge silence
     n = 0

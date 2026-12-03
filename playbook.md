@@ -54,6 +54,13 @@ Our Reels average under 4 s watched, so the first second decides everything. The
 - **Motion in the first 0.3 s** (the punch-in already does this) and a new visual by 2.5 s.
 - The renderer prints `HOOK WARNING` lines when a spec breaks these; fix them before posting.
 
+## One idea per screen (user rule, 2026-12-03)
+The user's feedback: too much information in one frame. Every Reel follows this:
+- **One idea per screen.** If a screen needs two ideas, make it two slides.
+- **Reveal points one by one, as the voice reaches them.** Never show a whole list at once. The renderer does this: list items appear with their spoken line, the second fact-vs-rumour box with the second line, a card's note with the last line, and the hook card about 0.9 s after the hook text.
+- **20 words or fewer on screen** per slide (captions not counted), **3 points max**, **6 words per point**, **14 words per card**. A chat prompt meant to be copied may run to 30 words, with the title and reply kept to 14.
+- The renderer prints `TEXT WARNING` lines when a spec breaks these; rewrite and render again until there are none.
+
 ## Script structure (20-30 s)
 1. **Hook** (1.5-2.5 s): the formula line + problem or payoff visual.
 2. **Step 1** (4-6 s): the exact thing to copy: prompt, setting, shortcut. Show it on a chat/screen mock so they can pause and copy.
@@ -126,6 +133,7 @@ Story bank (checked 2026-12-02):
 
 ## Pre-publish checklist
 - [ ] Hook text readable at frame 0, muted.
+- [ ] No HOOK WARNING or TEXT WARNING lines from the renderer.
 - [ ] Payoff on screen before 70% of the runtime.
 - [ ] Every claim and tool feature checked today; no invented stats.
 - [ ] Example numbers labelled as examples.
