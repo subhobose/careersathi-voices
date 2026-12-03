@@ -1,0 +1,21 @@
+{"title": "India just funded an AI startup: 3 things to know",
+ "slides": [
+  {"kind": "hook", "big": "India just funded an AI startup",
+   "card": {"style": "plain", "label": "IndiaAI Mission, Dec 1", "text": "Led a $27 million seed round."},
+   "strike": false, "card_at": 0.9,
+   "lines": [[0.92, "India's government just led an AI startup's round."]], "min": 2.8},
+  {"kind": "card", "step": "THING 1", "title": "Soket AI, Bengaluru",
+   "card": {"style": "plain", "label": "Seed round", "text": "$27 million, led by the IndiaAI Mission."},
+   "lines": [[0.93, "The startup is Soket AI, from Bengaluru."], [0.95, "Bajaj Finance joined the round too."]], "min": 4.0},
+  {"kind": "card", "step": "THING 2", "title": "EKA-1 is open-weight",
+   "card": {"style": "good", "label": "Their model", "text": "26 billion parameters. Anyone can download it."},
+   "lines": [[0.93, "Their model, EKA-1, has 26 billion parameters."], [0.95, "And it's open weight, so anyone can download it."]], "min": 4.4},
+  {"kind": "card", "step": "THING 3", "title": "One of 12 picks",
+   "card": {"style": "plain", "label": "IndiaAI Mission", "text": "Soket is one of 12 teams it chose."},
+   "lines": [[0.93, "Soket is one of twelve teams the mission picked to build Indian AI."]], "min": 3.6},
+  {"kind": "steps", "step": "DO THIS NOW", "title": "Want an AI job?",
+   "items": ["Look up the 12 picks", "Check their careers pages"],
+   "lines": [[0.93, "Want to work in Indian AI? Look up all twelve."], [0.95, "Then check their careers pages."]], "min": 4.0},
+  {"kind": "cta", "big": "Send this to a friend.", "sub": "Follow CareerSaathi",
+   "lines": [[0.95, "Send this to a friend who wants an AI job."]]}
+ ]}

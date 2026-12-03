@@ -1,0 +1,22 @@
+{"title": "Stop asking AI for full DSA solutions",
+ "slides": [
+  {"kind": "hook", "big": "Stop asking AI for answers",
+   "card": {"style": "bad", "label": "Your prompt", "text": "Give me the full solution to Two Sum."},
+   "card_at": 0.9,
+   "lines": [[0.92, "Full AI solutions are ruining your DSA prep."]], "min": 2.6},
+  {"kind": "chat", "step": "STEP 1", "title": "Ask for hints only",
+   "prompt": "Act as my DSA coach. Problem: [paste it]. Give one hint at a time. No code unless I type 'reveal'.",
+   "lines": [[0.93, "Paste this prompt, with any problem."], [0.95, "It gives you one hint at a time."]], "min": 5.0},
+  {"kind": "chat", "step": "STEP 2", "title": "Say your idea first",
+   "prompt": "My idea: store numbers I've seen in a hashmap.",
+   "reply": "Good. Store the value, or its index?",
+   "lines": [[0.93, "Tell it your approach before you code."], [0.95, "It nudges you, without spoiling it."]], "min": 4.6},
+  {"kind": "card", "step": "RESULT", "title": "You solved it",
+   "card": {"style": "good", "label": "Interview ready", "text": "You can explain why it works."},
+   "lines": [[0.95, "Now you can explain it out loud. That's what interviews test."]], "min": 3.6},
+  {"kind": "steps", "step": "DO THIS TONIGHT", "title": "One problem",
+   "items": ["Hints only, no code", "Say your approach first", "Type reveal only when stuck"],
+   "lines": [[0.93, "Tonight, solve one problem with hints only."], [0.95, "Say your approach first."], [0.95, "Type reveal only when you're truly stuck."]], "min": 4.8},
+  {"kind": "cta", "big": "Save this.", "sub": "Follow CareerSaathi",
+   "lines": [[0.95, "Save this for your next practice session."]]}
+ ]}

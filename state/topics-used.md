@@ -3,3 +3,6 @@
 - 2026-12-02: Anthropic delays its next Claude model to January for safety (AI news in 30 seconds)
 - 2026-12-02: Resume bullet fixer prompt (tips format, first one)
 - 2026-12-02 drama: phone listening / CMG Active Listening FTC settlement (drafts)
+- 2026-12-03: Amazon Ergo open-weight coding model, "free has a catch" (news + takeaway, rebuilt)
+- 2026-12-03: Hints-only DSA coach prompt (tips)
+- 2026-12-03: IndiaAI Mission leads $27M Soket AI round, 3 things to know (news + career step, rebuilt)

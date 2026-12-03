@@ -1,0 +1,21 @@
+{"title": "Amazon's free coding AI has a catch",
+ "slides": [
+  {"kind": "hook", "big": "Amazon's free coding AI: the catch",
+   "card": {"style": "plain", "label": "Amazon Ergo, Dec 1", "text": "Free to download. Not free to run."},
+   "strike": false, "card_at": 0.9,
+   "lines": [[0.92, "Amazon just gave away its coding AI."]], "min": 2.6},
+  {"kind": "card", "step": "WHAT'S FREE", "title": "The model itself",
+   "card": {"style": "good", "label": "Free licence", "text": "Download it, change it, use it at work."},
+   "lines": [[0.93, "It's called Ergo, and the model is free to download."], [0.95, "You can even use it in a product."]], "min": 4.2},
+  {"kind": "card", "step": "THE CATCH", "title": "1.1 trillion parameters",
+   "card": {"style": "bad", "label": "Your laptop", "text": "Far too small to run it."},
+   "lines": [[0.93, "The catch? It has 1.1 trillion parameters."], [0.95, "No laptop can run that."]], "min": 3.8},
+  {"kind": "card", "step": "THE EASY WAY", "title": "Use it on AWS",
+   "card": {"style": "plain", "label": "Amazon Bedrock", "text": "Pay per use: $1 in, $3 out per million tokens."},
+   "lines": [[0.93, "So most people will use it on AWS Bedrock."], [0.95, "That's pay per use, not free."]], "min": 4.0},
+  {"kind": "steps", "step": "REMEMBER THIS", "title": "For interviews",
+   "items": ["Open-weight: you can download it", "Free licence isn't free compute"],
+   "lines": [[0.93, "Open weight means you can download the model."], [0.95, "A free licence doesn't mean free to run."]], "min": 4.0},
+  {"kind": "cta", "big": "Save this.", "sub": "Follow CareerSaathi",
+   "lines": [[0.95, "Send this to a friend who codes."]]}
+ ]}

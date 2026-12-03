@@ -14,3 +14,9 @@ Today's plan: copy question and contradiction hooks with the payoff inside the v
 - Buffer early snapshot of the first Short's Instagram Reel: 1.8 s average watch time. The opening loses people.
 - Research (vidiq.com, opus.pro, socialmediaexaminer.com, overseeros.com, 1of10.com, buffer.com, dev.to, fluxnote.io): hook in 1-2.5 s with 3-7 words on screen from frame 0; show the problem or payoff in the first frame; 20-30 s; captions burned in; close in 1-2 s with no subscribe ask; Instagram ranks on watch time, likes and sends.
 - Made a tips Short with the new pipeline (pipeline/tips/make_tips.py): resume bullet fixer prompt, 21.9 s.
+
+## 2026-12-03 (Thu, rebuild)
+- The morning run's 3 Shorts were lost when its push failed; rebuilt in the one-idea-per-screen style.
+- Amazon Ergo (AWS re:Invent, Dec 1): open-weight, 1.1T total / 55B active params, free licence incl. commercial use, $1/$3 per million tokens on Bedrock. Benchmarks vary by source (TNW: Kimi K3.1 Pro leads on two of Amazon's own tables), so no benchmark claims on screen. (siliconangle.com, thenextweb.com, itpro.com)
+- IndiaAI Mission led a $27M seed round in Soket AI (Bengaluru), Dec 1; EKA-1 26B open-weight; one of 12 mission picks. Compute-vs-cash split and equity terms are OfficeChai-only; language count conflicts (BS: 100+, OC: ~40). (business-standard.com, officechai.com; TechCrunch link was an unrelated Feb roundup)
+Today's plan: 1 news-with-takeaway, 1 tips prompt (DSA hints), 1 India x AI with a career step.
