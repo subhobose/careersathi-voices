@@ -58,3 +58,11 @@ Want to work in Indian AI? Look up all 12 and check their careers pages.
 Which Indian AI startup would you join?
 Send this to a friend who wants an AI job.
 #indiaai #ai #startups #techjobs
+
+## Buffer drafts (org "My organization"; all status draft, nothing scheduled)
+- 1 YouTube 6b1120d967d9e457b815ec43, intended 2026-12-03T18:30+05:30
+- 1 Instagram 6b1120da5e55b99b94a696d7, intended 2026-12-03T18:30+05:30
+- 2 YouTube 6b1120da146e3ecb4bf23c9b, intended 2026-12-03T21:00+05:30
+- 2 Instagram 6b1120db146e3ecb4bf23cd1, intended 2026-12-03T21:00+05:30
+- 3 YouTube 6b1120db146e3ecb4bf23d05, intended 2026-12-04T13:00+05:30
+- 3 Instagram 6b1120dc5e55b99b94a69760, intended 2026-12-04T13:00+05:30
