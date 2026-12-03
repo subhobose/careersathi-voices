@@ -2,10 +2,20 @@
 
 One rule above all: **every Short teaches one thing the viewer can do in the next 10 minutes, and shows the result.** No news recaps. A news story is only allowed if it ends in a step the viewer takes ("your API calls break on Dec 11: run this search in your repo").
 
-## What our own numbers say
-- First Short (5 AI interview prompts, 35 s): Instagram Reel averaged **1.8 s watched** in Buffer's early snapshot. People left during the opening. YouTube: 74 views at 7 h.
-- The three news Shorts (Dec 2) show no Buffer metrics yet. The user reports tips beat news.
-- Conclusion: the first 2 seconds are the whole game, and the topic has to be something people want to *use*, not *know*.
+## What our own numbers say (Buffer, read 2026-12-03 ~8:45 AM IST)
+| Reel / Short | Format | IG views | IG avg watch | YT views |
+|---|---|---|---|---|
+| 5 AI interview prompts (Dec 1) | tips, 35 s | 170 | 3.6 s (3 saves, 2 likes) | 93 |
+| GPT-5 API shutdown (Dec 2) | news + action | 75 | 1.9 s | 101 |
+| OpenAI vs ANI (Dec 2) | news | 49 | 3.0 s | 72 |
+| Anthropic delays Claude (Dec 2) | news | 36 | 3.6 s | (moved to draft) |
+| Resume bullet prompt (Dec 2) | tips v1, 22 s | 14 | 1.9 s | 20 |
+| Phone-listening drama (Dec 2, IG only) | drama | 0 so far | snapshot too early | - |
+
+Instagram metrics refresh about once a day; YouTube gives views only.
+- **Everything loses people in the first 2-4 seconds**, tips and news alike. No format has won yet; the samples are tiny (14-170 views). The hook is the bottleneck, not the topic.
+- The only Reel with saves and likes is the 5-prompts tips Reel: a list people want to keep.
+- Next test: the first-second hook rules below, for a week, then compare average watch time per format.
 
 ## What top creators do (research summary)
 - **Hook lands in 1-2.5 s**, stacked three ways: a 3-7 word text hook on screen from frame 0, a 5-10 word spoken hook, and a visual that shows the problem or the payoff (vidIQ, Opus).
@@ -34,6 +44,15 @@ Hook rules:
 - The text is fully visible at frame 0. No fade-in, no logo, no "hey guys", no greeting.
 - Show the problem or the payoff on screen in the first frame (the bad bullet, the broken output, the end result).
 - Never promise what the video doesn't deliver; the payoff must arrive inside the Short.
+
+## First-second hook (v2, from 2026-12-03)
+Our Reels average under 4 s watched, so the first second decides everything. The hook frame must be readable in one glance:
+- **One line, 3-6 words, nothing else above it.** No kicker line (`top`); it splits attention.
+- **One visual, readable in a glance**: the bad output, the result, or the claim, 12 words max. Not a paragraph.
+- **Voice starts on frame 0 with the stakes or the payoff, 9 words max**: "Your resume gets skipped for one line." / "This prompt writes your cover letter." Never a setup sentence.
+- **Promise the payoff and its speed** in the second line: "Fix it in 20 seconds." / "Here's the proof."
+- **Motion in the first 0.3 s** (the punch-in already does this) and a new visual by 2.5 s.
+- The renderer prints `HOOK WARNING` lines when a spec breaks these; fix them before posting.
 
 ## Script structure (20-30 s)
 1. **Hook** (1.5-2.5 s): the formula line + problem or payoff visual.

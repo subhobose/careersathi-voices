@@ -269,12 +269,33 @@ def wav_dur(p):
 def run(*a, **k):
     subprocess.run(list(a), check=True, **k)
 
+def lint_hook(slides):
+    """Warn when the first second asks the viewer to read too much (playbook: first-second hook)."""
+    h = slides[0]
+    warn = []
+    if h.get("kind") != "hook":
+        warn.append("first slide is not a hook")
+    else:
+        if len(h.get("big", "").split()) > 6:
+            warn.append("hook text over 6 words")
+        if h.get("top"):
+            warn.append("kicker line above the hook splits attention; drop 'top'")
+        if h.get("card") and len(h["card"].get("text", "").split()) > 12:
+            warn.append("hook card over 12 words; show the problem or payoff in a glance")
+        first = h.get("lines", [[0, ""]])[0][1]
+        if len(first.split()) > 9:
+            warn.append("first spoken line over 9 words")
+    for w_ in warn:
+        print("HOOK WARNING:", w_, file=sys.stderr)
+    return warn
+
 def main():
     spec_path, out = sys.argv[1], sys.argv[2]
     wd = sys.argv[3] if len(sys.argv) > 3 else out + ".work"
     os.makedirs(wd, exist_ok=True)
     spec = json.load(open(spec_path))
     slides = spec["slides"]
+    lint_hook(slides)
     LEAD, GAP, TAIL = 0.08, 0.18, 0.15   # tighter than the news pipeline: no dead air
     # 1) voice each line, trim edge silence
     n = 0
