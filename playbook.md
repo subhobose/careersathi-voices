@@ -102,6 +102,7 @@ The user asked for a look that is easier to read and keeps people reading to the
 4. **Payoff** (3-5 s): the result on screen (after-state, green check).
 5. **Do it now** (2-4 s, optional): 2-3 item checklist, including any honesty caveat ("use real numbers").
 6. **Close** (1-2 s): "Save this" + a reason to come back. No subscribe ask.
+   The follow line on the end card names the payoff, tied to this Reel's topic (user rule, 2026-12-04): 6 words max, short and concise (user): "Follow for AI myths, busted", "Follow for more resume fixes". Never a bare "Follow CareerSaathi": nobody follows without a reason. The renderer prints a STYLE WARNING otherwise.
 
 Max 3 steps. If it needs more, split into two Shorts.
 

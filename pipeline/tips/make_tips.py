@@ -23,7 +23,8 @@ Kinds
           fields: step, title, known {label, items[]}, rumour {label, items[]}
   steps : short numbered checklist
           fields: step, title, items [..]
-  cta   : 1-2 s close, fields: big, sub
+  cta   : 1-2 s close, fields: big, sub. sub is the follow line and must say what they get,
+          tied to this Reel, 6 words max: "Follow for AI myths, busted", never a bare "Follow X"
 
 Two fonts only (user rule, 2026-12-04): HEAVY (Inter Display Black) for headlines, the hook,
 captions and highlighted words; REG (Inter Medium) for everything else. Mark the words
@@ -39,7 +40,7 @@ line, the hook card at card_at seconds, default 0.9). Keep 20 words or fewer on 
 3 points max, 6 words per point; the renderer prints TEXT WARNING lines otherwise.
 Sound: a low hit on frame 0, a pop when the hook card lands and a whoosh on each slide change.
 """
-import json, math, os, random, subprocess, sys, wave
+import json, math, os, random, re, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 
@@ -728,6 +729,16 @@ def lint_style(slides):
         hi = sum(sum(1 for w in rich(t) if any(x for _, x in w)) for t in ts)
         if hi > 3:
             warn.append(f"slide {n}: {hi} highlighted words (max 3), bold stops standing out")
+    # user rule (2026-12-04): the end card says what following gets you, never a bare "Follow X"
+    c = slides[-1]
+    if c.get("kind") == "cta":
+        sub = plain(c.get("sub", "")).strip()
+        if not sub:
+            warn.append("end card has no follow line; say what they get, e.g. 'Follow for AI myths, busted'")
+        elif "follow" in sub.lower() and not re.search(r"\bfollow\b.*?\bfor\b(\s+\S+){3,}", sub, re.I):
+            warn.append(f"end card follow line '{sub}' doesn't say what they get; use 'Follow for <what, tied to this Reel>'")
+        if len(sub.split()) > 6:
+            warn.append(f"end card follow line over 6 words; keep it short: 'Follow for AI myths, busted'")
     for w_ in warn:
         print("STYLE WARNING:", w_, file=sys.stderr)
     return warn
