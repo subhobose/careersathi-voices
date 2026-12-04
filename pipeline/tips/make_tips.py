@@ -3,14 +3,18 @@
 usage: python3 -I make_tips.py spec.json out.mp4 [workdir]
 
 Spec (see example-resume-bullets.json):
-  {"slides": [{"kind": "hook"|"chat"|"card"|"steps"|"cta",
+  {"slides": [{"kind": "hook"|"chat"|"card"|"versus"|"steps"|"cta",
                "min": seconds (optional, minimum slide length),
                "lines": [[length_scale, "voice line"], ...],
                ...kind fields...}]}
 
 Kinds
-  hook  : big 3-7 word text on screen from frame 0, plus an optional example card
-          fields: top, big, card {style: bad|good|plain, label, text}
+  hook  : 3-6 word hook that slams in word by word from frame 0, plus an optional example card
+          fields: big, card {style: bad|good|plain, label, text}, card_at (default 0.9),
+                  fx: list of extra hook effects, any of "rec" (camera REC + viewfinder,
+                  good for drama), "glitch" (RGB split at the start and on the card), "scan"
+                  (light bar running down, good for tips). Always on: crash zoom on the
+                  background, flash, light sweep, spotlight and the marker on the key word.
   chat  : chat window; user prompt types on, optional AI reply bubble appears
           fields: step ("STEP 1"), title, prompt, reply
   card  : one result card (bad/good/plain) with a title
@@ -21,40 +25,48 @@ Kinds
           fields: step, title, items [..]
   cta   : 1-2 s close, fields: big, sub
 
+Two fonts only (user rule, 2026-12-04): HEAVY (Inter Display Black) for headlines, the hook,
+captions and highlighted words; REG (Inter Regular) for everything else. Mark the words
+that matter with *stars* in any on-screen text: "Is your phone *listening*?". On a hook the
+starred word gets a yellow marker that sweeps behind it; elsewhere starred words turn bold
+and yellow. 1 to 3 starred words per screen; the renderer prints STYLE WARNING otherwise.
+
 Voice: Kokoro (af_heart) via ../voice-pipeline/kok.py, model in /tmp/kokoro/.
 Every spoken line is shown as a caption with the current word highlighted.
 Reveal rule: one idea per screen, points appear one by one as the voice reaches them
 (steps item i with spoken line i, versus boxes with lines 1 and 2, card notes with the last
 line, the hook card at card_at seconds, default 0.9). Keep 20 words or fewer on screen,
 3 points max, 6 words per point; the renderer prints TEXT WARNING lines otherwise.
+Sound: a low hit on frame 0, a pop when the hook card lands and a whoosh on each slide change.
 """
-import json, math, os, subprocess, sys, wave
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import json, math, os, random, subprocess, sys, wave
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VP = os.path.join(HERE, "..", "voice-pipeline")
 W, H, FPS = 1080, 1920, 30
-BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
-XBOLD = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
-SEMI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
-MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
-if not os.path.exists(XBOLD):
-    XBOLD = BOLD
+_FD = "/usr/share/fonts/opentype/inter/"
+# exactly two fonts
+HEAVY = next(p for p in [_FD + "InterDisplay-Black.otf", _FD + "Inter-Black.otf", _FD + "Inter-ExtraBold.otf",
+                         _FD + "Inter-Bold.otf"] if os.path.exists(p))
+REG = next(p for p in [_FD + "Inter-Regular.otf", _FD + "InterDisplay-Regular.otf"] if os.path.exists(p))
 ACCENT = (255, 196, 61)
 WHITE = (245, 245, 250)
 MUTED = (170, 176, 196)
 RED = (255, 92, 92)
 GREEN = (72, 220, 140)
 PANEL = (22, 26, 50)
+INK = (16, 16, 26)
 # safe area: keep text inside x 80..1000, y 120..1500 (Shorts/Reels UI covers the rest)
 X0, X1 = 80, 1000
 CAP_Y = 1330
 
 _fc = {}
 def font(path, size):
-    k = (path, size)
+    k = (path, int(size))
     if k not in _fc:
-        _fc[k] = ImageFont.truetype(path, size)
+        _fc[k] = ImageFont.truetype(path, int(size))
     return _fc[k]
 
 def wrap(d, text, fnt, maxw):
@@ -75,32 +87,206 @@ def ease(x):
     x = max(0.0, min(1.0, x))
     return 1 - (1 - x) ** 3
 
+def ease_back(x, s=1.9):
+    """0 -> 1 with a small overshoot, for slams and punches."""
+    x = max(0.0, min(1.0, x))
+    return 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2
+
+# ---------- rich text: *starred* words are highlights ----------
+def plain(t):
+    return str(t or "").replace("*", "")
+
+def rich(text):
+    """'Is your *phone* listening?' -> [[('Is',F)], [('your',F)], [('phone',T)], [('listening?',F)]].
+    A word is a list of pieces so '*fake*.' keeps its full stop."""
+    words, glue = [], False
+    for i, seg in enumerate(str(text or "").split("*")):
+        if not seg:
+            continue
+        hi = i % 2 == 1
+        for j, p in enumerate(seg.split(" ")):
+            if not p:
+                continue
+            if j == 0 and glue and words:
+                words[-1].append((p, hi))
+            else:
+                words.append([(p, hi)])
+        glue = not seg.endswith(" ")
+    return words
+
+def _wlen(d, word, size, base, hib):
+    return sum(d.textlength(p, font=font(hib if hi else base, size)) for p, hi in word)
+
+def rich_lines(d, text, size, maxw, base=REG, hib=HEAVY):
+    space = d.textlength(" ", font=font(base, size))
+    out, cur, cw = [], [], 0.0
+    for w in rich(text):
+        ww = _wlen(d, w, size, base, hib)
+        if cur and cw + space + ww > maxw:
+            out.append((cur, cw)); cur, cw = [w], ww
+        else:
+            cw = ww if not cur else cw + space + ww
+            cur.append(w)
+    if cur:
+        out.append((cur, cw))
+    return out
+
+def draw_rich(d, text, size, x, y, maxw, color=WHITE, hicolor=ACCENT, base=REG, hib=HEAVY,
+              align="left", lh=None, stroke=0, limit=None):
+    """Draw text with *highlights* in the bold font; returns the y below the last line.
+    limit: only the first `limit` characters (for typing effects)."""
+    lh = lh or int(size * 1.25)
+    space = d.textlength(" ", font=font(base, size))
+    left = 10 ** 9 if limit is None else limit
+    for words_, lw in rich_lines(d, text, size, maxw, base, hib):
+        xx = x if align == "left" else x + (maxw - lw) / 2
+        for w in words_:
+            for p, hi in w:
+                f = font(hib if hi else base, size)
+                if left <= 0:
+                    break
+                q = p[:left]; left -= len(p)
+                d.text((xx, y + int(size * 0.93)), q, font=f, fill=hicolor if hi else color, anchor="ls",
+                       stroke_width=stroke, stroke_fill=(8, 8, 16))
+                xx += d.textlength(p, font=f)
+            left -= 1
+            xx += space
+        y += lh
+    return y
+
+def rich_h(d, text, size, maxw, base=REG, hib=HEAVY, lh=None):
+    return len(rich_lines(d, text, size, maxw, base, hib)) * (lh or int(size * 1.25))
+
+# ---------- background and overlays ----------
 _bg_base = None
-def background(t):
-    global _bg_base
+_vig = None
+def _base():
+    global _bg_base, _vig
     if _bg_base is None:
         _bg_base = Image.new("RGB", (W, H))
         d = ImageDraw.Draw(_bg_base)
         for y in range(0, H, 4):
             k = y / H
             d.rectangle([0, y, W, y + 4], fill=(int(12 + 14 * k), int(14 + 6 * k), int(28 + 30 * k)))
+        # faint tech grid: makes zooms and pans visible
+        for x in range(-30, W + 90, 90):
+            d.line([x, 0, x, H], fill=(34, 38, 68), width=2)
+        for y in range(0, H + 90, 90):
+            d.line([0, y, W, y], fill=(34, 38, 68), width=2)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2) / math.sqrt(2)
+        _vig = Image.fromarray(np.clip((r - 0.45) / 0.55, 0, 1) ** 1.6 * 190).convert("L")
+    return _bg_base
+
+def background(t, zoom=1.0, cx=0.5, cy=0.5):
+    base = _base()
     glow = Image.new("RGB", (W // 8, H // 8))
     g = ImageDraw.Draw(glow)
     for i, col in enumerate([(70, 50, 170), (25, 110, 160), (170, 100, 35)]):
-        cx = W / 16 + math.sin(t * 0.4 + i * 2.1) * W / 20 + i * W / 24
-        cy = H / 16 + math.cos(t * 0.3 + i * 1.7) * H / 20 + i * H / 28
+        gx = W / 16 + math.sin(t * 0.4 + i * 2.1) * W / 20 + i * W / 24
+        gy = H / 16 + math.cos(t * 0.3 + i * 1.7) * H / 20 + i * H / 28
         r = 34 + 7 * math.sin(t * 0.7 + i)
-        g.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
+        g.ellipse([gx - r, gy - r, gx + r, gy + r], fill=col)
     glow = glow.filter(ImageFilter.GaussianBlur(20)).resize((W, H))
-    return Image.blend(_bg_base, Image.composite(glow, _bg_base, glow.convert("L")), 0.45)
+    img = Image.blend(base, Image.composite(glow, base, glow.convert("L")), 0.45)
+    if zoom > 1.001:
+        cw, ch = W / zoom, H / zoom
+        x0, y0 = (W - cw) * cx, (H - ch) * cy
+        img = img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+    img.paste((0, 0, 0), (0, 0, W, H), _vig)
+    return img
 
-def centered(d, lines, fnt, y, color, gap=1.18):
-    for ln in lines:
-        w = d.textlength(ln, font=fnt)
-        d.text(((W - w) / 2, y), ln, font=fnt, fill=color)
-        y += int(fnt.size * gap)
-    return y
+_spot = None
+def spotlight(img, cx, cy, k):
+    """Warm glow behind the hook text; k 0..1."""
+    global _spot
+    if _spot is None:
+        yy, xx = np.mgrid[0:760, 0:1100].astype(np.float32)
+        r = np.sqrt(((xx - 550) / 550) ** 2 + ((yy - 380) / 380) ** 2)
+        _spot = Image.fromarray(np.clip(1 - r, 0, 1) ** 2 * 255).convert("L")
+    m = _spot.point(lambda v: int(v * 0.42 * k))
+    img.paste((255, 170, 50), (int(cx - 550), int(cy - 380)), m)
 
+_band = None
+def sweep(img, p):
+    """Diagonal light band crossing the frame, p 0..1."""
+    global _band
+    if p <= 0 or p >= 1:
+        return
+    if _band is None:
+        yy, xx = np.mgrid[0:H, 0:4 * W].astype(np.float32)
+        u = xx - yy * 0.35 - 2 * W
+        _band = Image.fromarray(np.exp(-(u / 70) ** 2) * 80).convert("L")
+    xc = -0.35 * H - 200 + p * (W + 0.35 * H + 400)
+    o = int(2 * W - xc)
+    img.paste((255, 255, 255), (0, 0, W, H), _band.crop((o, 0, o + W, H)))
+
+_flash = None
+def flash(img, a):
+    global _flash
+    if a <= 0:
+        return img
+    if _flash is None:
+        _flash = Image.new("RGB", (W, H), (255, 244, 220))
+    return Image.blend(img, _flash, min(0.6, a))
+
+def glitch(img, seed, amt):
+    """RGB split plus a few torn horizontal slices."""
+    if amt <= 0:
+        return img
+    r, g, b = img.split()
+    dx = int(18 * amt)
+    img = Image.merge("RGB", (ImageChops.offset(r, dx, 0), g, ImageChops.offset(b, -dx, 0)))
+    rnd = random.Random(seed)
+    for _ in range(4):
+        y = rnd.randrange(150, H - 500); h = rnd.randrange(12, 70); sh = rnd.randrange(-50, 50)
+        strip = img.crop((0, y, W, y + h))
+        img.paste(strip, (int(sh * amt), y))
+    return img
+
+_scanm = None
+def scanline(img, d, p):
+    global _scanm
+    if p <= 0 or p >= 1:
+        return
+    if _scanm is None:
+        _scanm = Image.fromarray(np.linspace(0, 110, 60)[:, None].repeat(W, 1).astype(np.uint8)).convert("L")
+    y = int(120 + ease(p) * (H - 520))
+    img.paste((255, 210, 90), (0, y - 60, W, y), _scanm)
+    d.rectangle([0, y, W, y + 3], fill=(255, 236, 170))
+
+def rec_overlay(d, lt):
+    """Camera viewfinder: blinking REC, running timecode, corner brackets."""
+    y = 150
+    if int(lt * 2) % 2 == 0:
+        d.ellipse([X0, y + 6, X0 + 30, y + 36], fill=(240, 40, 50))
+    f = font(REG, 38)
+    d.text((X0 + 46, y), "REC", font=f, fill=WHITE)
+    fr = int(lt * FPS)
+    tc = f"00:00:{fr // FPS:02d}:{fr % FPS:02d}"
+    d.text((X1 - d.textlength(tc, font=f), y), tc, font=f, fill=WHITE)
+    L, wdt = 70, 6
+    for (x, yy, sx, sy) in [(56, 120, 1, 1), (W - 56, 120, -1, 1), (56, 1270, 1, -1), (W - 56, 1270, -1, -1)]:
+        d.line([x, yy, x + sx * L, yy], fill=(235, 235, 240), width=wdt)
+        d.line([x, yy, x, yy + sy * L], fill=(235, 235, 240), width=wdt)
+
+def zoom_frame(img, z):
+    if z <= 1.001:
+        return img
+    cw, ch = W / z, H / z
+    x0, y0 = (W - cw) / 2, (H - ch) / 2
+    return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+
+def paste_scaled(img, layer, box, sc):
+    """Paste the RGBA layer's box onto img, scaled sc around the box centre."""
+    x0, y0, x1, y1 = [int(v) for v in box]
+    piece = layer.crop((x0, y0, x1, y1))
+    if abs(sc - 1) > 0.005:
+        piece = piece.resize((max(1, int((x1 - x0) * sc)), max(1, int((y1 - y0) * sc))), Image.BILINEAR)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    img.paste(piece, (int(cx - piece.width / 2), int(cy - piece.height / 2)), piece)
+
+# ---------- building blocks ----------
 def icon(d, kind, cx, cy, r):
     if kind == "bad":
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
@@ -116,37 +302,32 @@ def card(d, c, y, appear=1.0, strike=0.0):
     """Draw an example card; returns bottom y."""
     style = c.get("style", "plain")
     col = {"bad": RED, "good": GREEN}.get(style, (90, 100, 150))
-    ft, fl = font(SEMI, 54), font(BOLD, 38)
-    lines = wrap(d, c["text"], ft, X1 - X0 - 120)
+    size = 54
+    lines = rich_lines(d, c["text"], size, X1 - X0 - 120)
     h = 110 + len(lines) * 70 + 30
-    off = int((1 - ease(appear)) * 60)
-    y += off
+    y += int((1 - ease(appear)) * 60)
     d.rounded_rectangle([X0, y, X1, y + h], radius=34, fill=PANEL, outline=col, width=5)
     if c.get("label"):
-        d.text((X0 + 40, y + 34), c["label"].upper(), font=fl, fill=col)
+        d.text((X0 + 40, y + 34), plain(c["label"]).upper(), font=font(REG, 36), fill=col)
     icon(d, style, X1 - 60, y + 54, 30)
-    yy = y + 100
-    for ln in lines:
-        d.text((X0 + 40, yy), ln, font=ft, fill=WHITE)
-        if strike > 0 and style == "bad":
-            lw = d.textlength(ln, font=ft) * min(1, strike)
-            d.line([X0 + 36, yy + 34, X0 + 44 + lw, yy + 34], fill=RED, width=7)
-        yy += 70
+    draw_rich(d, c["text"], size, X0 + 40, y + 96, X1 - X0 - 120, lh=70)
+    if strike > 0 and style == "bad":
+        yy = y + 96
+        for _, lw in lines:
+            d.line([X0 + 36, yy + 40, X0 + 44 + lw * min(1, strike), yy + 40], fill=RED, width=7)
+            yy += 70
     return y + h
 
 def header(d, step, title, lt):
     y = 170
     if step:
-        f = font(BOLD, 40)
-        w = d.textlength(step, font=f)
-        d.rounded_rectangle([X0, y, X0 + w + 48, y + 66], radius=33, fill=ACCENT)
-        d.text((X0 + 24, y + 11), step, font=f, fill=(20, 20, 30))
+        f = font(REG, 38)
+        w = d.textlength(plain(step), font=f)
+        d.rounded_rectangle([X0, y, X0 + w + 48, y + 64], radius=32, fill=ACCENT)
+        d.text((X0 + 24, y + 11), plain(step), font=f, fill=INK)
         y += 100
     if title:
-        f = font(XBOLD, 84)
-        for ln in wrap(d, title, f, X1 - X0):
-            d.text((X0, y), ln, font=f, fill=WHITE)
-            y += 98
+        y = draw_rich(d, title, 84, X0, y, X1 - X0, base=HEAVY, lh=98)
     return y + 30
 
 def beat(s, i, n, dur):
@@ -162,86 +343,166 @@ def beat(s, i, n, dur):
     b = caps[-1][1] if caps else dur
     return a + i * max(0.4, (b - a)) / n
 
-def render_slide(s, lt, dur):
-    img = background(s["_t0"] + lt)
+# ---------- the hook ----------
+HOOK_SIZE, HOOK_Y = 136, 300
+STAGGER, SLAM = 0.05, 0.18
+
+def hook_words(d, s):
+    """Final layout of the hook: [(pieces, x, baseline, width)] in reading order."""
+    if "_hw" in s:
+        return s["_hw"]
+    lh = int(HOOK_SIZE * 1.08)
+    space = d.textlength(" ", font=font(HEAVY, HOOK_SIZE))
+    out, y = [], HOOK_Y
+    for words_, lw in rich_lines(d, s["big"], HOOK_SIZE, X1 - X0, HEAVY, HEAVY):
+        x = X0 + (X1 - X0 - lw) / 2
+        for w in words_:
+            ww = _wlen(d, w, HOOK_SIZE, HEAVY, HEAVY)
+            out.append((w, x, y + int(HOOK_SIZE * 0.93), ww))
+            x += ww + space
+        y += lh
+    s["_hw"], s["_hb"] = out, y
+    return out
+
+def draw_hook(img, d, s, lt):
+    ws = hook_words(d, s)
+    starred = "*" in s["big"]
+    # consecutive starred words on one line share one marker, swept after the last one lands
+    runs, cur = [], None
+    for k, (pieces, x, base, ww) in enumerate(ws):
+        if any(h for _, h in pieces):
+            if cur and cur["base"] == base and cur["last"] == k - 1:
+                cur["x1"], cur["last"] = x + ww, k
+            else:
+                cur = {"base": base, "x0": x, "x1": x + ww, "first": k, "last": k}
+                runs.append(cur)
+        else:
+            cur = None
+    run_of = {}
+    for r in runs:
+        land = r["last"] * STAGGER + SLAM
+        r["q"] = ease((lt - land - 0.05) / 0.25)
+        r["dx"] = 8 * math.sin(lt * 70) * max(0.0, 1 - (lt - land) / 0.35) if lt > land else 0
+        if r["q"] > 0:
+            mx1 = r["x0"] - 16 + (r["x1"] - r["x0"] + 32) * r["q"]
+            d.rounded_rectangle([r["x0"] - 16 + r["dx"], r["base"] - HOOK_SIZE * 0.80, mx1 + r["dx"],
+                                 r["base"] + HOOK_SIZE * 0.16], radius=14, fill=ACCENT)
+            r["edge"] = mx1
+        for k in range(r["first"], r["last"] + 1):
+            run_of[k] = r
+    for k, (pieces, x, base, ww) in enumerate(ws):
+        tk = k * STAGGER
+        p = (lt - tk) / SLAM
+        if p < 0:
+            continue
+        sc = 1.5 - 0.5 * ease_back(p)            # slams in from 1.5x, overshoots, settles
+        r = run_of.get(k)
+        cy = base - HOOK_SIZE * 0.36
+        size = HOOK_SIZE * sc
+        dx = r["dx"] if r else 0
+        xx = x + ww / 2 - ww * sc / 2 + dx
+        if r:
+            col = INK if r["q"] > 0 and r.get("edge", 0) > x + ww / 2 else ACCENT
+        else:
+            col = WHITE if starred else ACCENT
+        for piece, h in pieces:
+            f = font(HEAVY, size)
+            d.text((xx, cy + HOOK_SIZE * 0.36 * sc), piece, font=f, fill=col, anchor="ls",
+                   stroke_width=0 if col == INK else 5, stroke_fill=(8, 8, 16))
+            xx += d.textlength(piece, font=f)
+    return s["_hb"]
+
+def render_hook(s, lt, dur):
+    fx = s.get("fx") or []
+    z = 1.05 + 0.32 * (1 - ease(lt / 0.75)) + 0.012 * lt        # crash zoom, then a slow push
+    img = background(s["_t0"] + lt, zoom=z, cy=0.35)
+    hb = hook_words(ImageDraw.Draw(img), s)
+    spotlight(img, W / 2, (HOOK_Y + s["_hb"]) / 2, 0.75 + 0.25 * math.sin(lt * 5))
     d = ImageDraw.Draw(img)
+    if "scan" in fx:
+        scanline(img, d, lt / 0.9)
+    y = draw_hook(img, d, s, lt) + 60
+    if s.get("card"):
+        ca = s.get("card_at", 0.9)
+        if lt >= ca:
+            layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ld = ImageDraw.Draw(layer)
+            b = card(ld, s["card"], y, 1.0,
+                     strike=(lt - ca - 0.5) / 0.6 if s.get("strike", True) else 0)
+            if s.get("note"):
+                b = draw_rich(ld, s["note"], 38, X0, b + 24, X1 - X0, color=MUTED)
+            pp = (lt - ca) / 0.26
+            paste_scaled(img, layer, (X0 - 12, y - 12, X1 + 12, b + 12), 1.22 - 0.22 * ease_back(pp))
+    if "rec" in fx:
+        rec_overlay(d, lt)
+    sweep(img, (lt - 0.12) / 0.55)
+    if "glitch" in fx:
+        ca = s.get("card_at", 0.9)
+        amt = max(1 - lt / 0.18, 1 - abs(lt - ca - 0.03) / 0.08 if s.get("card") else 0)
+        img = glitch(img, int(lt * FPS), amt)
+    img = flash(img, 0.32 * (1 - lt / 0.12))
+    return img, ImageDraw.Draw(img)
+
+# ---------- every slide ----------
+def render_slide(s, lt, dur):
     k = s["kind"]
     if k == "hook":
-        # text is fully on screen at frame 0: no fade-in on the hook
-        y = 250
-        if s.get("top"):
-            y = centered(d, wrap(d, s["top"], font(SEMI, 60), X1 - X0), font(SEMI, 60), y, MUTED) + 20
-        punch = 1 + 0.06 * max(0, 1 - lt / 0.25)
-        fb = font(XBOLD, int(124 * punch))
-        y = centered(d, wrap(d, s["big"], fb, X1 - X0), fb, y, ACCENT, gap=1.1) + 60
-        if s.get("card"):
-            ca = s.get("card_at", 0.9)
-            if lt < ca:
-                return img, d
-            b = card(d, s["card"], y, (lt - ca) / 0.3, strike=(lt - ca - 0.5) / 0.6 if s.get("strike", True) else 0)
-            if s.get("note"):
-                d.text((X0, b + 24), s["note"], font=font(SEMI, 38), fill=MUTED)
-    elif k == "chat":
+        return render_hook(s, lt, dur)
+    img = background(s["_t0"] + lt, zoom=1.0 + 0.012 * lt)
+    d = ImageDraw.Draw(img)
+    if k == "chat":
         y = header(d, s.get("step"), s.get("title"), lt)
-        fp = font(MONO, 40)
+        fp = font(REG, 42)
         typed = ease((lt - 0.2) / max(0.6, min(2.2, dur * 0.45)))
-        prompt = s["prompt"]
+        prompt = plain(s["prompt"])
         lines = wrap(d, prompt, fp, X1 - X0 - 150)
-        bh = 40 + len(lines) * 54 + 30
-        rh_all = (40 + len(wrap(d, s["reply"], font(SEMI, 42), X1 - X0 - 170)) * 56 + 70) if s.get("reply") else 0
+        bh = 40 + len(lines) * 56 + 30
+        rh_all = (40 + rich_h(d, s["reply"], 42, X1 - X0 - 170, lh=56) + 70) if s.get("reply") else 0
         d.rounded_rectangle([X0 - 10, y, X1 + 10, min(CAP_Y - 40, y + 90 + bh + rh_all + 50)], radius=40,
                             fill=(16, 19, 38), outline=(70, 80, 130), width=3)
-        d.text((X0 + 30, y + 24), "AI chat", font=font(SEMI, 36), fill=MUTED)
+        d.text((X0 + 30, y + 24), "AI chat", font=font(REG, 36), fill=MUTED)
         by = y + 90
         d.rounded_rectangle([X0 + 90, by, X1 - 20, by + bh], radius=30, fill=(48, 58, 120))
         shown, used, yy = prompt[: int(len(prompt) * typed)], 0, by + 30
         for ln in lines:
             d.text((X0 + 120, yy), shown[used: used + len(ln)], font=fp, fill=WHITE)
             used += len(ln) + 1
-            yy += 54
+            yy += 56
         if s.get("reply") and typed >= 1:
             r0 = max(0.2 + max(0.6, min(2.2, dur * 0.45)) + 0.3, beat(s, 1, 2, dur))
             ra = ease((lt - r0) / 0.4)
             if ra > 0:
-                fr = font(SEMI, 42)
-                rl = wrap(d, s["reply"], fr, X1 - X0 - 170)
                 ry = by + bh + 40 + int((1 - ra) * 40)
-                rh = 40 + len(rl) * 56 + 30
+                rh = 40 + rich_h(d, s["reply"], 42, X1 - X0 - 170, lh=56) + 30
                 d.rounded_rectangle([X0 + 10, ry, X1 - 110, ry + rh], radius=30, fill=(40, 44, 66))
-                yy = ry + 30
-                for ln in rl:
-                    d.text((X0 + 40, yy), ln, font=fr, fill=WHITE)
-                    yy += 56
+                draw_rich(d, s["reply"], 42, X0 + 40, ry + 30, X1 - X0 - 170, lh=56)
     elif k == "card":
         y = header(d, s.get("step"), s.get("title"), lt)
         b = card(d, s["card"], y, (lt - 0.05) / 0.35)
         nl = len(s.get("_caps") or [])
         if s.get("note") and lt >= (beat(s, nl - 1, nl, dur) if nl > 1 else 0.8):
-            for j, ln in enumerate(wrap(d, s["note"], font(SEMI, 40), X1 - X0)):
-                d.text((X0, b + 30 + j * 52), ln, font=font(SEMI, 40), fill=MUTED)
+            draw_rich(d, s["note"], 40, X0, b + 30, X1 - X0, color=MUTED, lh=52)
     elif k == "versus":
-        # drama format: "what we know" vs "what's rumoured", side by side rows
+        # drama format: "what we know" vs "what's rumoured", stacked boxes
         y = header(d, s.get("step"), s.get("title"), lt)
-        fl, fi = font(BOLD, 40), font(SEMI, 46)
+        fl, size = font(HEAVY, 40), 46
         for col_i, (blk, col) in enumerate([(s["known"], GREEN), (s["rumour"], ACCENT)]):
             a = ease((lt - beat(s, col_i, 2, dur)) / 0.35)
             if a <= 0:
                 continue
-            lines = [wrap(d, it, fi, X1 - X0 - 110) for it in blk["items"]]
-            h = 100 + sum(len(l) * 58 + 18 for l in lines) + 20
+            hs = [rich_h(d, it, size, X1 - X0 - 110, lh=58) for it in blk["items"]]
+            h = 100 + sum(x + 18 for x in hs) + 20
             yy0 = y + int((1 - a) * 50)
             d.rounded_rectangle([X0, yy0, X1, yy0 + h], radius=30, fill=PANEL, outline=col, width=5)
-            d.text((X0 + 36, yy0 + 30), blk["label"].upper(), font=fl, fill=col)
+            d.text((X0 + 36, yy0 + 30), plain(blk["label"]).upper(), font=fl, fill=col)
             yy = yy0 + 96
-            for l in lines:
+            for it in blk["items"]:
                 d.ellipse([X0 + 40, yy + 18, X0 + 56, yy + 34], fill=col)
-                for ln in l:
-                    d.text((X0 + 80, yy), ln, font=fi, fill=WHITE); yy += 58
-                yy += 18
+                yy = draw_rich(d, it, size, X0 + 80, yy, X1 - X0 - 110, lh=58) + 18
             y = yy0 + h + 36
     elif k == "steps":
         y = header(d, s.get("step"), s.get("title"), lt)
-        fi = font(BOLD, 58)
+        size = 56
         n = len(s["items"])
         for i, it in enumerate(s["items"]):
             a = ease((lt - beat(s, i, n, dur)) / 0.3)
@@ -249,23 +510,24 @@ def render_slide(s, lt, dur):
                 continue
             x = X0 + int((1 - a) * 60)
             d.ellipse([x, y + 4, x + 64, y + 68], fill=ACCENT)
-            num = str(i + 1)
-            d.text((x + 32 - d.textlength(num, font=font(BOLD, 44)) / 2, y + 10), num, font=font(BOLD, 44), fill=(20, 20, 30))
-            for j, ln in enumerate(wrap(d, it, fi, X1 - X0 - 100)):
-                d.text((x + 96, y + j * 70), ln, font=fi, fill=WHITE)
-            y += 70 * len(wrap(d, it, fi, X1 - X0 - 100)) + 40
+            num, fn = str(i + 1), font(HEAVY, 44)
+            d.text((x + 32 - d.textlength(num, font=fn) / 2, y + 10), num, font=fn, fill=INK)
+            y = draw_rich(d, it, size, x + 96, y, X1 - X0 - 100, lh=70) + 40
     elif k == "cta":
-        fb, fs = font(XBOLD, 110), font(SEMI, 60)
-        y = centered(d, wrap(d, s["big"], fb, X1 - X0), fb, 560, ACCENT, gap=1.1) + 50
+        big = s["big"]
+        y = draw_rich(d, big, 110, X0, 560, X1 - X0, color=WHITE if "*" in big else ACCENT,
+                      base=HEAVY, align="center", lh=121) + 50
         if s.get("sub"):
-            centered(d, wrap(d, s["sub"], fs, X1 - X0), fs, y, WHITE)
-    return img, d
+            draw_rich(d, s["sub"], 56, X0, y, X1 - X0, align="center", lh=72)
+    # punch-in on every slide change
+    img = zoom_frame(img, 1 + 0.06 * (1 - ease(lt / 0.22)))
+    return img, ImageDraw.Draw(img)
 
 def caption(d, words, frac):
     """Current spoken line, current word in yellow."""
     if not words:
         return
-    f = font(XBOLD, 62)
+    f = font(HEAVY, 62)
     cur = min(len(words) - 1, int(frac * len(words)))
     rows, row = [], []
     for i, w in enumerate(words):
@@ -291,6 +553,40 @@ def wav_dur(p):
 def run(*a, **k):
     subprocess.run(list(a), check=True, **k)
 
+def make_sfx(path, total, slides, sr=48000):
+    """Hit on frame 0, pop when the hook card lands, whoosh into each slide."""
+    n = int(total * sr)
+    out = np.zeros(n)
+    rng = np.random.default_rng(7)
+    def add(t0, sig):
+        i = int(t0 * sr)
+        if i < 0:
+            sig, i = sig[-i:], 0
+        m = min(len(sig), n - i)
+        if m > 0:
+            out[i:i + m] += sig[:m]
+    t = np.arange(int(0.7 * sr)) / sr
+    f = 40 + 90 * np.exp(-t * 9)
+    boom = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 5.5)
+    click = rng.standard_normal(len(t)) * np.exp(-t * 90) * 0.5
+    add(0, 0.9 * boom + click)
+    h = slides[0]
+    if h.get("kind") == "hook" and h.get("card"):
+        tp = np.arange(int(0.12 * sr)) / sr
+        add(h.get("card_at", 0.9), 0.35 * np.sin(2 * np.pi * 900 * tp) * np.exp(-tp * 40))
+    tw = np.arange(int(0.32 * sr)) / sr
+    env = np.minimum(1, tw / 0.24) ** 2 * np.minimum(1, (0.32 - tw) / 0.08)
+    noise = np.convolve(rng.standard_normal(len(tw)), np.ones(24) / 24, "same")
+    whoosh = noise * env * 1.6
+    for s in slides[1:]:
+        add(s["_t0"] - 0.24, whoosh)
+    st = np.stack([out, out], 1)
+    st = st / max(1e-6, np.abs(st).max()) * 0.5
+    with wave.open(path, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((st * 32767).astype("<i2").tobytes())
+
+# ---------- lints ----------
 def lint_hook(slides):
     """Warn when the first second asks the viewer to read too much (playbook: first-second hook)."""
     h = slides[0]
@@ -298,11 +594,11 @@ def lint_hook(slides):
     if h.get("kind") != "hook":
         warn.append("first slide is not a hook")
     else:
-        if len(h.get("big", "").split()) > 6:
+        if len(plain(h.get("big", "")).split()) > 6:
             warn.append("hook text over 6 words")
         if h.get("top"):
             warn.append("kicker line above the hook splits attention; drop 'top'")
-        if h.get("card") and len(h["card"].get("text", "").split()) > 12:
+        if h.get("card") and len(plain(h["card"].get("text", "")).split()) > 12:
             warn.append("hook card over 12 words; show the problem or payoff in a glance")
         first = h.get("lines", [[0, ""]])[0][1]
         if len(first.split()) > 9:
@@ -312,7 +608,7 @@ def lint_hook(slides):
     return warn
 
 def words(*xs):
-    return sum(len(str(x).split()) for x in xs if x)
+    return sum(len(plain(x).split()) for x in xs if x)
 
 def lint_text(slides):
     """User rule (2026-12-03): one idea per screen, little text, points revealed one by one."""
@@ -340,9 +636,34 @@ def lint_text(slides):
             warn.append(f"slide {n}: more than 3 points; split the slide")
         for it in items:
             if words(it) > 6:
-                warn.append(f"slide {n}: point over 6 words: {it[:40]}")
+                warn.append(f"slide {n}: point over 6 words: {plain(it)[:40]}")
     for w_ in warn:
         print("TEXT WARNING:", w_, file=sys.stderr)
+    return warn
+
+def _texts(s):
+    k, c = s.get("kind"), s.get("card") or {}
+    xs = [s.get("big"), s.get("sub"), s.get("title"), s.get("note"), s.get("reply"), c.get("text")]
+    xs += s.get("items") or []
+    if k == "versus":
+        xs += s["known"]["items"] + s["rumour"]["items"]
+    return [str(x) for x in xs if x]
+
+def lint_style(slides):
+    """User rule (2026-12-04): two fonts, bold only for what matters."""
+    warn = []
+    h = slides[0]
+    if h.get("kind") == "hook" and "*" not in h.get("big", ""):
+        warn.append("hook has no *key word*; star the one word that makes people stay")
+    for n, s in enumerate(slides, 1):
+        ts = _texts(s)
+        if any(t.count("*") % 2 for t in ts):
+            warn.append(f"slide {n}: unpaired * in on-screen text")
+        hi = sum(sum(1 for w in rich(t) if any(x for _, x in w)) for t in ts)
+        if hi > 3:
+            warn.append(f"slide {n}: {hi} highlighted words (max 3), bold stops standing out")
+    for w_ in warn:
+        print("STYLE WARNING:", w_, file=sys.stderr)
     return warn
 
 def main():
@@ -353,6 +674,7 @@ def main():
     slides = spec["slides"]
     lint_hook(slides)
     lint_text(slides)
+    lint_style(slides)
     LEAD, GAP, TAIL = 0.08, 0.18, 0.15   # tighter than the news pipeline: no dead air
     # 1) voice each line, trim edge silence
     n = 0
@@ -416,9 +738,11 @@ def main():
         "lowpass=f=1800,aecho=0.8:0.6:90|180:0.25|0.15", f"{wd}/bed.wav")
     run("ffmpeg", "-y", "-v", "error", "-i", f"{wd}/vo.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000",
         "-ac", "2", f"{wd}/von.wav")
-    run("ffmpeg", "-y", "-v", "error", "-i", f"{wd}/von.wav", "-i", f"{wd}/bed.wav", "-filter_complex",
+    make_sfx(f"{wd}/sfx.wav", total, slides)
+    run("ffmpeg", "-y", "-v", "error", "-i", f"{wd}/von.wav", "-i", f"{wd}/bed.wav", "-i", f"{wd}/sfx.wav", "-filter_complex",
         f"[1:a]aformat=channel_layouts=stereo,volume=-14dB[b];[b][0:a]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[bd];"
-        f"[0:a][bd]amix=inputs=2:duration=first:normalize=0,apad=whole_dur={total}[a]",
+        f"[2:a]aformat=channel_layouts=stereo,volume=-6dB[fx];"
+        f"[0:a][bd][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.89,apad=whole_dur={total}[a]",
         "-map", "[a]", "-t", f"{total:.3f}", "-ar", "48000", f"{wd}/mix.wav")
     run("ffmpeg", "-y", "-v", "error", "-i", silent, "-i", f"{wd}/mix.wav", "-map", "0:v", "-map", "1:a",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out)

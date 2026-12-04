@@ -51,7 +51,7 @@ Our Reels average under 4 s watched, so the first second decides everything. The
 - **One visual, readable in a glance**: the bad output, the result, or the claim, 12 words max. Not a paragraph.
 - **Voice starts on frame 0 with the stakes or the payoff, 9 words max**: "Your resume gets skipped for one line." / "This prompt writes your cover letter." Never a setup sentence.
 - **Promise the payoff and its speed** in the second line: "Fix it in 20 seconds." / "Here's the proof."
-- **Motion in the first 0.3 s** (the punch-in already does this) and a new visual by 2.5 s.
+- **Motion in the first 0.3 s** (the renderer's crash zoom and word slam do this) and a new visual by 2.5 s.
 - The renderer prints `HOOK WARNING` lines when a spec breaks these; fix them before posting.
 
 ## One idea per screen (user rule, 2026-12-03)
@@ -60,6 +60,24 @@ The user's feedback: too much information in one frame. Every Reel follows this:
 - **Reveal points one by one, as the voice reaches them.** Never show a whole list at once. The renderer does this: list items appear with their spoken line, the second fact-vs-rumour box with the second line, a card's note with the last line, and the hook card about 0.9 s after the hook text.
 - **20 words or fewer on screen** per slide (captions not counted), **3 points max**, **6 words per point**, **14 words per card**. A chat prompt meant to be copied may run to 30 words, with the title and reply kept to 14.
 - The renderer prints `TEXT WARNING` lines when a spec breaks these; rewrite and render again until there are none.
+
+## Hook motion and overlays (user ask, 2026-12-04)
+The user asked for a hook that makes people stay, built from background overlays and keyframes. The renderer now does all of this on every hook slide; the spec only picks the key word and the extra effects:
+- **Crash zoom:** the background (with a faint tech grid so the motion shows) starts zoomed in about 1.4x and snaps back in 0.75 s, then keeps a slow push.
+- **Word slam:** hook words land one by one, 0.05 s apart, from 1.5x with a small overshoot. The whole hook is readable by about 0.4 s.
+- **Marker on the key word:** star the one word or phrase that makes people stay (`"Is your phone *listening*?"`). A yellow marker sweeps behind it right after it lands, with a short shake.
+- **Always on:** a soft flash on frame 0, a light sweep across the frame (0.1-0.7 s), a warm spotlight behind the hook text, a dark vignette on every slide.
+- **Optional `fx` list on the hook:** `"rec"` (camera REC dot, running timecode and viewfinder corners: drama and "is it true?" Shorts), `"glitch"` (RGB split on frame 0 and when the card lands: drama), `"scan"` (a light bar running down the frame: tips).
+- **Hook card punch:** the example card zooms in from 1.2x with a pop sound at `card_at`.
+- **Every other slide** opens with a quick punch-in and a whoosh, so there is a beat of motion on each change.
+- **Sound:** a low hit on frame 0, a pop on the hook card, a whoosh into each slide, mixed under the voice.
+
+## Two fonts (user rule, 2026-12-04)
+Exactly two fonts in every Reel:
+- **Bold (Inter Display Black):** the hook, slide titles, captions, and highlighted words.
+- **Regular (Inter Regular):** everything else: card text, list points, labels, notes, the chat prompt.
+- **Highlight with stars:** wrap the words that matter in `*stars*` in any on-screen text. Starred words turn bold and yellow. Use 1 to 3 per screen; more and nothing stands out.
+- The renderer prints `STYLE WARNING` when the hook has no starred word, a screen has more than 3 highlighted words, or a `*` is unpaired.
 
 ## Script structure (20-30 s)
 1. **Hook** (1.5-2.5 s): the formula line + problem or payoff visual.
@@ -132,8 +150,9 @@ Story bank (checked 2026-12-02):
 - Apple vs OpenAI trade secrets: Apple sued July 10, 2026 (allegations about recruiting and a kept laptop); OpenAI denies and says Apple hasn't shown anything was stolen (Aug 31 filing); judge allowed expedited discovery (Oct). Still pending; keep every line as "Apple says" / "OpenAI says".
 
 ## Pre-publish checklist
-- [ ] Hook text readable at frame 0, muted.
-- [ ] No HOOK WARNING or TEXT WARNING lines from the renderer.
+- [ ] Hook readable by 0.4 s, muted.
+- [ ] No HOOK WARNING, TEXT WARNING or STYLE WARNING lines from the renderer.
+- [ ] The hook's key word is starred, and the hook has a fitting `fx` (rec/glitch for drama, scan for tips).
 - [ ] Payoff on screen before 70% of the runtime.
 - [ ] Every claim and tool feature checked today; no invented stats.
 - [ ] Example numbers labelled as examples.

@@ -3,7 +3,7 @@
  "slides": [
   {
    "kind": "hook",
-   "big": "Stop writing your resume like this",
+   "big": "Stop writing your resume *like this*",
    "card": {
     "style": "bad",
     "label": "Your bullet",
@@ -15,12 +15,15 @@
      "Stop writing your resume like this."
     ]
    ],
-   "min": 2.6
+   "min": 2.6,
+   "fx": [
+    "scan"
+   ]
   },
   {
    "kind": "chat",
    "step": "STEP 1",
-   "title": "Paste this prompt",
+   "title": "Paste this *prompt*",
    "prompt": "Rewrite my resume bullet as: action verb + what I built + a number that shows impact. If a number is missing, ask me for it. Bullet:",
    "lines": [
     [
@@ -37,7 +40,7 @@
   {
    "kind": "chat",
    "step": "STEP 2",
-   "title": "Give it real numbers",
+   "title": "Give it *real numbers*",
    "prompt": "Responsible for working on backend APIs.",
    "reply": "How many APIs? How many users? How much faster?",
    "lines": [
@@ -59,7 +62,7 @@
    "card": {
     "style": "good",
     "label": "New bullet",
-    "text": "Built 6 Node.js APIs for 20K daily requests; cut latency 40%."
+    "text": "Built 6 Node.js APIs for 20K daily requests; cut latency *40%*."
    },
    "note": "Example numbers. Use your own.",
    "lines": [
@@ -73,9 +76,9 @@
   {
    "kind": "steps",
    "step": "STEP 3",
-   "title": "Do this tonight",
+   "title": "Do this *tonight*",
    "items": [
-    "Fix your top 3 bullets",
+    "Fix your *top 3* bullets",
     "Use only real numbers",
     "Ask a senior to check it"
    ],
@@ -93,7 +96,7 @@
   },
   {
    "kind": "cta",
-   "big": "Save this.",
+   "big": "*Save* this.",
    "sub": "Follow CareerSaathi for AI tips you can use today",
    "lines": [
     [

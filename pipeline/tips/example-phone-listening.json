@@ -3,7 +3,7 @@
  "slides": [
   {
    "kind": "hook",
-   "big": "Is your phone listening?",
+   "big": "Is your phone *listening*?",
    "card": {
     "style": "bad",
     "label": "An ad company's claim",
@@ -17,7 +17,11 @@
      "An ad company said its AI could hear you."
     ]
    ],
-   "min": 2.8
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ]
   },
   {
    "kind": "card",
@@ -26,7 +30,7 @@
    "card": {
     "style": "plain",
     "label": "Active Listening",
-    "text": "Sold to advertisers as AI that hears conversations."
+    "text": "Sold to advertisers as AI that *hears conversations*."
    },
    "lines": [
     [
@@ -43,11 +47,11 @@
   {
    "kind": "card",
    "step": "THE TWIST",
-   "title": "Then the FTC checked",
+   "title": "Then the *FTC* checked",
    "card": {
     "style": "good",
     "label": "FTC, May 2026",
-    "text": "It never listened. No voice data at all."
+    "text": "It *never listened*. No voice data at all."
    },
    "lines": [
     [
@@ -60,11 +64,11 @@
   {
    "kind": "card",
    "step": "WHAT IT REALLY WAS",
-   "title": "Resold email lists",
+   "title": "Resold *email lists*",
    "card": {
     "style": "plain",
     "label": "Settlement",
-    "text": "Three firms paid $930,000."
+    "text": "Three firms paid *$930,000*."
    },
    "lines": [
     [
@@ -85,13 +89,13 @@
    "known": {
     "label": "Confirmed",
     "items": [
-     "The pitch was fake"
+     "The pitch was *fake*"
     ]
    },
    "rumour": {
     "label": "Not proven",
     "items": [
-     "Phones record you for ads"
+     "Phones *record you* for ads"
     ]
    },
    "lines": [
@@ -109,9 +113,9 @@
   {
    "kind": "steps",
    "step": "DO THIS NOW",
-   "title": "Check your mic access",
+   "title": "Check your *mic access*",
    "items": [
-    "Settings, then Privacy, then Microphone",
+    "Settings, then Privacy, then *Microphone*",
     "Turn off unneeded apps"
    ],
    "lines": [
@@ -128,7 +132,7 @@
   },
   {
    "kind": "cta",
-   "big": "Send this to that friend.",
+   "big": "Send this to *that friend*.",
    "sub": "Follow CareerSaathi",
    "lines": [
     [
