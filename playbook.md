@@ -137,6 +137,8 @@ Max 3 steps. If it needs more, split into two Shorts.
 ## Drama and "is it true?" Shorts (added 2026-12-02)
 A second format next to tips: an AI story people already argue about, settled with sources, ending in something the viewer can do. It works because it opens a question everyone has an opinion on ("is my phone listening?") and closes it with a twist.
 
+**Daily mix (user, 2026-12-04): all 3 daily Shorts are fact-checked dramas, no tips Shorts.** The sourcing rules below matter more than ever: if fewer than 3 stories are solid on a day, make fewer rather than stretch one. Tips sections of this playbook still apply to the do-this-now slide each drama ends on.
+
 Rules (non-negotiable):
 - Every claim traces to a primary or reputable source read the same day (regulator press release, court filing, major outlet). Put the source and date on screen ("FTC, May 2026").
 - Show **what we know vs what's rumoured** on its own slide (`versus` kind). Never present an unproven theory as fact.

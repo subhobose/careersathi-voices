@@ -2,6 +2,8 @@
 
 Prepared 2026-12-03, finalised 2026-12-04. The user approved the switch on 2026-12-04 ("Okay", then "Finalize this"). The main chat applies the prompt below to the routine.
 
+**Update 2026-12-04:** the user then changed the mix to all fact-checked dramas, no tips ("No all fact checked dramas"). The main chat updated the live routine prompt; the copy below still shows the earlier 2-tips-plus-1-drama mix and is kept as a record.
+
 ## Why
 - Buffer shows every Reel losing viewers in the first 2-4 seconds (news 1.9-3.6 s, tips 1.9-3.6 s). The first second is the bottleneck.
 - The user said tips people can copy beat news. The only Reel with saves is a tips Reel.
