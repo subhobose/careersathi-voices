@@ -28,12 +28,20 @@ Send this to a friend who's worried about AI layoffs.
 
 ## 3. 3-openai-apple-secrets.mp4 (9:00 PM)
 **YouTube title:** Did OpenAI take Apple's secrets? Judge leans Apple
-**YouTube description:** Verdict: Apple sued OpenAI in July 2026 alleging ex-employees took hardware secrets; OpenAI calls it groundless and retaliatory. In October the judge said he's "highly likely" to grant Apple an injunction. No verdict on theft (Axios, Bloomberg Government, 9to5Mac).
+**YouTube description:** Verdict: Apple sued OpenAI in July 2026 alleging ex-employees took hardware secrets; OpenAI calls it groundless and retaliatory. In October the judge said he's "highly likely" to grant Apple an injunction. No verdict on theft (Bloomberg Government, 9to5Mac).
 #shorts #apple #openai #lawsuit #techcareers
 
 **Instagram caption:**
 Did OpenAI take Apple's secrets?
-Verdict: Apple says ex-employees took hardware secrets to OpenAI; OpenAI calls the claims groundless and retaliatory. In October 2026 the judge said he's "highly likely" to grant Apple a preliminary injunction (Bloomberg Government, Axios, 9to5Mac). Any theft is not proven; there's no verdict.
+Verdict: Apple says ex-employees took hardware secrets to OpenAI; OpenAI calls the claims groundless and retaliatory. In October 2026 the judge said he's "highly likely" to grant Apple a preliminary injunction (Bloomberg Government, 9to5Mac). Any theft is not proven; there's no verdict.
 Switching jobs soon? What would you never take with you?
 Send this to a friend who's switching jobs.
 #apple #openai #techcareers #ai #factcheck
+
+## Buffer drafts
+- 2, YouTube, 6b126738d629580522964f11, 2026-12-04T18:30:00+05:30
+- 2, Instagram, 6b126739cdf2d3a041371881, 2026-12-04T18:30:00+05:30
+- 3, YouTube, 6b1267398bc82fb2c611f709, 2026-12-04T21:00:00+05:30
+- 3, Instagram, 6b12673ad3e9383dde56ea74, 2026-12-04T21:00:00+05:30
+- 1, YouTube, 6b12673a8bc82fb2c611f752, 2026-12-05T11:00:00+05:30
+- 1, Instagram, 6b126740cdf2d3a0413719da, 2026-12-05T11:00:00+05:30
