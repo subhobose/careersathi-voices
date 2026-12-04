@@ -17,6 +17,49 @@ Instagram metrics refresh about once a day; YouTube gives views only.
 - The only Reel with saves and likes is the 5-prompts tips Reel: a list people want to keep.
 - Next test: the first-second hook rules below, for a week, then compare average watch time per format.
 
+## Growth sprint: 100 followers by Dec 13 (added 2026-12-04)
+The user's goal: 100 followers and at least one well-viewed Reel by the end of the week of Dec 7.
+
+Numbers from Buffer, read 2026-12-04 ~8:30 PM IST (Instagram metrics last refreshed Dec 3 ~5 AM IST):
+| Reel | Type | IG views | IG avg watch | YT views |
+|---|---|---|---|---|
+| 5 AI interview prompts (Dec 1, posted in-app) | tips | 170 | 3.6 s, 3 saves | 100 |
+| Resume bullet prompt (Dec 2) | tips | 147 | 1.0 s | 29 |
+| GPT-5 API shutdown (Dec 2) | news | 83 | 1.8 s | 111 |
+| OpenAI vs ANI (Dec 2) | news | 62 | 3.1 s | 72 |
+| Anthropic delays Claude (Dec 2) | news | 50 | 3.4 s | - |
+| Phone listening (Dec 2, IG only) | personal-stakes myth | a few plays | **13.6 s** | - |
+| Amazon Ergo (Dec 3) | company drama | 11 | 2.8 s | 69 |
+| DSA hints prompt (Dec 3) | tips | 2 | 1.0 s | 30 |
+YouTube channel total: 392 views, 7 Shorts. Follower counts aren't visible without signing in; the user has them.
+
+What it means:
+- **Instagram stopped pushing us.** Reels went from 50-170 views (Dec 1-2) to 2-11 (Dec 3). Each Reel is shown to a small test audience first; when they swipe in 1-3 s, it goes no further. Retention is the whole game, not volume.
+- **The one Reel that held people was about the viewer's own phone** (13.6 s on a 27 s Reel). Company news (Ergo, Apple vs OpenAI, TCS, funding) is "their" story; "Is your phone listening?" is "my" story. Small sample, but it's the only signal above 4 s.
+- YouTube is steadier (25-111 per Short) and less punishing; it's the slow, safe base.
+
+Rules for the sprint (on top of everything above):
+1. **Pick myths about the viewer's own phone, job, resume, salary or data.** The hook is a claim they've heard and half-believe, ideally with a number ("Bots reject 75% of resumes?"). Company news only if the hook turns it into "you" ("Is AI coming for your IT job?").
+2. **Series name for a reason to follow:** say "Is it true?" in the caption's first line and the end card's follow line ("Follow for more myths, busted").
+3. **20-25 s.** Every second over costs retention.
+4. **Comment question from their own life** ("Ever been rejected within minutes of applying?"), not an opinion poll about a company.
+5. **YouTube cap:** YouTube refuses a 4th Short inside any 24 hours (inferred from Buffer's errors: Dec 3 6:30 PM, 9 PM and Dec 4 1 PM went out; Dec 4 6:30 PM was refused). Never schedule more than 3 YouTube posts in any rolling 24 hours, counting ones already scheduled; leave 8 hours between them.
+6. Breakout candidate made 2026-12-04: "Bots reject 75% of resumes?" (content/breakout/).
+
+Story leads for the week (unchecked: verify each against primary sources on the day before using it):
+- "Recruiters look at your resume for only 6 seconds?" (Ladders eye-tracking study)
+- "AI will take 300 million jobs?" (Goldman Sachs 2023 said jobs exposed to automation, not lost)
+- "Does incognito mode hide you?" (Google's 2024 settlement over Incognito tracking)
+- "Does closing apps save battery?" (Apple and Google support pages)
+
+What only the user can do (no bots, no bought followers, no mass DMs):
+- Share each new Reel to their own Instagram story and WhatsApp status, and in groups they're already in, so the first viewers are people who watch to the end.
+- Profiles: Instagram bio saying who it's for and the promise; pin the 3 best Reels. YouTube: replace the auto handle (@CareerSathi-p1p), add a description, link Instagram.
+- YouTube: phone verification (Settings > Channel > Feature eligibility) unlocks intermediate features; higher daily upload limits are in the advanced tier, which also needs channel history or ID (support.google.com, read 2026-12-04).
+- Reply to every comment in the first hour; 10 minutes a day of genuine comments on bigger Indian career and tech creators' Reels.
+- Ask one friend with a following to be a Collab partner on the breakout Reel (posted from the Instagram app).
+- Trial reels (shown to non-followers only) need 200 followers on a creator account (Buffer, Nov 2026), so they come after the goal.
+
 ## What top creators do (research summary)
 - **Hook lands in 1-2.5 s**, stacked three ways: a 3-7 word text hook on screen from frame 0, a 5-10 word spoken hook, and a visual that shows the problem or the payoff (vidIQ, Opus).
 - **First frame = thumbnail.** High contrast, readable muted. About half of Reels are watched with sound off, so the frame must work silent (Buffer, citing Instagram's Adam Mosseri).
