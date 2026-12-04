@@ -3,3 +3,6 @@
 - 2026-12-02: Anthropic delays its next Claude model to January for safety (AI news in 30 seconds)
 - 2026-12-02: Resume bullet fixer prompt (tips format, first one)
 - 2026-12-02 drama: phone listening / CMG Active Listening FTC settlement (drafts)
+- 2026-12-04 drama: dead internet theory / Imperva Bad Bot Report 2026 (53% automated traffic)
+- 2026-12-04 drama: did AI cause TCS's ~12,000 job cuts (CEO says skill mismatch)
+- 2026-12-04 drama: Apple vs OpenAI trade secrets (judge "highly likely" to grant injunction, Oct 2026)

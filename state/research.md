@@ -14,3 +14,11 @@ Today's plan: copy question and contradiction hooks with the payoff inside the v
 - Buffer early snapshot of the first Short's Instagram Reel: 1.8 s average watch time. The opening loses people.
 - Research (vidiq.com, opus.pro, socialmediaexaminer.com, overseeros.com, 1of10.com, buffer.com, dev.to, fluxnote.io): hook in 1-2.5 s with 3-7 words on screen from frame 0; show the problem or payoff in the first frame; 20-30 s; captions burned in; close in 1-2 s with no subscribe ask; Instagram ranks on watch time, likes and sends.
 - Made a tips Short with the new pipeline (pipeline/tips/make_tips.py): resume bullet fixer prompt, 21.9 s.
+
+## 2026-12-04 (Fri)
+- Thales Imperva Bad Bot Report 2026: automated traffic was more than 53% of web traffic in 2025 (51% the year before), humans 47%; AI agents are driving it. Measures traffic, not people or accounts. (imperva.com, securityweek.com, itpro.com)
+- TCS: about 12,000 job cuts (~2% of staff) announced July 2025, phased over FY26; CEO K Krithivasan: "This is not because of AI giving some 20 percent productivity gains... skill mismatch". Analysts still argue AI's role. (businesstoday.in, angelone.in, analyticsindiamag.com)
+- Apple v. OpenAI (N.D. Cal., Judge Edward Davila): sued July 2026; OpenAI calls claims "groundless and retaliatory"; Oct 13 partial expedited discovery; Oct 14 judge "highly likely" to grant a preliminary injunction, OpenAI agreed to stop using the disputed information during the case; Oct 27 more discovery granted. No formal injunction or verdict reported in what I read. (news.bgov.com, cryptobriefing.com, axios.com, 9to5mac.com)
+- Stats: phone-listening drama shows 13.6 s average IG watch time (tiny sample, Buffer views read 0); "Stop doing X" tips hooks sit at about 1 s.
+Today's plan: three dramas (bots, TCS layoffs, Apple vs OpenAI), question hooks, verdict on the versus slide by ~60% of runtime, hook cards unstruck so allegations aren't shown as false. TCS in the 6:30 PM slot.
+- Re-check (chat thread, 2026-12-04): all three hold. Imperva's blog says 53% of web traffic, not requests or accounts, so the bots card now says "share of web traffic". No formal injunction or verdict in Apple v. OpenAI found after the Oct 14 hearing and Oct 27 discovery order.

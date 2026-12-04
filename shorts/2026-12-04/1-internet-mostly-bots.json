@@ -1,0 +1,128 @@
+{
+ "title": "Is the internet mostly bots? Imperva checked",
+ "slides": [
+  {
+   "kind": "hook",
+   "big": "Is the internet *mostly bots*?",
+   "card": {
+    "style": "bad",
+    "label": "Dead internet theory",
+    "text": "Most people you see online are bots."
+   },
+   "card_at": 0.9,
+   "lines": [
+    [
+     0.92,
+     "They say the internet is mostly bots now."
+    ]
+   ],
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ],
+   "strike": false
+  },
+  {
+   "kind": "card",
+   "step": "THE DATA",
+   "title": "Bad Bot Report *2026*",
+   "card": {
+    "style": "plain",
+    "label": "Thales Imperva, 2025 data",
+    "text": "Bots made *53%* of web traffic."
+   },
+   "lines": [
+    [
+     0.93,
+     "A 2026 security report from Thales Imperva checked."
+    ],
+    [
+     0.95,
+     "Bots made fifty three percent of web traffic in 2025."
+    ]
+   ],
+   "min": 4.4
+  },
+  {
+   "kind": "card",
+   "step": "THE CATCH",
+   "title": "Traffic, not *people*",
+   "card": {
+    "style": "good",
+    "label": "What it measures",
+    "text": "Share of web traffic. Not *accounts*."
+   },
+   "lines": [
+    [
+     0.93,
+     "But it measures share of web traffic."
+    ],
+    [
+     0.95,
+     "Not posts, and not accounts."
+    ]
+   ],
+   "min": 3.6
+  },
+  {
+   "kind": "versus",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
+   "known": {
+    "label": "Confirmed",
+    "items": [
+     "*53%* of traffic is bots"
+    ]
+   },
+   "rumour": {
+    "label": "Not proven",
+    "items": [
+     "Most *people* online are bots"
+    ]
+   },
+   "lines": [
+    [
+     0.93,
+     "So more than half of web traffic is bots."
+    ],
+    [
+     0.95,
+     "That doesn't prove most people online are."
+    ]
+   ],
+   "min": 3.8
+  },
+  {
+   "kind": "steps",
+   "step": "DO THIS NOW",
+   "title": "Check *before* you argue",
+   "items": [
+    "Open the profile first",
+    "No history? *Don't reply*"
+   ],
+   "lines": [
+    [
+     0.93,
+     "Before you argue in the comments, open the profile."
+    ],
+    [
+     0.95,
+     "No history? Don't reply."
+    ]
+   ],
+   "min": 3.6
+  },
+  {
+   "kind": "cta",
+   "big": "Send this to *that friend*.",
+   "sub": "Follow for AI myths, *busted*",
+   "lines": [
+    [
+     0.92,
+     "Send this to your bot-spotting friend."
+    ]
+   ]
+  }
+ ]
+}

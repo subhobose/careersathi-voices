@@ -1,0 +1,128 @@
+{
+ "title": "Did AI take 12,000 TCS jobs?",
+ "slides": [
+  {
+   "kind": "hook",
+   "big": "Did AI take *TCS* jobs?",
+   "card": {
+    "style": "bad",
+    "label": "The viral claim",
+    "text": "TCS cut 12,000 jobs because of AI."
+   },
+   "card_at": 0.9,
+   "lines": [
+    [
+     0.92,
+     "TCS cut twelve thousand jobs. Was it AI?"
+    ]
+   ],
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ],
+   "strike": false
+  },
+  {
+   "kind": "card",
+   "step": "THE CUTS",
+   "title": "TCS, July 2025",
+   "card": {
+    "style": "plain",
+    "label": "What TCS announced",
+    "text": "About *12,000 jobs*, roughly 2% of staff."
+   },
+   "lines": [
+    [
+     0.93,
+     "In July 2025, TCS said it would cut about twelve thousand jobs."
+    ],
+    [
+     0.95,
+     "Roughly two percent of its workforce."
+    ]
+   ],
+   "min": 4.4
+  },
+  {
+   "kind": "card",
+   "step": "TCS SAYS",
+   "title": "Not *AI*, says the CEO",
+   "card": {
+    "style": "good",
+    "label": "CEO K Krithivasan",
+    "text": "\"Not because of AI.\" A *skill mismatch*, he says."
+   },
+   "lines": [
+    [
+     0.93,
+     "But CEO K Krithivasan said it's not because of AI."
+    ],
+    [
+     0.95,
+     "He blamed a skill mismatch."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "versus",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
+   "known": {
+    "label": "Confirmed",
+    "items": [
+     "About *12,000* jobs cut"
+    ]
+   },
+   "rumour": {
+    "label": "Not proven",
+    "items": [
+     "*AI caused* these cuts"
+    ]
+   },
+   "lines": [
+    [
+     0.93,
+     "Confirmed: the cuts are real."
+    ],
+    [
+     0.95,
+     "Not proven: that AI caused them."
+    ]
+   ],
+   "min": 3.8
+  },
+  {
+   "kind": "steps",
+   "step": "DO THIS NOW",
+   "title": "Close your *skill gap*",
+   "items": [
+    "Compare skills with 5 JDs",
+    "Learn the top *missing* one"
+   ],
+   "lines": [
+    [
+     0.93,
+     "So compare your skills with five job posts."
+    ],
+    [
+     0.95,
+     "Then learn the top one you're missing."
+    ]
+   ],
+   "min": 3.8
+  },
+  {
+   "kind": "cta",
+   "big": "Send this to *that friend*.",
+   "sub": "Follow for AI job myths, *busted*",
+   "lines": [
+    [
+     0.92,
+     "Send this to a friend fearing layoffs."
+    ]
+   ]
+  }
+ ]
+}
