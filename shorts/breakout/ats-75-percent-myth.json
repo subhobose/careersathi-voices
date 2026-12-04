@@ -1,0 +1,149 @@
+{
+ "title": "Does ATS reject 75% of resumes? Recruiters answered.",
+ "slides": [
+  {
+   "kind": "hook",
+   "big": "Bots reject *75%* of resumes?",
+   "card": {
+    "style": "bad",
+    "label": "The viral claim",
+    "text": "75% of resumes never reach a human."
+   },
+   "strike": false,
+   "card_at": 0.9,
+   "lines": [
+    [
+     0.92,
+     "You've heard bots reject 75% of resumes."
+    ]
+   ],
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ]
+  },
+  {
+   "kind": "card",
+   "step": "THE SOURCE",
+   "title": "Where *75%* came from",
+   "card": {
+    "style": "plain",
+    "label": "Preptel",
+    "text": "A firm that shut down in *2013*."
+   },
+   "lines": [
+    [
+     0.93,
+     "That number traces to Preptel, which shut in 2013."
+    ],
+    [
+     0.95,
+     "No one has found data behind it."
+    ]
+   ],
+   "min": 4.6
+  },
+  {
+   "kind": "card",
+   "step": "THE TWIST",
+   "title": "Then recruiters were asked",
+   "card": {
+    "style": "good",
+    "label": "Enhancv, 25 US recruiters, 2025",
+    "text": "*23 of 25*: no auto-reject for format."
+   },
+   "lines": [
+    [
+     0.93,
+     "Then 25 US recruiters were asked."
+    ],
+    [
+     0.95,
+     "23 said their system doesn't auto-reject."
+    ]
+   ],
+   "min": 4.4
+  },
+  {
+   "kind": "card",
+   "step": "WHAT REALLY CUTS YOU",
+   "title": "The *real* filter",
+   "card": {
+    "style": "plain",
+    "label": "Recruiters say",
+    "text": "*Knockout questions*, and hundreds of applicants."
+   },
+   "lines": [
+    [
+     0.93,
+     "What cuts you is knockout questions."
+    ],
+    [
+     0.95,
+     "And hundreds of applicants per job."
+    ]
+   ],
+   "min": 3.8
+  },
+  {
+   "kind": "versus",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
+   "known": {
+    "label": "Confirmed",
+    "items": [
+     "No source for *75%*"
+    ]
+   },
+   "rumour": {
+    "label": "Not proven",
+    "items": [
+     "Bots *reject most* resumes"
+    ]
+   },
+   "lines": [
+    [
+     0.93,
+     "The 75% claim has no source."
+    ],
+    [
+     0.95,
+     "But it's one small US study."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "steps",
+   "step": "DO THIS NOW",
+   "title": "Beat the real filter",
+   "items": [
+    "Answer knockouts *honestly*",
+    "Apply in the first *3 days*"
+   ],
+   "lines": [
+    [
+     0.93,
+     "Answer knockout questions honestly."
+    ],
+    [
+     0.95,
+     "And apply in the first three days."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "cta",
+   "big": "Send this to a *job hunter*.",
+   "sub": "Follow for career myths, *busted*",
+   "lines": [
+    [
+     0.95,
+     "Send this to the friend who blames the bots."
+    ]
+   ]
+  }
+ ]
+}
