@@ -1,6 +1,6 @@
-# Proposed change to the routine "CareerSaathi Shorts and Reels, 3 a day"
+# Change to the routine "CareerSaathi Shorts and Reels, 3 a day" (final)
 
-Prepared 2026-12-03 for the user's approval. Nothing has been changed yet; the main chat updates the routine only after the user says yes.
+Prepared 2026-12-03, finalised 2026-12-04. The user approved the switch on 2026-12-04 ("Okay", then "Finalize this"). The main chat applies the prompt below to the routine.
 
 ## Why
 - Buffer shows every Reel losing viewers in the first 2-4 seconds (news 1.9-3.6 s, tips 1.9-3.6 s). The first second is the bottleneck.
@@ -15,8 +15,10 @@ Prepared 2026-12-03 for the user's approval. Nothing has been changed yet; the m
 5. Read real watch-time numbers from Buffer each run (list_posts with includeMetrics) and log them to `state/stats.md`.
 6. Respect Buffer's limit of 3 YouTube posts a day, counting posts already scheduled.
 7. One idea per screen, points revealed one by one with the voice, 20 words or fewer per screen (the user's rule; the renderer enforces it).
-9. Hook motion and two fonts (the user's ask, 2026-12-04): star the hook's key word, pick a hook fx, bold font only for highlights (playbook "Hook motion and overlays" and "Two fonts").
-8. Captions follow the playbook: the prompt in copyable text, 3-5 hashtags, a "send this to a friend" line.
+8. Hook motion and two fonts (the user's ask, 2026-12-04): star the hook's key word, pick a hook fx, bold font only for highlights (playbook "Hook motion and overlays" and "Two fonts"). The easy-to-read look (short caption chunks, bigger centred text, progress segments) is built into the renderer.
+9. End-card follow line names the payoff in 6 words or fewer, never a bare "Follow CareerSaathi".
+10. Captions follow the playbook: the prompt in copyable text, 3-5 hashtags, a "send this to a friend" line.
+11. The two fonts ship in the repo (pipeline/tips/fonts/), so the run needs no font install.
 
 Everything else stays: drafts only, no sign-ins, same slots, same message format.
 
@@ -26,8 +28,8 @@ You make 3 new short vertical videos a day for the user's faceless, AI-voiced ch
 
 Files: this run cannot see the shared project folder, so everything lives in the user's public GitHub repo https://github.com/subhobose/careersathi-voices. Clone branch claude/project-thread-yqk0l5 into a scratch dir at the start (git clone -b claude/project-thread-yqk0l5). Read these first:
 - playbook.md: the rules for hooks, structure, pacing, captions, the drama format and the topic bank. Follow it. The section "First-second hook (v2)" matters most: our Reels lose most viewers in the first 2-4 seconds.
-- pipeline/tips/make_tips.py renders a voiced, captioned 1080x1920 Short from a JSON spec: python3 -I pipeline/tips/make_tips.py spec.json out.mp4 workdir. Slide kinds: hook, chat, card, versus, steps, cta. Examples: pipeline/tips/example-resume-bullets.json (tips) and pipeline/tips/example-phone-listening.json (drama). It uses pipeline/voice-pipeline/kok.py and bed.py.
-- Kokoro setup each run: python3 -m pip install kokoro-onnx soundfile, then download kokoro-v1.0.onnx and voices-v1.0.bin from the GitHub release "model-files-v1.0" of the thewh1teagle/kokoro-onnx repository into /tmp/kokoro/. GitHub is reachable; Hugging Face and YouTube are not. Install nothing else beyond widely used Python libraries the pipeline already uses.
+- pipeline/tips/make_tips.py renders a voiced, captioned 1080x1920 Short from a JSON spec (its two fonts are bundled in pipeline/tips/fonts/): python3 -I pipeline/tips/make_tips.py spec.json out.mp4 workdir. Slide kinds: hook, chat, card, versus, steps, cta. Examples: pipeline/tips/example-resume-bullets.json (tips) and pipeline/tips/example-phone-listening.json (drama). It uses pipeline/voice-pipeline/kok.py and bed.py.
+- Setup each run: python3 -m pip install kokoro-onnx soundfile pillow numpy, then download kokoro-v1.0.onnx and voices-v1.0.bin from the GitHub release "model-files-v1.0" of the thewh1teagle/kokoro-onnx repository into /tmp/kokoro/. GitHub is reachable; Hugging Face and YouTube are not. Install nothing else beyond widely used Python libraries the pipeline already uses.
 - state/stats.md (per-video numbers), state/research.md (running research log), state/topics-used.md (topics already used).
 
 Each run:

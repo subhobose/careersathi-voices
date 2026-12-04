@@ -49,9 +49,10 @@ VP = os.path.join(HERE, "..", "voice-pipeline")
 W, H, FPS = 1080, 1920, 30
 _FD = "/usr/share/fonts/opentype/inter/"
 # exactly two fonts
-HEAVY = next(p for p in [_FD + "InterDisplay-Black.otf", _FD + "Inter-Black.otf", _FD + "Inter-ExtraBold.otf",
+_BF = os.path.join(HERE, "fonts") + "/"   # bundled copies, so any machine renders the same
+HEAVY = next(p for p in [_BF + "InterDisplay-Black.otf", _FD + "InterDisplay-Black.otf", _FD + "Inter-Black.otf", _FD + "Inter-ExtraBold.otf",
                          _FD + "Inter-Bold.otf"] if os.path.exists(p))
-REG = next(p for p in [_FD + "Inter-Medium.otf", _FD + "Inter-Regular.otf"] if os.path.exists(p))
+REG = next(p for p in [_BF + "Inter-Medium.otf", _FD + "Inter-Medium.otf", _FD + "Inter-Regular.otf"] if os.path.exists(p))
 ACCENT = (255, 196, 61)
 WHITE = (245, 245, 250)
 MUTED = (170, 176, 196)
