@@ -31,7 +31,7 @@ Numbers from Buffer, read 2026-12-04 ~8:30 PM IST (Instagram metrics last refres
 | Phone listening (Dec 2, IG only) | personal-stakes myth | a few plays | **13.6 s** | - |
 | Amazon Ergo (Dec 3) | company drama | 11 | 2.8 s | 69 |
 | DSA hints prompt (Dec 3) | tips | 2 | 1.0 s | 30 |
-YouTube channel total: 392 views, 7 Shorts. Follower counts aren't visible without signing in; the user has them.
+YouTube channel total: 392 views, 7 Shorts. Followers on 2026-12-04: 0 on Instagram, 0 on YouTube (user). So every view so far came from strangers who didn't follow; the first followers will most likely come from the user's own sharing plus one Reel that holds people.
 
 What it means:
 - **Instagram stopped pushing us.** Reels went from 50-170 views (Dec 1-2) to 2-11 (Dec 3). Each Reel is shown to a small test audience first; when they swipe in 1-3 s, it goes no further. Retention is the whole game, not volume.
