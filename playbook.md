@@ -75,9 +75,25 @@ The user asked for a hook that makes people stay, built from background overlays
 ## Two fonts (user rule, 2026-12-04)
 Exactly two fonts in every Reel:
 - **Bold (Inter Display Black):** the hook, slide titles, captions, and highlighted words.
-- **Regular (Inter Regular):** everything else: card text, list points, labels, notes, the chat prompt.
+- **Normal text (Inter Medium):** everything else: card text, list points, notes, the chat prompt. Medium, not Regular: thin weights read badly on a phone at Reel sizes.
 - **Highlight with stars:** wrap the words that matter in `*stars*` in any on-screen text. Starred words turn bold and yellow. Use 1 to 3 per screen; more and nothing stands out.
 - The renderer prints `STYLE WARNING` when the hook has no starred word, a screen has more than 3 highlighted words, or a `*` is unpaired.
+
+## Easy-to-read look (user ask, 2026-12-04)
+The user asked for a look that is easier to read and keeps people reading to the end, on top of the hook, two fonts and sound (which they said to keep). What the renderer does now:
+- **Captions in short chunks:** 2-4 words at a time, never ending on a small word like "of" or "to", popping in as they're spoken, current word yellow. Big (78 px bold, thick dark outline), one line, at about 64% of the screen height, above the app's like and comment buttons. Caption tools' guides say full-sentence captions and captions in the bottom 400-480 px are the most common reasons text gets missed.
+- **Bigger body text:** card text 62 px, list points 64 px, titles 90 px. Guides put the floor for medium-weight text at about 60-75 px on 1080x1920.
+- **Centred content:** each screen's content sits in the middle band of the frame, not stuck to the top.
+- **Text builds as it's read:** card text types in word by word, the chat prompt types with a cursor, and replies build in, so viewers read along.
+- **Story-style progress segments** at the top, one per screen, so viewers can see how short the Reel is.
+- **Calmer background:** dimmer grid and glow, so text stands out.
+
+## What channels like ours sell (research, 2026-12-04)
+- **Sponsors pay for tool demos.** Ishan Sharma (about 2.2M YouTube subscribers, 1.3M on Instagram per CreatorDB, Dec 2026) recently ran deals with Higgsfield, Wispr Flow, HubSpot, Envato and Artlist. Jeff Su lists Notion, Grammarly, Gamma, Wispr Flow, Teal, Coursera and HubSpot. These are AI and productivity tools, which fit our "copy this today" tips. A tip that shows a real tool step by step is the format a sponsor can drop into.
+- **Views per follower matter more than size.** Indian AI-tips pages such as @ai.jonik (about 178K followers, about 1.4M average views) and @youcantoo.ai (about 122K, about 715K) show far more views than followers on Scrumball's ranking. Scrumball itself notes some of its rates look implausible, so treat these as signals, not facts.
+- **Brands look at** engagement against the niche median, saves, shares, watch time and audience (age, city, language).
+- **Indian Shorts rates** quoted by a creator's guide (indicative, no named source): about Rs 10,000-35,000 for Shorts averaging 50K-200K views. A vendor guide claims Rs 5,000-25,000 per sponsored Reel after 10K followers; unverified.
+- So: keep tips concrete and tool-led, push saves and shares (the "send this to a friend" close), and track average views per Reel in stats.md; that is the number to show a sponsor.
 
 ## Script structure (20-30 s)
 1. **Hook** (1.5-2.5 s): the formula line + problem or payoff visual.
@@ -92,8 +108,8 @@ Max 3 steps. If it needs more, split into two Shorts.
 ## Pacing and visuals
 - Voice slightly faster than normal (Kokoro speed ~1.05-1.08, length_scale 0.92-0.95). 0.15-0.2 s between sentences, no dead air.
 - A visual change at least every 2-3 s (new slide, typed text, a card sliding in, a strike-through).
-- Burned-in captions on every spoken line, current word highlighted. Captions sit at y ~1330-1500 px.
-- Safe area: keep text inside x 80-1000 and y 120-1500 px of 1080x1920 (bottom and right are covered by app UI).
+- Burned-in captions in 2-4 word chunks, current word highlighted. Captions sit at y ~1235 px (see "Easy-to-read look").
+- Safe area: keep text inside x 80-1000 and y 120-1440 px of 1080x1920 (bottom and right are covered by app UI).
 - Show copyable text big and still for at least 2 s after it finishes typing.
 - Brand: dark gradient, yellow accent (#FFC43D) for the hook and highlights, red for "bad", green for "good".
 
@@ -161,5 +177,7 @@ Story bank (checked 2026-12-02):
 
 ## How to make one
 `python3 -I pipeline/tips/make_tips.py spec.json out.mp4 workdir` (Kokoro model in /tmp/kokoro/; see `pipeline/tips/example-resume-bullets.json` for the spec format and slide kinds: hook, chat, card, versus, steps, cta; drama example: `pipeline/tips/example-phone-listening.json`).
+
+Sources for the 2026-12-04 sections: creatordb.app (Ishan Sharma stats and sponsors), jeffsu.org (partnerships), scrumball.com and heepsy.com (Indian tech and AI Instagram rankings), souravjoshivlogs.in (Indian rate ranges), creatorlanehq.com (faceless AI monetisation, vendor), vsubtitle.com, rendercut.io and autoaishorts.com (caption readability, vendor guides). All read 2026-12-04.
 
 Sources: vidiq.com (Shorts hooks, Shorts algorithm, Jeff Su channel stats), opus.pro (hook formulas), socialmediaexaminer.com (hooks and curiosity loops), overseeros.com (Shorts hooks study), 1of10.com (Shorts analytics benchmarks), bytecap.io (retention benchmarks), buffer.com (Instagram algorithm), dev.to (40 viral AI reels), fluxnote.io (India Shorts strategy). All read 2026-12-02. Creator-reported benchmarks, not YouTube or Instagram figures.

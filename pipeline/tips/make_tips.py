@@ -26,7 +26,7 @@ Kinds
   cta   : 1-2 s close, fields: big, sub
 
 Two fonts only (user rule, 2026-12-04): HEAVY (Inter Display Black) for headlines, the hook,
-captions and highlighted words; REG (Inter Regular) for everything else. Mark the words
+captions and highlighted words; REG (Inter Medium) for everything else. Mark the words
 that matter with *stars* in any on-screen text: "Is your phone *listening*?". On a hook the
 starred word gets a yellow marker that sweeps behind it; elsewhere starred words turn bold
 and yellow. 1 to 3 starred words per screen; the renderer prints STYLE WARNING otherwise.
@@ -50,7 +50,7 @@ _FD = "/usr/share/fonts/opentype/inter/"
 # exactly two fonts
 HEAVY = next(p for p in [_FD + "InterDisplay-Black.otf", _FD + "Inter-Black.otf", _FD + "Inter-ExtraBold.otf",
                          _FD + "Inter-Bold.otf"] if os.path.exists(p))
-REG = next(p for p in [_FD + "Inter-Regular.otf", _FD + "InterDisplay-Regular.otf"] if os.path.exists(p))
+REG = next(p for p in [_FD + "Inter-Medium.otf", _FD + "Inter-Regular.otf"] if os.path.exists(p))
 ACCENT = (255, 196, 61)
 WHITE = (245, 245, 250)
 MUTED = (170, 176, 196)
@@ -60,7 +60,8 @@ PANEL = (22, 26, 50)
 INK = (16, 16, 26)
 # safe area: keep text inside x 80..1000, y 120..1500 (Shorts/Reels UI covers the rest)
 X0, X1 = 80, 1000
-CAP_Y = 1330
+CAP_Y = 1235          # captions: one short chunk, above the app buttons
+BAND = (190, 1140)    # content is centred in this band
 
 _fc = {}
 def font(path, size):
@@ -170,9 +171,9 @@ def _base():
             d.rectangle([0, y, W, y + 4], fill=(int(12 + 14 * k), int(14 + 6 * k), int(28 + 30 * k)))
         # faint tech grid: makes zooms and pans visible
         for x in range(-30, W + 90, 90):
-            d.line([x, 0, x, H], fill=(34, 38, 68), width=2)
+            d.line([x, 0, x, H], fill=(27, 30, 54), width=2)
         for y in range(0, H + 90, 90):
-            d.line([0, y, W, y], fill=(34, 38, 68), width=2)
+            d.line([0, y, W, y], fill=(27, 30, 54), width=2)
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2) / math.sqrt(2)
         _vig = Image.fromarray(np.clip((r - 0.45) / 0.55, 0, 1) ** 1.6 * 190).convert("L")
@@ -188,7 +189,7 @@ def background(t, zoom=1.0, cx=0.5, cy=0.5):
         r = 34 + 7 * math.sin(t * 0.7 + i)
         g.ellipse([gx - r, gy - r, gx + r, gy + r], fill=col)
     glow = glow.filter(ImageFilter.GaussianBlur(20)).resize((W, H))
-    img = Image.blend(base, Image.composite(glow, base, glow.convert("L")), 0.45)
+    img = Image.blend(base, Image.composite(glow, base, glow.convert("L")), 0.32)
     if zoom > 1.001:
         cw, ch = W / zoom, H / zoom
         x0, y0 = (W - cw) * cx, (H - ch) * cy
@@ -298,36 +299,46 @@ def icon(d, kind, cx, cy, r):
         d.line([(cx - r * 0.45, cy), (cx - r * 0.1, cy + r * 0.38), (cx + r * 0.5, cy - r * 0.38)],
                fill=(10, 30, 20), width=max(4, r // 4), joint="curve")
 
-def card(d, c, y, appear=1.0, strike=0.0):
-    """Draw an example card; returns bottom y."""
+def card(d, c, y, appear=1.0, strike=0.0, build=1.0):
+    """Draw an example card; returns bottom y. build 0..1 types the text in word by word."""
     style = c.get("style", "plain")
     col = {"bad": RED, "good": GREEN}.get(style, (90, 100, 150))
-    size = 54
+    size, lh = 62, 80
     lines = rich_lines(d, c["text"], size, X1 - X0 - 120)
-    h = 110 + len(lines) * 70 + 30
+    h = 112 + len(lines) * lh + 34
     y += int((1 - ease(appear)) * 60)
     d.rounded_rectangle([X0, y, X1, y + h], radius=34, fill=PANEL, outline=col, width=5)
     if c.get("label"):
-        d.text((X0 + 40, y + 34), plain(c["label"]).upper(), font=font(REG, 36), fill=col)
+        d.text((X0 + 40, y + 32), plain(c["label"]).upper(), font=font(HEAVY, 36), fill=col)
     icon(d, style, X1 - 60, y + 54, 30)
-    draw_rich(d, c["text"], size, X0 + 40, y + 96, X1 - X0 - 120, lh=70)
+    n = len(plain(c["text"]))
+    draw_rich(d, c["text"], size, X0 + 40, y + 100, X1 - X0 - 120, lh=lh,
+              limit=None if build >= 1 else _word_cut(plain(c["text"]), ease(build)))
     if strike > 0 and style == "bad":
-        yy = y + 96
+        yy = y + 100
         for _, lw in lines:
-            d.line([X0 + 36, yy + 40, X0 + 44 + lw * min(1, strike), yy + 40], fill=RED, width=7)
-            yy += 70
+            d.line([X0 + 36, yy + 46, X0 + 44 + lw * min(1, strike), yy + 46], fill=RED, width=7)
+            yy += lh
     return y + h
+
+def _word_cut(text, f):
+    """Character count that shows whole words only, about fraction f of the text."""
+    k = int(len(text) * f)
+    if k >= len(text):
+        return len(text)
+    sp = text.rfind(" ", 0, k + 1)
+    return max(0, sp)
 
 def header(d, step, title, lt):
     y = 170
     if step:
-        f = font(REG, 38)
+        f = font(HEAVY, 36)
         w = d.textlength(plain(step), font=f)
-        d.rounded_rectangle([X0, y, X0 + w + 48, y + 64], radius=32, fill=ACCENT)
-        d.text((X0 + 24, y + 11), plain(step), font=f, fill=INK)
-        y += 100
+        d.rounded_rectangle([X0, y, X0 + w + 48, y + 62], radius=31, fill=ACCENT)
+        d.text((X0 + 24, y + 12), plain(step), font=f, fill=INK)
+        y += 96
     if title:
-        y = draw_rich(d, title, 84, X0, y, X1 - X0, base=HEAVY, lh=98)
+        y = draw_rich(d, title, 90, X0, y, X1 - X0, base=HEAVY, lh=102, stroke=3)
     return y + 30
 
 def beat(s, i, n, dur):
@@ -353,7 +364,7 @@ def hook_words(d, s):
         return s["_hw"]
     lh = int(HOOK_SIZE * 1.08)
     space = d.textlength(" ", font=font(HEAVY, HOOK_SIZE))
-    out, y = [], HOOK_Y
+    out, y = [], s.get("_hy", HOOK_Y)
     for words_, lw in rich_lines(d, s["big"], HOOK_SIZE, X1 - X0, HEAVY, HEAVY):
         x = X0 + (X1 - X0 - lw) / 2
         for w in words_:
@@ -412,12 +423,26 @@ def draw_hook(img, d, s, lt):
             xx += d.textlength(piece, font=f)
     return s["_hb"]
 
+def _hook_top(s):
+    """Top of the hook text so the hook plus its card sit centred in BAND."""
+    if "_hy" not in s:
+        tmp = ImageDraw.Draw(Image.new("RGBA", (W, 10)))
+        th = len(rich_lines(tmp, s["big"], HOOK_SIZE, X1 - X0, HEAVY, HEAVY)) * int(HOOK_SIZE * 1.08)
+        ch = 0
+        if s.get("card"):
+            ch = 60 + card(ImageDraw.Draw(Image.new("RGBA", (W, H))), s["card"], 0)
+            if s.get("note"):
+                ch += 24 + rich_h(tmp, s["note"], 38, X1 - X0)
+        s["_hy"] = int(max(BAND[0] + 40, (BAND[0] + BAND[1]) / 2 - (th + ch) / 2))
+    return s["_hy"]
+
 def render_hook(s, lt, dur):
     fx = s.get("fx") or []
+    _hook_top(s)
     z = 1.05 + 0.32 * (1 - ease(lt / 0.75)) + 0.012 * lt        # crash zoom, then a slow push
     img = background(s["_t0"] + lt, zoom=z, cy=0.35)
     hb = hook_words(ImageDraw.Draw(img), s)
-    spotlight(img, W / 2, (HOOK_Y + s["_hb"]) / 2, 0.75 + 0.25 * math.sin(lt * 5))
+    spotlight(img, W / 2, (s["_hy"] + s["_hb"]) / 2, 0.75 + 0.25 * math.sin(lt * 5))
     d = ImageDraw.Draw(img)
     if "scan" in fx:
         scanline(img, d, lt / 0.9)
@@ -444,107 +469,148 @@ def render_hook(s, lt, dur):
     return img, ImageDraw.Draw(img)
 
 # ---------- every slide ----------
-def render_slide(s, lt, dur):
+def draw_content(d, s, lt, dur):
+    """Everything on a non-hook slide except the background, drawn from y=170 down."""
     k = s["kind"]
-    if k == "hook":
-        return render_hook(s, lt, dur)
-    img = background(s["_t0"] + lt, zoom=1.0 + 0.012 * lt)
-    d = ImageDraw.Draw(img)
     if k == "chat":
         y = header(d, s.get("step"), s.get("title"), lt)
-        fp = font(REG, 42)
+        fp, plh = font(REG, 46), 62
         typed = ease((lt - 0.2) / max(0.6, min(2.2, dur * 0.45)))
         prompt = plain(s["prompt"])
         lines = wrap(d, prompt, fp, X1 - X0 - 150)
-        bh = 40 + len(lines) * 56 + 30
-        rh_all = (40 + rich_h(d, s["reply"], 42, X1 - X0 - 170, lh=56) + 70) if s.get("reply") else 0
-        d.rounded_rectangle([X0 - 10, y, X1 + 10, min(CAP_Y - 40, y + 90 + bh + rh_all + 50)], radius=40,
+        bh = 40 + len(lines) * plh + 30
+        rh_all = (40 + rich_h(d, s["reply"], 50, X1 - X0 - 170, lh=66) + 70) if s.get("reply") else 0
+        d.rounded_rectangle([X0 - 10, y, X1 + 10, y + 90 + bh + rh_all + 50], radius=40,
                             fill=(16, 19, 38), outline=(70, 80, 130), width=3)
-        d.text((X0 + 30, y + 24), "AI chat", font=font(REG, 36), fill=MUTED)
+        d.text((X0 + 30, y + 26), "AI chat", font=font(REG, 36), fill=MUTED)
         by = y + 90
         d.rounded_rectangle([X0 + 90, by, X1 - 20, by + bh], radius=30, fill=(48, 58, 120))
         shown, used, yy = prompt[: int(len(prompt) * typed)], 0, by + 30
         for ln in lines:
             d.text((X0 + 120, yy), shown[used: used + len(ln)], font=fp, fill=WHITE)
             used += len(ln) + 1
-            yy += 56
+            yy += plh
+        if typed < 1 and int(lt * 3) % 2 == 0:        # blinking cursor while typing
+            d.rectangle([X0 + 120, yy - plh + 6, X0 + 124, yy - 10], fill=ACCENT)
         if s.get("reply") and typed >= 1:
             r0 = max(0.2 + max(0.6, min(2.2, dur * 0.45)) + 0.3, beat(s, 1, 2, dur))
             ra = ease((lt - r0) / 0.4)
             if ra > 0:
                 ry = by + bh + 40 + int((1 - ra) * 40)
-                rh = 40 + rich_h(d, s["reply"], 42, X1 - X0 - 170, lh=56) + 30
+                rh = 40 + rich_h(d, s["reply"], 50, X1 - X0 - 170, lh=66) + 30
                 d.rounded_rectangle([X0 + 10, ry, X1 - 110, ry + rh], radius=30, fill=(40, 44, 66))
-                draw_rich(d, s["reply"], 42, X0 + 40, ry + 30, X1 - X0 - 170, lh=56)
+                draw_rich(d, s["reply"], 50, X0 + 40, ry + 30, X1 - X0 - 170, lh=66,
+                          limit=_word_cut(plain(s["reply"]), ease((lt - r0) / 0.7)))
     elif k == "card":
         y = header(d, s.get("step"), s.get("title"), lt)
-        b = card(d, s["card"], y, (lt - 0.05) / 0.35)
+        b = card(d, s["card"], y, (lt - 0.05) / 0.35, build=(lt - 0.15) / 0.6)
         nl = len(s.get("_caps") or [])
         if s.get("note") and lt >= (beat(s, nl - 1, nl, dur) if nl > 1 else 0.8):
-            draw_rich(d, s["note"], 40, X0, b + 30, X1 - X0, color=MUTED, lh=52)
+            draw_rich(d, s["note"], 46, X0, b + 34, X1 - X0, color=MUTED, lh=60)
     elif k == "versus":
         # drama format: "what we know" vs "what's rumoured", stacked boxes
         y = header(d, s.get("step"), s.get("title"), lt)
-        fl, size = font(HEAVY, 40), 46
+        fl, size, lh = font(HEAVY, 42), 58, 74
         for col_i, (blk, col) in enumerate([(s["known"], GREEN), (s["rumour"], ACCENT)]):
             a = ease((lt - beat(s, col_i, 2, dur)) / 0.35)
             if a <= 0:
                 continue
-            hs = [rich_h(d, it, size, X1 - X0 - 110, lh=58) for it in blk["items"]]
-            h = 100 + sum(x + 18 for x in hs) + 20
+            hs = [rich_h(d, it, size, X1 - X0 - 110, lh=lh) for it in blk["items"]]
+            h = 104 + sum(x + 18 for x in hs) + 20
             yy0 = y + int((1 - a) * 50)
             d.rounded_rectangle([X0, yy0, X1, yy0 + h], radius=30, fill=PANEL, outline=col, width=5)
             d.text((X0 + 36, yy0 + 30), plain(blk["label"]).upper(), font=fl, fill=col)
-            yy = yy0 + 96
+            yy = yy0 + 100
             for it in blk["items"]:
-                d.ellipse([X0 + 40, yy + 18, X0 + 56, yy + 34], fill=col)
-                yy = draw_rich(d, it, size, X0 + 80, yy, X1 - X0 - 110, lh=58) + 18
+                d.ellipse([X0 + 40, yy + 24, X0 + 58, yy + 42], fill=col)
+                yy = draw_rich(d, it, size, X0 + 80, yy, X1 - X0 - 110, lh=lh) + 18
             y = yy0 + h + 36
     elif k == "steps":
         y = header(d, s.get("step"), s.get("title"), lt)
-        size = 56
+        size, lh = 64, 80
         n = len(s["items"])
         for i, it in enumerate(s["items"]):
             a = ease((lt - beat(s, i, n, dur)) / 0.3)
             if a <= 0:
                 continue
             x = X0 + int((1 - a) * 60)
-            d.ellipse([x, y + 4, x + 64, y + 68], fill=ACCENT)
-            num, fn = str(i + 1), font(HEAVY, 44)
-            d.text((x + 32 - d.textlength(num, font=fn) / 2, y + 10), num, font=fn, fill=INK)
-            y = draw_rich(d, it, size, x + 96, y, X1 - X0 - 100, lh=70) + 40
+            d.ellipse([x, y + 6, x + 70, y + 76], fill=ACCENT)
+            num, fn = str(i + 1), font(HEAVY, 46)
+            d.text((x + 35 - d.textlength(num, font=fn) / 2, y + 13), num, font=fn, fill=INK)
+            y = draw_rich(d, it, size, x + 100, y, X1 - X0 - 100, lh=lh) + 44
     elif k == "cta":
         big = s["big"]
-        y = draw_rich(d, big, 110, X0, 560, X1 - X0, color=WHITE if "*" in big else ACCENT,
-                      base=HEAVY, align="center", lh=121) + 50
+        y = draw_rich(d, big, 116, X0, 170, X1 - X0, color=WHITE if "*" in big else ACCENT,
+                      base=HEAVY, align="center", lh=128, stroke=3) + 50
         if s.get("sub"):
-            draw_rich(d, s["sub"], 56, X0, y, X1 - X0, align="center", lh=72)
+            draw_rich(d, s["sub"], 58, X0, y, X1 - X0, align="center", lh=74)
+
+def _centre_dy(s, dur):
+    """Shift that centres the slide's finished content in BAND (worked out once per slide)."""
+    if "_dy" not in s:
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        draw_content(ImageDraw.Draw(layer), s, max(dur, 30.0), max(dur, 30.0))
+        bb = layer.getbbox()
+        if not bb:
+            s["_dy"] = 0
+        else:
+            dy = (BAND[0] + BAND[1]) / 2 - (bb[1] + bb[3]) / 2
+            dy = min(dy, BAND[1] - bb[3])
+            s["_dy"] = int(max(BAND[0] - bb[1], dy))
+    return s["_dy"]
+
+def render_slide(s, lt, dur):
+    if s["kind"] == "hook":
+        return render_hook(s, lt, dur)
+    img = background(s["_t0"] + lt, zoom=1.0 + 0.012 * lt)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw_content(ImageDraw.Draw(layer), s, lt, dur)
+    img.paste(layer, (0, _centre_dy(s, dur)), layer)
     # punch-in on every slide change
     img = zoom_frame(img, 1 + 0.06 * (1 - ease(lt / 0.22)))
     return img, ImageDraw.Draw(img)
 
-def caption(d, words, frac):
-    """Current spoken line, current word in yellow."""
+_SMALL = {"a", "an", "the", "of", "to", "in", "on", "for", "and", "or", "your", "my", "it", "its", "is", "at", "with", "that", "who", "you"}
+
+def caption(d, words, frac, line_dur):
+    """Short caption chunks (up to 4 words, split at punctuation) that pop in as they are spoken;
+    the current word is yellow. Timing follows the characters spoken, not the word count."""
     if not words:
         return
-    f = font(HEAVY, 62)
-    cur = min(len(words) - 1, int(frac * len(words)))
-    rows, row = [], []
+    chunks, cur = [], []
     for i, w in enumerate(words):
-        t = " ".join(x for _, x in row + [(i, w)])
-        if row and d.textlength(t, font=f) > X1 - X0 - 40:
-            rows.append(row); row = []
-        row.append((i, w))
-    rows.append(row)
-    y = CAP_Y + (2 - min(2, len(rows))) * 40
-    for row in rows[:3]:
-        t = " ".join(w for _, w in row)
-        x = (W - d.textlength(t, font=f)) / 2
-        for i, w in row:
-            col = ACCENT if i == cur else WHITE
-            d.text((x, y), w, font=f, fill=col, stroke_width=6, stroke_fill=(8, 8, 16))
+        cur.append(i)
+        is_small = w.lower().strip(",.?!") in _SMALL and i + 1 < len(words)
+        small = is_small and len(cur) < 5
+        if (len(cur) >= 4 and not small) or w[-1:] in ",.?!:;" or \
+                (len(cur) >= 3 and len(words) - i - 1 == 1 and not is_small):
+            chunks.append(cur); cur = []
+    if cur:
+        chunks.append(cur)
+    lens = [len(w) + 1 for w in words]
+    tot = float(sum(lens))
+    starts, acc = [], 0.0
+    for L in lens:
+        starts.append(acc / tot); acc += L
+    wi = max(i for i in range(len(words)) if starts[i] <= frac) if frac > 0 else 0
+    ch = next(c for c in chunks if wi in c)
+    since = (frac - starts[ch[0]]) * line_dur
+    pop = 1 + 0.14 * (1 - ease(since / 0.12))
+    size = 78 * pop
+    f = font(HEAVY, size)
+    text = " ".join(words[i] for i in ch)
+    rows = wrap(d, text, f, X1 - X0 - 20)
+    y = CAP_Y - (len(rows) - 1) * 46 - (size - 78) / 2
+    k = ch[0]
+    for row in rows:
+        ws = row.split()
+        x = (W - d.textlength(row, font=f)) / 2
+        for w in ws:
+            col = ACCENT if k == wi else WHITE
+            d.text((x, y), w, font=f, fill=col, stroke_width=8, stroke_fill=(6, 6, 14))
             x += d.textlength(w + " ", font=f)
-        y += 76
+            k += 1
+        y += int(size * 1.15)
 
 def wav_dur(p):
     with wave.open(p) as w:
@@ -724,11 +790,18 @@ def main():
             lt = f / FPS
             img, d = render_slide(s, lt, s["_dur"])
             # progress bar
-            d.rectangle([0, 0, W, 12], fill=(40, 44, 70))
-            d.rectangle([0, 0, int(W * (s["_t0"] + lt) / total), 12], fill=ACCENT)
+            # story-style segments: one per slide, so viewers see how short it is
+            gx, sx = 6, 24
+            segw = (W - 2 * sx - gx * (len(slides) - 1)) / len(slides)
+            for j, s2 in enumerate(slides):
+                x0 = sx + j * (segw + gx)
+                d.rounded_rectangle([x0, 28, x0 + segw, 36], radius=4, fill=(60, 64, 96))
+                fr = 1.0 if s2["_t0"] + s2["_dur"] <= s["_t0"] + lt else max(0.0, (s["_t0"] + lt - s2["_t0"]) / s2["_dur"])
+                if fr > 0:
+                    d.rounded_rectangle([x0, 28, x0 + segw * min(1.0, fr), 36], radius=4, fill=ACCENT)
             for a, b, words in s["_caps"]:
                 if a - 0.1 <= lt < b + GAP:
-                    caption(d, words, min(0.999, max(0, (lt - a) / max(0.1, b - a))))
+                    caption(d, words, min(0.999, max(0, (lt - a) / max(0.1, b - a))), max(0.1, b - a))
                     break
             p.stdin.write(img.tobytes())
     p.stdin.close(); p.wait()
