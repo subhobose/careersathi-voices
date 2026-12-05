@@ -3,3 +3,8 @@
 - 2026-12-02: Anthropic delays its next Claude model to January for safety (AI news in 30 seconds)
 - 2026-12-02: Resume bullet fixer prompt (tips format, first one)
 - 2026-12-02 drama: phone listening / CMG Active Listening FTC settlement (drafts)
+- 2026-12-03 (backfilled 2026-12-05 from Buffer): Amazon Ergo catch (drama); DSA hints-only prompt (tips)
+- 2026-12-04 (backfilled 2026-12-05): IndiaAI Soket 3 things; internet mostly bots (Imperva 53%); AI took TCS jobs; OpenAI and Apple trade secrets; breakout "Bots reject 75% of resumes?" (ATS myth)
+- 2026-12-05 drama: Closing apps saves battery? (Apple's Federighi 2016, TechRadar)
+- 2026-12-05 drama: Does Incognito hide you? (Brown v. Google settlement 2024)
+- 2026-12-05 drama: AI will take 300 million jobs? (Goldman Sachs 2023, "exposed" not lost)

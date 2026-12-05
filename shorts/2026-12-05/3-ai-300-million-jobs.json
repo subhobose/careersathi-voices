@@ -1,0 +1,124 @@
+{
+ "title": "Will AI take 300 million jobs? Fact check",
+ "slides": [
+  {
+   "kind": "hook",
+   "big": "AI kills *300 million* jobs?",
+   "card": {
+    "style": "bad",
+    "label": "The viral headline",
+    "text": "AI will take 300 million jobs."
+   },
+   "strike": false,
+   "card_at": 0.9,
+   "lines": [
+    [
+     0.92,
+     "You've seen it: AI takes 300 million jobs."
+    ]
+   ],
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ]
+  },
+  {
+   "kind": "card",
+   "step": "THE SOURCE",
+   "title": "Goldman Sachs, 2023",
+   "card": {
+    "style": "plain",
+    "label": "What the report said",
+    "text": "Jobs *exposed* to automation. Not lost."
+   },
+   "lines": [
+    [
+     0.93,
+     "It comes from a 2023 Goldman Sachs report."
+    ],
+    [
+     0.95,
+     "It said exposed to automation, not lost."
+    ]
+   ],
+   "min": 4.4
+  },
+  {
+   "kind": "card",
+   "step": "THE TWIST",
+   "title": "Most jobs get *help*",
+   "card": {
+    "style": "good",
+    "label": "Goldman Sachs, 2023",
+    "text": "Most jobs *complemented*, not replaced."
+   },
+   "lines": [
+    [
+     0.93,
+     "Goldman said most jobs are more likely complemented, not replaced."
+    ]
+   ],
+   "min": 3.4
+  },
+  {
+   "kind": "versus",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
+   "known": {
+    "label": "Confirmed",
+    "items": [
+     "300 million *exposed*, not lost"
+    ]
+   },
+   "rumour": {
+    "label": "Not proven",
+    "items": [
+     "300 million people *fired*"
+    ]
+   },
+   "lines": [
+    [
+     0.93,
+     "Exposure to AI is the real finding."
+    ],
+    [
+     0.95,
+     "Mass job loss is not proven."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "steps",
+   "step": "DO THIS NOW",
+   "title": "Stay on the *help* side",
+   "items": [
+    "Learn your field's AI tools",
+    "Show them in *one project*"
+   ],
+   "lines": [
+    [
+     0.93,
+     "Learn the AI tools used in your field."
+    ],
+    [
+     0.95,
+     "Then show them in one project."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "cta",
+   "big": "Send this to a *worried friend*.",
+   "sub": "Follow for AI myths, *busted*",
+   "lines": [
+    [
+     0.95,
+     "Send this to the friend scared of AI."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "title": "Does Incognito hide you? Google settled.",
+ "slides": [
+  {
+   "kind": "hook",
+   "big": "Does *Incognito* hide you?",
+   "card": {
+    "style": "bad",
+    "label": "What most people think",
+    "text": "Incognito means nobody sees my browsing."
+   },
+   "strike": false,
+   "card_at": 0.9,
+   "lines": [
+    [
+     0.92,
+     "You think Incognito hides your browsing."
+    ]
+   ],
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ]
+  },
+  {
+   "kind": "card",
+   "step": "THE LAWSUIT",
+   "title": "Brown v. Google, 2020",
+   "card": {
+    "style": "plain",
+    "label": "The users' claim",
+    "text": "Google *kept tracking* people in Incognito."
+   },
+   "lines": [
+    [
+     0.93,
+     "In 2020, users sued Google."
+    ],
+    [
+     0.95,
+     "They said it still tracked them in Incognito."
+    ]
+   ],
+   "min": 4.4
+  },
+  {
+   "kind": "card",
+   "step": "THE TWIST",
+   "title": "Google *settled* in 2024",
+   "card": {
+    "style": "good",
+    "label": "Settlement, April 2024",
+    "text": "Delete *billions* of records. Pay no damages."
+   },
+   "lines": [
+    [
+     0.93,
+     "In 2024, Google settled."
+    ],
+    [
+     0.95,
+     "It agreed to delete billions of records."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "versus",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
+   "known": {
+    "label": "Confirmed",
+    "items": [
+     "Websites and *ISPs* still see you"
+    ]
+   },
+   "rumour": {
+    "label": "Not proven",
+    "items": [
+     "Google *misused* your data"
+    ]
+   },
+   "lines": [
+    [
+     0.93,
+     "Chrome says sites and your ISP still see you."
+    ],
+    [
+     0.95,
+     "Google denies wrongdoing, and paid nothing."
+    ]
+   ],
+   "min": 4.4
+  },
+  {
+   "kind": "steps",
+   "step": "DO THIS NOW",
+   "title": "Use it the right way",
+   "items": [
+    "Hides history on *your device*",
+    "Not from office *Wi-Fi*"
+   ],
+   "lines": [
+    [
+     0.93,
+     "It only skips saving history on your device."
+    ],
+    [
+     0.95,
+     "It won't hide you from office Wi-Fi."
+    ]
+   ],
+   "min": 4.2
+  },
+  {
+   "kind": "cta",
+   "big": "Send this to *that friend*.",
+   "sub": "Follow for tech myths, *busted*",
+   "lines": [
+    [
+     0.95,
+     "Send this to the friend who trusts Incognito."
+    ]
+   ]
+  }
+ ]
+}

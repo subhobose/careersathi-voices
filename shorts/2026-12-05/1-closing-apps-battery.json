@@ -1,0 +1,128 @@
+{
+ "title": "Does closing apps save battery? Apple answered.",
+ "slides": [
+  {
+   "kind": "hook",
+   "big": "Closing apps *saves battery*?",
+   "card": {
+    "style": "bad",
+    "label": "Everyone's habit",
+    "text": "Swipe every app away to save battery."
+   },
+   "strike": false,
+   "card_at": 0.9,
+   "lines": [
+    [
+     0.92,
+     "You swipe apps away to save battery."
+    ]
+   ],
+   "min": 2.8,
+   "fx": [
+    "rec",
+    "glitch"
+   ]
+  },
+  {
+   "kind": "card",
+   "step": "THE ANSWER",
+   "title": "Apple, 2016",
+   "card": {
+    "style": "plain",
+    "label": "Craig Federighi, Apple",
+    "text": "Asked if closing apps helps: *no and no*."
+   },
+   "lines": [
+    [
+     0.93,
+     "Apple's software chief was asked in 2016."
+    ],
+    [
+     0.95,
+     "His answer: no and no."
+    ]
+   ],
+   "min": 4.2
+  },
+  {
+   "kind": "card",
+   "step": "WHY",
+   "title": "Your phone *pauses* them",
+   "card": {
+    "style": "good",
+    "label": "iPhone and Android",
+    "text": "Idle apps are *suspended* in memory."
+   },
+   "lines": [
+    [
+     0.93,
+     "Phones pause idle apps in memory."
+    ],
+    [
+     0.95,
+     "Reopening them can use more power."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "versus",
+   "step": "FACT VS RUMOUR",
+   "title": "What's proven",
+   "known": {
+    "label": "Confirmed",
+    "items": [
+     "Idle apps are *paused*"
+    ]
+   },
+   "rumour": {
+    "label": "Not proven",
+    "items": [
+     "Swiping *always* saves battery"
+    ]
+   },
+   "lines": [
+    [
+     0.93,
+     "Idle apps sit paused."
+    ],
+    [
+     0.95,
+     "Swiping them away doesn't reliably help."
+    ]
+   ],
+   "min": 4.0
+  },
+  {
+   "kind": "steps",
+   "step": "DO THIS NOW",
+   "title": "Find the real *drain*",
+   "items": [
+    "Settings, then *Battery*",
+    "Close only *stuck* or GPS apps"
+   ],
+   "lines": [
+    [
+     0.93,
+     "Open Settings, then Battery, to see what drains it."
+    ],
+    [
+     0.95,
+     "Close only apps that freeze or use location."
+    ]
+   ],
+   "min": 4.2
+  },
+  {
+   "kind": "cta",
+   "big": "Send this to a *serial swiper*.",
+   "sub": "Follow for phone myths, *busted*",
+   "lines": [
+    [
+     0.95,
+     "Send this to the friend who closes every app."
+    ]
+   ]
+  }
+ ]
+}
