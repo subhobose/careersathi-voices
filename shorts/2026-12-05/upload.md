@@ -41,3 +41,11 @@ Do this: learn the AI tools used in your field, and show them in one project.
 Which part of your job would you hand to AI first?
 Send this to a friend who's scared of AI.
 #ai #jobs #freshers #techcareers #factcheck
+
+## Buffer drafts
+- 1, Instagram, 6b1393e0440ea314295e8111, 2026-12-05T16:00:00+05:30
+- 2, Instagram, 6b1393e8791eaf0af24f88b3, 2026-12-05T20:30:00+05:30
+- 3, Instagram, 6b1393e9791eaf0af24f8985, 2026-12-06T11:00:00+05:30
+- 2, YouTube, 6b1393eeeaa13026b63bf4a6, 2026-12-06T21:00:00+05:30
+- 3, YouTube, 6b1393f6791eaf0af24f8b43, 2026-12-07T18:30:00+05:30
+- 1, YouTube, 6b1393f67dfe7571aa2ae1a6, 2026-12-08T13:00:00+05:30
