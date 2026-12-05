@@ -8,3 +8,9 @@
 - Length: no single ideal; test 15 to 35 seconds; keep the CTA to 1 to 2 seconds. (vidiq.com, opus.pro)
 - Our stats: only one video so far (5 AI interview prompts listicle, posted ~10:20 PM): 74 YouTube views at ~7 hours, 165 on Instagram. Too little to pick a slot or format; Instagram is ahead for now.
 Today's plan: copy question and contradiction hooks with the payoff inside the video, three different formats (dev alert checklist, India court explainer with both sides, 30-second news); avoid unverified rumours (the encryption-paper story) and naming replacement models where sources disagree. Next time aim nearer 30 seconds; today's ran 36 to 42.
+
+## 2026-12-02 (Wed, evening): switch to replicable tips
+- User: tech news underperforms; tips viewers can copy do better. New rules in playbook.md.
+- Buffer early snapshot of the first Short's Instagram Reel: 1.8 s average watch time. The opening loses people.
+- Research (vidiq.com, opus.pro, socialmediaexaminer.com, overseeros.com, 1of10.com, buffer.com, dev.to, fluxnote.io): hook in 1-2.5 s with 3-7 words on screen from frame 0; show the problem or payoff in the first frame; 20-30 s; captions burned in; close in 1-2 s with no subscribe ask; Instagram ranks on watch time, likes and sends.
+- Made a tips Short with the new pipeline (pipeline/tips/make_tips.py): resume bullet fixer prompt, 21.9 s.
