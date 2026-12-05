@@ -9,3 +9,10 @@
 - Always-calls lost most (-44%) in a year that ended in a tech sell-off. Mean reversion lost 21%.
 - Names: momentum kept picking the most volatile stock (AMD in about a quarter of trades); the big wins and losses came from AMD, META, TSLA and AVGO.
 - Candidate rule (not adopted, user decides): skip the day if the strike that fits $100 is more than 5% from the price. It halved worst drawdowns for every rule, but did not show a real edge.
+
+## 2026-12-05: week 1 score (Dec 1-4; only 2 of 4 trading days traded, Dec 2-3 runs didn't happen)
+- Score: $184.50 of paper money spent, worth $103.00 now: -$81.50 (-44%). Closed: NVDA 170 call, -$92.00 (expired near zero). Open: NVDA 120 put (Dec 11) marked at about $1.03 (mid of about 1.00/1.05 on OptionCharts, read Dec 5; quote time not shown, so treat as rough), +$10.50 on paper. Win rate: 0 of 1 closed trades. QQQ benchmark ($100 on Dec 1 at $667.28 and Dec 4 at $657.95, marked at the Dec 4 close $654.41 per Unusual Whales): -$2.47 (-1.2%).
+- Chasing one big day failed: the call was bought after a +4% day, and NVDA then fell about 13% in three days. One day's move said nothing about the next three.
+- Both trades were long shots: strikes about 7% and 13% from the price, the only ones $100 buys on NVDA. That needs a big move within days, the same pattern that lost money in the backtest.
+- Missed runs matter: with Dec 2-3 skipped, the call missed its exit day and the benchmark only got 2 of 4 days. Score only counts days a trade was logged.
+- Change for week 2 (picking direction): follow a trend only when the stock moved the same way on the last 2 trading days; after a single big day, prefer the name and direction with the steadier 2-day move. Still logged against QQQ the same way.
