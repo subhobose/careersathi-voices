@@ -46,7 +46,21 @@ Rules for the sprint (on top of everything above):
 5. **YouTube cap:** YouTube refuses a 4th Short inside any 24 hours (inferred from Buffer's errors: Dec 3 6:30 PM, 9 PM and Dec 4 1 PM went out; Dec 4 6:30 PM was refused). Never schedule more than 3 YouTube posts in any rolling 24 hours, counting ones already scheduled; leave 8 hours between them.
 6. Breakout candidate made 2026-12-04: "Bots reject 75% of resumes?" (content/breakout/).
 
-Story leads for the week (unchecked: verify each against primary sources on the day before using it):
+Update 2026-12-06 (Buffer, read ~2:15 PM IST; Instagram metrics last refreshed Dec 6 ~5 AM IST):
+| Reel | IG views | IG avg watch | YT views |
+|---|---|---|---|
+| Did AI take TCS jobs? (Dec 4-5) | 15 | 6.6 s | **272, 1 like** |
+| Closing apps saves battery? (Dec 5, 4 PM) | **111, reach 93** | 6.9 s, 1 save | not out yet |
+| Soket AI funding (Dec 4, 1 PM) | 115, reach 97 | 4.2 s | 0 |
+| Bots reject 75% of resumes? (Dec 5, 7:30 PM) | 8 | 3.0 s | 30 |
+| Internet mostly bots? (Dec 5, 11 AM) | 10 | 11.4 s | 0 |
+| Incognito hides you? (Dec 5, 8:30 PM) | 10 | 6.7 s | - |
+What changed:
+7. **YouTube is where the reach is now.** The TCS layoffs Short is the best video so far, on Indian IT jobs. Put one Short a day on Indian IT jobs, layoffs or fresher hiring, fact-checked, aimed at YouTube first. That is the next breakout candidate, not the resume reel.
+8. **Instagram gives roughly one Reel a day a ~100-person test; the rest get ~10** (inferred from Dec 4-5: Soket and closing apps went out 1-4 PM IST; evening Reels reached 6-13). Put the strongest hook in the 1:00 PM slot (4:00 PM on weekends), not the evening. Revisit once there are more days.
+9. The resume reel's Instagram hook lost people in 3 s. Don't reuse its opening ("You've heard..."): open on the claim as a question with the number on screen from frame 0.
+
+Story leads for the week (unchecked: verify each against primary sources on the day before using it). Used on Dec 5: incognito, closing apps, 300 million jobs.
 - "Recruiters look at your resume for only 6 seconds?" (Ladders eye-tracking study)
 - "AI will take 300 million jobs?" (Goldman Sachs 2023 said jobs exposed to automation, not lost)
 - "Does incognito mode hide you?" (Google's 2024 settlement over Incognito tracking)
