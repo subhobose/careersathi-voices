@@ -267,7 +267,8 @@ def render_phone(s, lt, dur):
         dim = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(dim).rectangle([SX0, PY0 + 22 + HDR, SX1, H], fill=(0, 0, 0, int(150 * ease(a))))
         layer.alpha_composite(dim)
-        by = 700
+        b0 = phone_layout(s)[0]           # over the greeting, which has no flag, so no red flag is hidden
+        by = (b0[1] + b0[3]) / 2 - 52
         td.rounded_rectangle([W / 2 - tw / 2 - 44, by, W / 2 + tw / 2 + 44, by + 104], radius=52, fill=GREEN)
         td.text((W / 2, by + 54), txt, font=f, fill=(8, 30, 18), anchor="mm")
         paste_scaled(layer, tl, (W / 2 - tw / 2 - 50, by - 6, W / 2 + tw / 2 + 50, by + 110), 1.3 - 0.3 * ease_back(a))

@@ -8,7 +8,7 @@ Render: `python3 -I pipeline/pilots/make_pilot.py <spec>.json out.mp4 workdir` (
 
 **First 3 seconds:** the badge drops in and a phone slides up from the bottom on frame 0 while four chat messages pop in. A 3-2-1 countdown runs while the voice asks "Real or scam? You've got three seconds." The red SCAM stamp slams in at 3.0 s with a flash and shake, then shrinks into the chat header.
 
-**Then:** each red flag is traced with a red outline and tagged ("No interview", "Too easy", "A fee!") as the voice names it, with the camera pushing towards it. The chat dims and a green "Report: call 1930" banner lands. End card: "Got a message like this? Comment YES or NO", then "Follow for more / Spot job scams in seconds".
+**Then:** each red flag is traced with a red outline and tagged ("No interview", "Too easy", "A fee!") as the voice names it, with the camera pushing towards it. The chat dims and a green "Report: call 1930" banner lands over the greeting. End card: "Got a message like this? Comment YES or NO", then "Follow for more / Spot job scams in seconds".
 
 Voice and captions:
 1. Real or scam? You've got three seconds.
@@ -69,4 +69,4 @@ Assumptions (said in the video only as "about", so the caption should state them
 
 - No real phone screen recording: the chat is a drawn mock-up, as planned.
 - The voice is still the US-English Kokoro voice, as you chose.
-- In the scam video, the "Report: call 1930" banner sits over the second message, because the area below the chat is where captions go.
+- Fixed 2026-12-06: the "Report: call 1930" banner now sits over the greeting, so all three flagged messages stay readable.
