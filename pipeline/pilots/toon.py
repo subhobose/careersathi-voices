@@ -1,0 +1,542 @@
+"""Cartoon drawing kit for the pilot Shorts: anti-aliased shapes with thick outlines, two
+rigged characters (a job seeker and a shady "HR" scammer) with poses and expressions,
+cartoon rooms and props. Used by make_cartoon.py.
+
+Everything is drawn at 2x and scaled down, so edges are smooth.
+"""
+import math
+from PIL import Image, ImageDraw
+
+import make_tips as mt
+from make_tips import W, H, font, HEAVY, REG, ease, ease_back
+
+SS = 2
+OUT = (34, 24, 52)          # outline ink
+OW = 8                      # outline width at 1x
+WHITE = (255, 255, 255)
+PAPER = (255, 252, 244)
+YEL = (255, 206, 46)
+RED = (234, 56, 70)
+GRN = (46, 190, 110)
+MOUTH = (120, 30, 46)
+TONGUE = (246, 112, 128)
+
+
+def clamp01(x):
+    return max(0.0, min(1.0, x))
+
+
+def lerp(a, b, q):
+    return a + (b - a) * q
+
+
+def mix(c1, c2, q):
+    return tuple(int(round(a + (b - a) * q)) for a, b in zip(c1, c2))
+
+
+class Pen:
+    """Draws in local coordinates (origin shifted by ox, oy) on a 2x canvas."""
+
+    def __init__(self, w, h, ox=0, oy=0, ss=SS):
+        self.w, self.h, self.ox, self.oy, self.s = int(w), int(h), ox, oy, ss
+        self.im = Image.new("RGBA", (int(w * ss), int(h * ss)), (0, 0, 0, 0))
+        self.d = ImageDraw.Draw(self.im)
+
+    def P(self, x, y):
+        return ((x + self.ox) * self.s, (y + self.oy) * self.s)
+
+    def B(self, x0, y0, x1, y1):
+        a, b = self.P(x0, y0), self.P(x1, y1)
+        return [min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])]
+
+    def ell(self, cx, cy, rx, ry, fill, ow=OW, out=OUT):
+        if ow:
+            self.d.ellipse(self.B(cx - rx - ow / 2, cy - ry - ow / 2, cx + rx + ow / 2, cy + ry + ow / 2), fill=out)
+        self.d.ellipse(self.B(cx - rx + ow / 2, cy - ry + ow / 2, cx + rx - ow / 2, cy + ry - ow / 2), fill=fill)
+
+    def rr(self, x0, y0, x1, y1, r, fill, ow=OW, out=OUT):
+        if ow:
+            self.d.rounded_rectangle(self.B(x0 - ow / 2, y0 - ow / 2, x1 + ow / 2, y1 + ow / 2),
+                                     radius=(r + ow / 2) * self.s, fill=out)
+        self.d.rounded_rectangle(self.B(x0 + ow / 2, y0 + ow / 2, x1 - ow / 2, y1 - ow / 2),
+                                 radius=max(1, r - ow / 2) * self.s, fill=fill)
+
+    def poly(self, pts, fill, ow=OW, out=OUT):
+        P = [self.P(x, y) for x, y in pts]
+        if ow:
+            self.d.polygon(P, fill=out)
+            self.line(pts + [pts[0]], out, ow)
+        self.d.polygon(P, fill=fill)
+        if ow:
+            self.line(pts + [pts[0]], out, ow * 0.55)
+
+    def line(self, pts, col, w, cap=True):
+        P = [self.P(x, y) for x, y in pts]
+        self.d.line(P, fill=col, width=max(1, int(w * self.s)), joint="curve")
+        if cap:
+            r = w * self.s / 2
+            for x, y in (P[0], P[-1]):
+                self.d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+
+    def limb(self, pts, fill, w, ow=OW, out=OUT):
+        if ow:
+            self.line(pts, out, w + ow)
+        self.line(pts, fill, w)
+
+    def arc(self, cx, cy, rx, ry, a0, a1, col, w):
+        self.d.arc(self.B(cx - rx, cy - ry, cx + rx, cy + ry), a0, a1, fill=col, width=max(1, int(w * self.s)))
+
+    def text(self, x, y, s, size, fill, face=HEAVY, anchor="mm", stroke=0, sfill=OUT):
+        self.d.text(self.P(x, y), s, font=font(face, size * self.s), fill=fill, anchor=anchor,
+                    stroke_width=int(stroke * self.s), stroke_fill=sfill)
+
+    def tlen(self, s, size, face=HEAVY):
+        return self.d.textlength(s, font=font(face, size * self.s)) / self.s
+
+    def get(self):
+        return self.im.resize((self.w, self.h), Image.LANCZOS)
+
+
+def star_pts(cx, cy, r, n=5, inner=0.48, rot=-90, sx=1.0, sy=1.0, jitter=None):
+    pts = []
+    for i in range(n * 2):
+        a = math.radians(rot + i * 180 / n)
+        rr = r * (1 if i % 2 == 0 else inner)
+        if jitter:
+            rr *= jitter[i % len(jitter)]
+        pts.append((cx + rr * math.cos(a) * sx, cy + rr * math.sin(a) * sy))
+    return pts
+
+
+# ------------------------------------------------------------------ characters
+POSES = {  # hand targets relative to the head centre: (screen-left hand, screen-right hand)
+    "down": ((-175, 470), (175, 470)),
+    "hold": ((-48, 300), (48, 300)),
+    "cheeks": ((-112, 62), (112, 62)),
+    "think": ((-175, 470), (36, 150)),
+    "point": ((-175, 470), (300, -90)),     # right hand points up-right
+    "pointl": ((-300, -90), (175, 470)),    # left hand points up-left
+    "thumbs": ((-175, 470), (215, 215)),
+    "wave": ((-175, 470), (255, -50)),
+    "cheer": ((-245, -150), (245, -150)),
+    "shrug": ((-255, 245), (255, 245)),
+    "hold_up": ((-175, 470), (215, -120)),
+    "facepalm": ((-175, 470), (20, -20)),
+}
+GESTURE = {"thumbs": ("fist", "thumb"), "point": ("fist", "point"), "pointl": ("point", "fist"),
+           "wave": ("fist", "open"), "cheer": ("open", "open"), "shrug": ("open", "open"),
+           "cheeks": ("open", "open"), "facepalm": ("fist", "open")}
+NUM = ("x", "y", "sweat", "blush", "bag", "slip", "brow", "browy", "lookx", "looky", "tilt", "lean")
+DISC = ("eyes", "mouth")
+
+
+def ik(sx, sy, tx, ty, a, b, outward):
+    dx, dy = tx - sx, ty - sy
+    d0 = math.hypot(dx, dy) or 1e-3
+    d = max(30.0, min(d0, a + b - 2))
+    base = math.atan2(dy, dx)
+    k = math.acos(max(-1.0, min(1.0, (a * a + d * d - b * b) / (2 * a * d))))
+    best = None
+    for sgn in (1, -1):
+        ang = base + sgn * k
+        ex, ey = sx + a * math.cos(ang), sy + a * math.sin(ang)
+        score = ex * outward + 0.25 * ey
+        if best is None or score > best[0]:
+            best = (score, ex, ey)
+    hx, hy = sx + dx / d0 * d, sy + dy / d0 * d
+    return (best[1], best[2]), (hx, hy)
+
+
+def pose_state(keys, t, init):
+    """Interpolate a character's state at time t from timed keys."""
+    cur = {"x": 540, "y": 1330, "sweat": 0, "blush": 0, "bag": 0, "slip": 0, "brow": 0, "browy": 0,
+           "lookx": 0, "looky": 0, "tilt": 0, "lean": 0, "eyes": "normal", "mouth": "smile", "pose": "down"}
+    cur.update(init)
+    cur["lh"], cur["rh"] = POSES[cur["pose"]]
+    hop, sq_t = None, None
+    for k in keys:
+        tk = k["t"]
+        if t < tk:
+            break
+        q = (t - tk) / k.get("dur", 0.28)
+        e = ease_back(q, 1.5) if k.get("ease") == "back" else ease(q)
+        prev = dict(cur)
+        for f in NUM:
+            if f in k:
+                cur[f] = lerp(prev[f], k[f], e)
+        if "pose" in k:
+            lh, rh = POSES[k["pose"]]
+            eb = ease_back(q, 1.2)
+            cur["lh"] = (lerp(prev["lh"][0], lh[0], eb), lerp(prev["lh"][1], lh[1], eb))
+            cur["rh"] = (lerp(prev["rh"][0], rh[0], eb), lerp(prev["rh"][1], rh[1], eb))
+            if q > 0.25:
+                cur["pose"] = k["pose"]
+        for f in DISC:
+            if f in k and t >= tk + 0.03:
+                cur[f] = k[f]
+        if k.get("hop"):
+            hop = tk
+        sq_t = tk
+    cur["hop"] = 0.0
+    if hop is not None and t - hop < 0.42:
+        q = (t - hop) / 0.42
+        cur["hop"] = math.sin(math.pi * q)
+    cur["sq"] = 1.0
+    if sq_t is not None and t - sq_t < 0.45:
+        q = (t - sq_t) / 0.45
+        cur["sq"] = 1 + 0.07 * math.sin(q * math.pi * 3) * (1 - q)
+    if cur["pose"] == "wave":
+        cur["rh"] = (cur["rh"][0] + 34 * math.sin(t * 2 * math.pi * 2.6), cur["rh"][1])
+    if cur["pose"] in ("point", "pointl"):
+        j = 10 * abs(math.sin(t * 2 * math.pi * 1.8))
+        if cur["pose"] == "point":
+            cur["rh"] = (cur["rh"][0] + j, cur["rh"][1] - j * 0.4)
+        else:
+            cur["lh"] = (cur["lh"][0] - j, cur["lh"][1] - j * 0.4)
+    return cur
+
+
+class Character:
+    """kind: 'seeker' (brown skin, spiky hair, blue hoodie) or 'scammer' (purple hood, sunglasses)."""
+    SW, SH, AX, AY = 640, 1000, 320, 210     # sprite size; head centre sits at (AX, AY)
+
+    def __init__(self, kind, phase=0.0):
+        self.kind, self.phase = kind, phase
+        if kind == "seeker":
+            self.skin, self.skin_d = (198, 134, 92), (168, 106, 72)
+            self.cloth, self.cloth_d = (72, 142, 238), (50, 110, 204)
+        else:
+            self.skin, self.skin_d = (214, 160, 118), (184, 128, 92)
+            self.cloth, self.cloth_d = (128, 76, 186), (98, 54, 150)
+
+    # --- parts
+    def eye(self, p, x, y, kind, lx, ly, side, blink):
+        if blink and kind in ("normal", "wide", "shocked", "rupee"):
+            p.arc(x, y - 6, 24, 16, 20, 160, OUT, 8)
+            return
+        if kind in ("normal", "wide", "shocked", "flat"):
+            rx, ry, pr = {"normal": (27, 34, 14), "wide": (33, 42, 13), "shocked": (36, 46, 7), "flat": (27, 32, 13)}[kind]
+            p.ell(x, y, rx, ry, WHITE, ow=6)
+            px, py = x + lx * (rx - pr - 6), y + ly * (ry - pr - 8)
+            if kind == "flat":
+                py = y + 8
+            p.ell(px, py, pr, pr * 1.12, (22, 16, 30), ow=0)
+            p.ell(px - pr * 0.35, py - pr * 0.45, pr * 0.34, pr * 0.34, WHITE, ow=0)
+            if kind == "flat":
+                p.d.chord(p.B(x - rx - 3, y - ry - 3, x + rx + 3, y + ry + 3), 180, 360, fill=self.skin)
+                p.line([(x - rx - 2, y), (x + rx + 2, y)], OUT, 7)
+        elif kind == "rupee":
+            p.ell(x, y, 31, 38, WHITE, ow=6)
+            p.text(x, y + 3, "₹", 58, (22, 150, 78))
+        elif kind == "star":
+            p.poly(star_pts(x, y, 40, inner=0.5), YEL, ow=6)
+            p.ell(x - 9, y - 10, 6, 6, WHITE, ow=0)
+        elif kind == "happy":
+            p.arc(x, y + 10, 24, 22, 200, 340, OUT, 9)
+        elif kind == "squint":
+            s = -side
+            p.line([(x - 20 * s, y - 16), (x + 16 * s, y), (x - 20 * s, y + 16)], OUT, 9)
+        elif kind == "closed":
+            p.arc(x, y - 6, 24, 16, 20, 160, OUT, 8)
+
+    def mouth(self, p, kind, x, y, t):
+        if kind == "smile":
+            p.arc(x, y - 18, 44, 34, 25, 155, OUT, 9)
+        elif kind == "grin":
+            p.d.chord(p.B(x - 52, y - 30, x + 52, y + 42), 0, 180, fill=OUT)
+            p.d.chord(p.B(x - 46, y - 24, x + 46, y + 36), 0, 180, fill=MOUTH)
+            p.ell(x, y + 24, 22, 9, TONGUE, ow=0)
+            p.d.rectangle(p.B(x - 40, y + 6, x + 40, y + 16), fill=WHITE)
+            p.line([(x - 50, y + 6), (x + 50, y + 6)], OUT, 6)
+        elif kind == "open_o":
+            p.ell(x, y + 10, 25, 32, MOUTH, ow=7)
+            p.ell(x, y + 26, 14, 8, TONGUE, ow=0)
+        elif kind == "frown":
+            p.arc(x, y + 26, 38, 24, 205, 335, OUT, 9)
+        elif kind == "flat":
+            p.line([(x - 30, y + 6), (x + 30, y + 6)], OUT, 9)
+        elif kind == "wobble":
+            pts = [(x - 36 + 12 * i, y + 6 + (7 if i % 2 else -7)) for i in range(7)]
+            p.line(pts, OUT, 8)
+        elif kind == "smirk":
+            p.line([(x - 34, y + 10), (x + 4, y + 10), (x + 38, y - 6)], OUT, 9)
+        elif kind == "sneer":
+            p.d.chord(p.B(x - 40, y - 20, x + 46, y + 30), 0, 180, fill=OUT)
+            p.d.chord(p.B(x - 35, y - 15, x + 41, y + 25), 0, 180, fill=WHITE)
+            p.line([(x - 40, y + 5), (x + 46, y + 5)], OUT, 6)
+
+    def hand(self, p, hx, hy, ex, ey, g):
+        dx, dy = hx - ex, hy - ey
+        L = math.hypot(dx, dy) or 1
+        ux, uy = dx / L, dy / L
+        if g == "open":
+            for a in (-50, -18, 14, 46):
+                r = math.radians(a)
+                fx = ux * math.cos(r) - uy * math.sin(r)
+                fy = ux * math.sin(r) + uy * math.cos(r)
+                p.limb([(hx, hy), (hx + fx * 46, hy + fy * 46)], self.skin, 20, ow=6)
+        if g == "point":
+            p.limb([(hx, hy), (hx + ux * 62, hy + uy * 62)], self.skin, 22, ow=6)
+        p.ell(hx, hy, 33, 33, self.skin, ow=7)
+        if g == "thumb":
+            p.limb([(hx - 4, hy - 16), (hx - 4, hy - 64)], self.skin, 24, ow=6)
+            p.ell(hx, hy, 30, 30, self.skin, ow=0)
+            p.arc(hx + 6, hy + 2, 20, 16, 200, 340, self.skin_d, 5)
+
+    def sweat(self, p, x, y, s, t):
+        if s <= 0.05:
+            return
+        for k, (ox, oy, sc) in enumerate(((150, -60, 1.0), (-150, -20, 0.8))):
+            if k == 1 and s < 0.55:
+                continue
+            fall = ((t * 0.9 + k * 0.5) % 1.0) * 40
+            r = 16 * sc * min(1, s * 1.4)
+            cx, cy = x + ox, y + oy + fall
+            p.poly([(cx, cy - r * 2.3), (cx - r * 0.9, cy - r * 0.2), (cx + r * 0.9, cy - r * 0.2)], (130, 206, 255), ow=0)
+            p.ell(cx, cy, r, r, (130, 206, 255), ow=5)
+            p.ell(cx - r * 0.35, cy - r * 0.3, r * 0.25, r * 0.25, WHITE, ow=0)
+
+    def bag(self, p, hx, hy, k):
+        if k <= 0.02:
+            return
+        s = k
+        cx, cy = hx, hy - 78 * s
+        p.ell(cx, cy, 78 * s, 70 * s, (222, 176, 98))
+        p.poly([(cx - 30 * s, cy - 62 * s), (cx + 30 * s, cy - 62 * s), (cx + 46 * s, cy - 100 * s),
+                (cx - 46 * s, cy - 100 * s)], (222, 176, 98))
+        p.line([(cx - 34 * s, cy - 62 * s), (cx + 34 * s, cy - 62 * s)], (150, 96, 40), 10 * s)
+        p.text(cx, cy + 6 * s, "₹", 76 * s, (32, 140, 70), stroke=4 * s, sfill=(255, 246, 220))
+
+    # --- whole body
+    def render(self, st, t):
+        p = Pen(self.SW, self.SH, self.AX, self.AY)
+        lean = st["lean"]
+        tx = lean * 0.35
+        # torso
+        p.rr(-150 + tx, 140, 150 + tx, 900, 120, self.cloth)
+        if self.kind == "seeker":
+            p.rr(-92 + tx, 470, 92 + tx, 590, 30, self.cloth_d, ow=6)
+            p.ell(0 + tx, 150, 112, 44, self.cloth_d, ow=7)
+            for sx in (-34, 34):
+                p.limb([(sx + tx, 172), (sx * 1.1 + tx, 268)], (246, 246, 250), 9, ow=4)
+                p.ell(sx * 1.1 + tx, 272, 9, 9, (246, 246, 250), ow=4)
+        else:
+            p.line([(0 + tx, 160), (0 + tx, 900)], self.cloth_d, 8)
+            p.rr(-96 + tx, 500, 96 + tx, 610, 30, self.cloth_d, ow=6)
+        # head
+        hx, hy = lean, 0
+        if self.kind == "seeker":
+            for s in (-1, 1):
+                p.ell(hx + s * 132, hy + 12, 26, 36, self.skin, ow=7)
+                p.ell(hx + s * 134, hy + 12, 12, 18, self.skin_d, ow=0)
+            p.ell(hx, hy, 136, 150, self.skin)
+            self.hair(p, hx, hy)
+        else:
+            p.ell(hx, hy - 8, 178, 182, self.cloth)
+            p.ell(hx, hy + 16, 140, 146, self.cloth_d, ow=0)
+            p.ell(hx, hy + 18, 120, 132, self.skin)
+        self.face(p, st, hx, hy + (18 if self.kind == "scammer" else 0), t)
+        # arms and hands, over the body
+        g = GESTURE.get(st["pose"], ("fist", "fist"))
+        for side, tgt, gest in ((-1, st["lh"], g[0]), (1, st["rh"], g[1])):
+            sx, sy = side * 116 + tx, 214
+            (ex, ey), (hx2, hy2) = ik(sx, sy, tgt[0] + lean * 0.5, tgt[1], 138, 128, side)
+            p.limb([(sx, sy), (ex, ey), (hx2, hy2)], self.cloth, 60)
+            ux, uy = hx2 - ex, hy2 - ey
+            L = math.hypot(ux, uy) or 1
+            cx, cy = hx2 - ux / L * 30, hy2 - uy / L * 30
+            p.limb([(cx - uy / L * 26, cy + ux / L * 26), (cx + uy / L * 26, cy - ux / L * 26)], self.cloth_d, 14, ow=0)
+            if self.kind == "scammer" and side == 1:
+                self.bag(p, hx2, hy2, st["bag"])
+            self.hand(p, hx2, hy2, ex, ey, gest)
+        im = p.get()
+        if abs(st["tilt"]) > 0.2:
+            im = im.rotate(st["tilt"], resample=Image.BICUBIC, center=(self.AX, self.SH))
+        return im
+
+    def hair(self, p, hx, hy):
+        pts = []
+        for i in range(0, 13):
+            a = math.radians(196 + i * (148 / 12))
+            r = 160 if i % 2 == 0 else 196
+            if i in (0, 12):
+                r = 150
+            pts.append((hx + r * math.cos(a), hy - 18 + r * math.sin(a) * 0.98))
+        # fringe along the forehead
+        fr = [(hx + 132, hy - 34), (hx + 96, hy - 70), (hx + 70, hy - 52), (hx + 30, hy - 84), (hx - 6, hy - 58),
+              (hx - 46, hy - 90), (hx - 78, hy - 58), (hx - 112, hy - 74), (hx - 136, hy - 30)]
+        p.poly(pts + fr, (34, 28, 42))
+        p.arc(hx - 40, hy - 120, 46, 26, 200, 300, (78, 70, 96), 7)
+
+    def face(self, p, st, hx, hy, t):
+        blink = 1.5 <= ((t + self.phase) % 3.4) < 1.61
+        lx, ly = st["lookx"], st["looky"]
+        b, by = st["brow"], st["browy"]
+        if st["blush"] > 0.05:
+            c = mix(self.skin, (246, 118, 136), 0.6 * st["blush"])
+            for s in (-1, 1):
+                p.ell(hx + s * 84, hy + 50, 30, 18, c, ow=0)
+        p.ell(hx, hy + 38, 17, 12, self.skin_d, ow=0)
+        if self.kind == "seeker":
+            for s in (-1, 1):
+                self.eye(p, hx + s * 52, hy - 2, st["eyes"], lx, ly, s, blink)
+                ix = hx + s * 26
+                p.line([(hx + s * 84, hy - 56 + by), (ix, hy - 56 + by - b * 16)], (34, 28, 42), 13)
+            self.mouth(p, st["mouth"], hx, hy + 84, t)
+        else:
+            sl = st["slip"]
+            if sl > 0.05:
+                for s in (-1, 1):
+                    self.eye(p, hx + s * 48, hy - 14, "shocked", 0, 0, s, False)
+            gy = hy - 2 + 38 * sl
+            for s in (-1, 1):
+                p.rr(hx + s * 54 - 46, gy - 28, hx + s * 54 + 46, gy + 26, 22, (24, 22, 36), ow=7)
+                p.line([(hx + s * 54 - 26, gy - 14), (hx + s * 54 - 8, gy - 14)], (150, 150, 190), 6)
+            p.line([(hx - 10, gy - 8), (hx + 10, gy - 8)], (24, 22, 36), 9)
+            for s in (-1, 1):
+                p.line([(hx + s * 98, hy - 52 + by - (b * 14 if s < 0 else -b * 8)), (hx + s * 26, hy - 44 + by - b * 14)],
+                       (40, 26, 30), 12)
+            self.mouth(p, st["mouth"], hx + 6, hy + 92, t)
+            for s in (-1, 1):
+                p.poly([(hx, hy + 56), (hx + s * 30, hy + 50), (hx + s * 62, hy + 60), (hx + s * 74, hy + 46),
+                        (hx + s * 70, hy + 72), (hx + s * 34, hy + 74), (hx, hy + 68)], (52, 34, 34), ow=5)
+        self.sweat(p, hx, hy, st["sweat"], t)
+
+
+def place(frame, ch, st, t):
+    """Composite a character on the frame: head centre at (st.x, st.y), with idle bob, hop and squash."""
+    im = ch.render(st, t)
+    bob = 6 * math.sin(2 * math.pi * (t + ch.phase) / 1.7)
+    y = st["y"] + bob - 80 * st["hop"]
+    sq = st["sq"] + 0.03 * st["hop"]
+    if abs(sq - 1) > 0.004:
+        nw, nh = int(im.width / sq), int(im.height * sq)
+        im = im.resize((nw, nh), Image.BILINEAR)
+        frame.alpha_composite(im, (int(st["x"] - nw / 2), int(y - ch.AY * sq)) if y - ch.AY * sq > -nh else (0, 0))
+    else:
+        frame.alpha_composite(im, (int(st["x"] - ch.AX), int(y - ch.AY)))
+
+
+# ------------------------------------------------------------------ rooms
+_rooms = {}
+
+WIN = (900, 250, 1110, 760)
+
+
+def window_front(p, kind):
+    wx0, wy0, wx1, wy1 = WIN
+    p.d.rectangle(p.B(wx0, wy0, wx1, wy1), outline=OUT, width=10 * SS)
+    p.rr(wx0 - 14, wy0 - 14, wx1 + 14, wy0 + 14, 6, (250, 246, 236), ow=6)
+    p.rr(wx0 - 24, wy1 - 6, wx1 + 24, wy1 + 26, 6, (250, 246, 236), ow=6)
+    p.line([(wx0 + 5, (wy0 + wy1) / 2), (wx1, (wy0 + wy1) / 2)], (250, 246, 236), 12, cap=False)
+    curtain = (236, 96, 120) if kind == "evening" else (255, 170, 90)
+    p.poly([(wx0 - 40, wy0 - 30), (wx0 + 30, wy0 - 30), (wx0 + 4, wy1 + 60), (wx0 - 50, wy1 + 60)], curtain, ow=7)
+
+
+
+def room(kind):
+    """Static cartoon room, cached. kind: 'evening' (scam) or 'day' (money)."""
+    if kind in _rooms:
+        return _rooms[kind]
+    p = Pen(W, H)
+    d = p.d
+    if kind == "evening":
+        top, bot, stripe = (82, 60, 140), (54, 40, 100), (92, 70, 152)
+    else:
+        top, bot, stripe = (204, 240, 226), (172, 224, 206), (190, 234, 218)
+    for y in range(0, H, 8):
+        d.rectangle(p.B(0, y, W, y + 8), fill=mix(top, bot, y / H))
+    for x in range(-40, W + 80, 120):
+        d.rectangle(p.B(x, 0, x + 50, 1480), fill=mix(stripe, mix(top, bot, 0.5), 0.55))
+    # skirting and floor
+    p.rr(-20, 1460, W + 20, 1500, 0, (238, 232, 246) if kind == "evening" else (255, 255, 255), ow=6)
+    floor = (128, 86, 66) if kind == "evening" else (226, 180, 128)
+    p.rr(-20, 1500, W + 20, H + 20, 0, floor, ow=6)
+    for y in range(1560, H, 90):
+        p.line([(0, y), (W, y)], mix(floor, OUT, 0.25), 4, cap=False)
+    # window on the right
+    wx0, wy0, wx1, wy1 = 900, 250, 1110, 760
+    if kind == "evening":
+        for y in range(wy0, wy1, 6):
+            d.rectangle(p.B(wx0, y, wx1, y + 6), fill=mix((255, 150, 120), (70, 50, 140), ((y - wy0) / (wy1 - wy0)) ** 0.7))
+        p.ell(990, 360, 44, 44, (255, 244, 200), ow=0)
+        p.ell(1008, 348, 40, 40, mix((255, 150, 120), (70, 50, 140), 0.2), ow=0)
+    else:
+        for y in range(wy0, wy1, 6):
+            d.rectangle(p.B(wx0, y, wx1, y + 6), fill=mix((120, 196, 255), (190, 232, 255), (y - wy0) / (wy1 - wy0)))
+        p.ell(1010, 350, 50, 50, (255, 214, 70), ow=6)
+    window_front(p, kind)
+    if kind == "evening":
+        # poster and lamp on the left
+        p.rr(26, 300, 176, 520, 10, (255, 214, 92), ow=7)
+        p.poly(star_pts(101, 380, 46, inner=0.45), (255, 120, 80), ow=6)
+        p.rr(56, 446, 146, 466, 8, (255, 120, 80), ow=0)
+        p.rr(56, 480, 126, 496, 8, (255, 120, 80), ow=0)
+        p.line([(98, 820), (98, 1480)], (60, 46, 80), 12)
+        p.ell(98, 1484, 60, 16, (60, 46, 80), ow=6)
+        p.poly([(30, 820), (166, 820), (136, 700), (60, 700)], (255, 206, 110), ow=7)
+        p.ell(98, 830, 92, 20, (255, 236, 170), ow=0)
+        # shelf on the right
+        p.rr(880, 1000, 1100, 1024, 6, (176, 120, 84), ow=6)
+        for i, c in enumerate(((236, 96, 120), (90, 200, 170), (255, 200, 80))):
+            p.rr(916 + i * 44, 890 + i * 12, 952 + i * 44, 1000, 6, c, ow=6)
+    else:
+        # certificate, plant and coin stack
+        p.rr(28, 300, 172, 470, 8, (255, 250, 236), ow=7)
+        p.rr(44, 316, 156, 454, 4, (255, 250, 236), ow=4)
+        p.ell(100, 360, 26, 26, (255, 196, 61), ow=5)
+        p.line([(64, 410), (136, 410)], (180, 170, 150), 6)
+        p.line([(64, 430), (120, 430)], (180, 170, 150), 6)
+        p.rr(30, 1330, 170, 1480, 18, (226, 110, 80), ow=7)
+        for a, c in ((-40, (60, 170, 90)), (0, (80, 196, 110)), (40, (60, 170, 90))):
+            r = math.radians(a - 90)
+            p.ell(100 + 70 * math.cos(r), 1290 + 90 * math.sin(r), 30, 62, c, ow=6)
+    im = p.get().convert("RGB")
+    _rooms[kind] = im
+    return im
+
+
+_cloud = None
+
+
+def cloud_sprite():
+    global _cloud
+    if _cloud is None:
+        p = Pen(260, 130)
+        for cx, cy, r in ((70, 80, 44), (130, 62, 58), (190, 82, 42)):
+            p.ell(cx, cy, r, r, WHITE, ow=6)
+        p.rr(36, 80, 224, 120, 20, WHITE, ow=6)
+        for cx, cy, r in ((70, 80, 40), (130, 62, 54), (190, 82, 38)):
+            p.ell(cx, cy, r, r, WHITE, ow=0)
+        p.rr(40, 80, 220, 116, 18, WHITE, ow=0)
+        _cloud = p.get()
+    return _cloud
+
+
+_fronts = {}
+
+
+def room_frame(kind, t):
+    """Room plus its moving bits (twinkling stars or drifting clouds) as an RGBA frame."""
+    img = room(kind).convert("RGBA")
+    if kind not in _fronts:
+        p = Pen(260, 640, -840, -200)
+        window_front(p, kind)
+        _fronts[kind] = p.get()
+    wx0, wy0, wx1, wy1 = WIN
+    sky = Image.new("RGBA", (wx1 - wx0, wy1 - wy0), (0, 0, 0, 0))
+    d = ImageDraw.Draw(sky)
+    if kind == "evening":
+        for i, (x, y) in enumerate(((930, 300), (1060, 430), (950, 520), (1040, 600), (1010, 470))):
+            k = 0.5 + 0.5 * math.sin(t * 3 + i * 1.7)
+            r = 3 + 3 * k
+            d.ellipse([x - wx0 - r, y - wy0 - r, x - wx0 + r, y - wy0 + r], fill=(255, 246, 210))
+    else:
+        cl = cloud_sprite()
+        piece = cl.resize((cl.width * 2 // 3, cl.height * 2 // 3), Image.BILINEAR)
+        for i, (y, sp) in enumerate(((170, 26), (310, 18))):
+            x = -150 + ((t * sp + i * 160) % 340)
+            sky.alpha_composite(piece, (int(x), int(y))) if x >= 0 else sky.paste(piece, (int(x), int(y)), piece)
+    img.alpha_composite(sky, (wx0, wy0))
+    img.alpha_composite(_fronts[kind], (840, 200))
+    return img
