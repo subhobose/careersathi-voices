@@ -1,6 +1,14 @@
-# The Nvidia hearings, Part 1 (trial, NOT posted)
+# The Nvidia hearings, Part 1
 
-Status: made for the user's review only. No Buffer post, draft or schedule exists. Post nothing until the user says yes.
+Status: approved by the user on 2026-12-07 ("Schedule accordingly for both"). Scheduled in Buffer (organization "My organization") for Wed 9 Dec 2026, 5:30 AM India time (Tue 8 Dec, 7:00 PM US Eastern), on YouTube and Instagram.
+
+## Buffer posts
+| Platform | Post id | dueAt |
+|---|---|---|
+| YouTube (CareerSathi) | 6b16f26f6adf7a9748cb2f2d | 2026-12-09T05:30:00+05:30 |
+| Instagram (careersathi_) | 6b16f2705606304cbb0c146e | 2026-12-09T05:30:00+05:30 |
+
+YouTube timing check: other Shorts are scheduled for Tue 1:00 PM, Tue 9:00 PM and Wed 6:30 PM India time, so this keeps 3 or fewer in any 24 hours and 8+ hours between each.
 
 File: part-1.mp4 (27.9 s, 1080x1920, voice + music + sound effects). Spec: part-1.json. Renderer: `python3 -I pipeline/pilots/make_cartoon.py series/jensen-huang/part-1.json part-1.mp4 workdir` (scenes "hearing" and "series_end" in pipeline/pilots/hearing.py; generic executive in toon.py, Character("exec")).
 
@@ -19,8 +27,8 @@ Voice lines (quotes are exact words from his written testimony, which he also re
 ## YouTube
 **Title:** Nvidia's CEO quit, came back, then faced the Senate
 **Description:**
-Nvidia's CEO stepped down on Nov 12, 2026 and was reinstated on Nov 23 (Nvidia's SEC filings). On Dec 3 he testified under oath to the Senate Banking Committee. The spy suspicion is an allegation reported by The New York Times; he testified he did not believe she was a spy. Sources: his written testimony (banking.senate.gov), Nvidia 8-K filings, NYT, PBS NewsHour, Fortune. Cartoon; based on public testimony and reporting. Part 2 tomorrow.
-#shorts #nvidia #jensenhuang #senatehearing #technews #ai #bigtech #chips #uspolitics #corporategovernance
+Nvidia's CEO stepped down on Nov 12, 2026 and was reinstated on Nov 23 (Nvidia's SEC filings). On Dec 3 he testified under oath to the Senate Banking Committee. The spy suspicion is an allegation reported by The New York Times; he testified he did not believe she was a spy. Sources: his written testimony (banking.senate.gov), Nvidia 8-K filings, NYT, PBS NewsHour, Fortune. Cartoon; based on public testimony and reporting. Part 2 next.
+#shorts #nvidia #jensenhuang #senatehearing #technews #ai #aichips #semiconductors #bigtech #uspolitics #congress #corporategovernance #exportcontrols
 
 ## Instagram
 Nvidia's CEO quit, and 11 days later he was back. Then the U.S. Senate called him in. 🏛️
