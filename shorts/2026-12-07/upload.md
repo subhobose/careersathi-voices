@@ -58,7 +58,7 @@ Proposed times (India): Instagram as soon as the user approves; YouTube Tue 8 De
 
 **YouTube title:** Is it true? A raise can shrink your paycheck
 **YouTube description:** False. Tax brackets are marginal: only the dollars above the line pay the higher rate. A $2,000 raise from $50,000 to $52,000 taxable income still leaves you $1,447 after federal income tax and payroll tax. Example uses the IRS 2026 brackets for a single filer (22% starts at $50,400) and no state income tax; payroll tax is 7.65% (IRS).
-#shorts #taxbrackets #moneymyths #personalfinance #payraise #taxes #salary #financetips #careeradvice #takehomepay
+#shorts #taxbrackets #moneymyths #personalfinance #payraise #taxes #takehomepay #salary #paycheck #incometax #financetips #moneytips #careeradvice
 
 **Instagram caption:**
 Is it true? A raise can push you into a higher tax bracket and shrink your take-home pay.
@@ -69,3 +69,7 @@ Send this to a friend who's scared of their raise.
 #taxbrackets #personalfinance #moneymyths #payraise #takehomepay
 
 Sources (read 2026-12-07): irs.gov newsroom, 2026 inflation adjustments (single: 12% over $12,400, 22% over $50,400; standard deduction $16,100); irs.gov Topic 751 (employee Social Security 6.2%, Medicare 1.45%); experian.com "How getting a raise affects your taxes" ("The new, higher tax rate only applies to income that is over the limit of your old tax bracket"); gov.uk Income Tax rates and bands (tax depends on how much income falls in each band).
+
+### Video 4 Buffer posts (scheduled 2026-12-07 ~11:22 PM IST after the user's yes)
+- 4, YouTube, 6b16f264b0836c702c0f5d58, 2026-12-08T04:30:00+05:30 (13 hashtags)
+- 4, Instagram, 6b16f26bd9995ed1b1621db6, 2026-12-08T06:30:00+05:30 (5 hashtags)
