@@ -44,3 +44,11 @@ Send this to a friend who's job hunting.
 #jobscam #realorscam #offerletter #freshers #cybersafety
 
 ## Buffer drafts
+- 1, Instagram, 6b165355171fd13e2f70b260, 2026-12-07T15:00:00+05:30
+- 2, Instagram, 6b16535566486dea50a97c9d, 2026-12-07T18:30:00+05:30
+- 3, Instagram, 6b165356171fd13e2f70b2e5, 2026-12-07T21:00:00+05:30
+- 2, YouTube, 6b165356a5bed0ae3e4466f2, 2026-12-08T21:00:00+05:30
+- 1, YouTube: not drafted; only on the user's OK to swap it into tonight's 6:30 PM slot (Incognito would move to Wed 9 Dec 6:30 PM).
+- 3, YouTube: not drafted; Buffer would hit its 10-post limit. Goes in a later free slot.
+
+All saved as drafts; nothing scheduled until the user's OK.
