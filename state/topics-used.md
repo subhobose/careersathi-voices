@@ -1,3 +1,6 @@
 - 2026-12-02: OpenAI retiring GPT-5 and o3 models in its API on Dec 11 (dev alert)
 - 2026-12-02: OpenAI vs ANI in the Delhi High Court, Indian copyright and AI trained abroad (India x AI explainer)
 - 2026-12-02: Anthropic delays its next Claude model to January for safety (AI news in 30 seconds)
+- 2026-12-07: Real or scam? ₹5,000-a-day like-videos WFH job (cartoon)
+- 2026-12-07: What 12 LPA really pays, ₹75,395 in hand (cartoon)
+- 2026-12-07: Real or scam? Fake offer letter with a ₹2,500 document verification fee (cartoon)
