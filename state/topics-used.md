@@ -4,3 +4,4 @@
 - 2026-12-07: Real or scam? ₹5,000-a-day like-videos WFH job (cartoon)
 - 2026-12-07: What 12 LPA really pays, ₹75,395 in hand (cartoon)
 - 2026-12-07: Real or scam? Fake offer letter with a ₹2,500 document verification fee (cartoon)
+- 2026-12-07 extra: Is it true? A raise can shrink your paycheck (US tax brackets are marginal; IRS 2026), first dollar video

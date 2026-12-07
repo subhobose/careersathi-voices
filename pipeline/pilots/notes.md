@@ -70,3 +70,11 @@ Assumptions (said in the video only as "about", so the caption should state them
 - No real phone screen recording: the chat is a drawn mock-up, as planned.
 - The voice is still the US-English Kokoro voice, as you chose.
 - Fixed 2026-12-06: the "Report: call 1930" banner now sits over the greeting, so all three flagged messages stay readable.
+
+## Renderer options added 2026-12-07 (evening)
+- Spec "currency" (default "₹"): any other sign, e.g. "$", is drawn in the counter, amounts, coin and jar, with 1,000,000 digit grouping. Old specs render as before.
+- Spec "room": "office" (warm walls, green panels, desk with monitor, wall chart and clock, city skyline), or "day"/"evening" for every scene. Without it the old rooms are used.
+- Spec "seeker_lanyard": true gives the seeker a green lanyard and ID badge.
+- "series_color" now also takes "green" and "blue".
+- Scene kind "myth" (IS IT TRUE? opening): a gift box pops open with a "gift" sticker and confetti, a red "scare" sticker slams in at "scare_at", then a green "verdict" burst ("FALSE!") at the verdict line, which parks as a stamp; optional "bars" draws a bracket bar with a dashed line ("line_label"), "below"/"above" rates and two notes. Model: shorts/2026-12-07/4-raise-tax-bracket-myth.json.
+- Breakdown row icon "tag": a swinging price tag showing the row's "tag" text in "tag_color".

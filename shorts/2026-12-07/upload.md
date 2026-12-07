@@ -51,3 +51,21 @@ Send this to a friend who's job hunting.
 - 2, YouTube, 6b165356a5bed0ae3e4466f2, 2026-12-08T21:00:00+05:30
 - 3, YouTube: not posted yet; Buffer is at its 10-post limit. Add in a later free slot.
 - Incognito (6b1393eeeaa13026b63bf4a6, from 2026-12-05) moved to 2026-12-09T18:30:00+05:30 on the user's yes.
+
+## 4. 4-raise-tax-bracket-myth.mp4 (22.7 s; extra video, made 2026-12-07 evening; waits for the user's yes)
+Series: IS IT TRUE? (cartoon, new office room, green, gift-box opening with a "FALSE!" burst at 2.7 s; first dollar video).
+Proposed times (India): Instagram as soon as the user approves; YouTube Tue 8 Dec 4:30 AM (Mon 6:00 PM US Eastern), 10 h after Monday's 6:30 PM Short and 8.5 h before Tuesday's 1:00 PM one, so no 24-hour window holds more than 3.
+
+**YouTube title:** Is it true? A raise can shrink your paycheck
+**YouTube description:** False. Tax brackets are marginal: only the dollars above the line pay the higher rate. A $2,000 raise from $50,000 to $52,000 taxable income still leaves you $1,447 after federal income tax and payroll tax. Example uses the IRS 2026 brackets for a single filer (22% starts at $50,400) and no state income tax; payroll tax is 7.65% (IRS).
+#shorts #taxbrackets #moneymyths #personalfinance #payraise #taxes #salary #financetips #careeradvice #takehomepay
+
+**Instagram caption:**
+Is it true? A raise can push you into a higher tax bracket and shrink your take-home pay.
+False. Tax brackets are marginal: only the dollars above the line pay the higher rate. Example: a $2,000 raise takes your taxable income from $50,000 to $52,000, past the 22% line at $50,400 (IRS 2026 brackets, single filer). $400 is taxed at 12% ($48), $1,600 at 22% ($352), and payroll tax (Social Security + Medicare, 7.65%) takes $153. You keep $1,447.
+Assumes US federal tax only and no state income tax. The UK and India also tax income band by band, so the rule holds there too. Brackets alone can't shrink your pay; losing an income-based benefit sometimes can.
+Did you believe this one? Comment YES or NO.
+Send this to a friend who's scared of their raise.
+#taxbrackets #personalfinance #moneymyths #payraise #takehomepay
+
+Sources (read 2026-12-07): irs.gov newsroom, 2026 inflation adjustments (single: 12% over $12,400, 22% over $50,400; standard deduction $16,100); irs.gov Topic 751 (employee Social Security 6.2%, Medicare 1.45%); experian.com "How getting a raise affects your taxes" ("The new, higher tax rate only applies to income that is over the limit of your old tax bracket"); gov.uk Income Tax rates and bands (tax depends on how much income falls in each band).

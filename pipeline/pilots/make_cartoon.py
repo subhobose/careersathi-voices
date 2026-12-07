@@ -37,6 +37,14 @@ from toon import Pen, OUT, WHITE, PAPER, YEL, RED, GRN, Character, pose_state, p
 
 VP = mt.VP
 INK = (28, 22, 44)
+CUR = "₹"          # spec "currency"; "₹" keeps Indian digit grouping, anything else gets 1,000,000 grouping
+
+
+def money(n):
+    """Digits of an amount in the spec's currency style, no sign: 120000 -> '1,20,000' (₹) or '120,000'."""
+    if CUR == "₹":
+        return inr(abs(n))
+    return f"{int(round(abs(n))):,}"
 CAP_Y = 1078
 CAP_SIZE = 80
 
@@ -254,7 +262,7 @@ def scam_keys(s):
     fl = s.get("flags") or []
     tf = [beat_at(s, f["line"]) for f in fl]
     to = beat_at(s, s["outro"]["line"]) if s.get("outro") else None
-    rich_i = next((i for i, m in enumerate(s["messages"]) if "₹" in m), 2)
+    rich_i = next((i for i, m in enumerate(s["messages"]) if CUR in m), 2)
     sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, looky=-1, eyes="normal", mouth="smile"),
           dict(t=msg_time(s, rich_i) + 0.15, eyes="rupee", mouth="grin", pose="hold", hop=True, blush=1),
           dict(t=min(tv - 0.5, 1.9), eyes="normal", mouth="flat", pose="think", lookx=0.8, looky=-0.8, brow=1, blush=0),
@@ -288,7 +296,7 @@ SCAMMER = Character("scammer", 0.9)
 
 def render_phone(s, lt, dur):
     sk, sc, tv, tf, to = scam_keys(s)
-    img = room_frame("evening", s["_t0"] + lt)
+    img = room_frame(s.get("_room_override", "evening"), s["_t0"] + lt)
     bubs = layout(s)
     # phone layer
     lay = phone_base(s).copy()
@@ -444,7 +452,7 @@ def odometer(img, cx, cy, val, size, col, stroke=0):
     f = font(HEAVY, size)
     v = max(0.0, val)
     iv = int(math.floor(v + 1e-6))
-    txt = "₹" + inr(iv)
+    txt = CUR + money(iv)
     tw = d.textlength(txt, font=f)
     x = cx - tw / 2
     digits = [c for c in txt if c.isdigit()]
@@ -495,7 +503,7 @@ def offer_keys(s):
 
 def render_offer(s, lt, dur):
     sk, ta, tg = offer_keys(s)
-    img = room_frame("day", s["_t0"] + lt)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
     paper = draw_letter(s, lt)
     a = lt / 0.5
     droop = ease((lt - ta) / 0.5) if lt >= ta else 0
@@ -543,7 +551,7 @@ def render_offer(s, lt, dur):
 
 
 # ------------------------------------------------------------------ breakdown
-def obj_sprite(kind, t, amount):
+def obj_sprite(kind, t, amount, row=None):
     p = Pen(330, 330, 165, 165)
     if kind == "target":
         for r, c in ((130, RED), (100, WHITE), (70, RED), (40, WHITE), (14, RED)):
@@ -587,13 +595,23 @@ def obj_sprite(kind, t, amount):
         p.poly([(0, -118), (90, -84), (82, 30), (0, 116), (-82, 30), (-90, -84)], (90, 220, 140), ow=0)
         p.line([(-50, -2), (-12, 40), (60, -52)], WHITE, 26)
         p.line([(-50, -2), (-12, 40), (60, -52)], WHITE, 22)
+    elif kind == "tag":
+        # swinging price tag with the row's "tag" text (e.g. a tax rate)
+        col = tuple((row or {}).get("tag_color", RED))
+        sw = 6 * math.sin(t * 3.2)
+        im = Pen(330, 330, 165, 165)
+        im.poly([(-120, -60), (60, -60), (130, 0), (60, 60), (-120, 60)], col, ow=10)
+        im.ell(78, 0, 14, 14, WHITE, ow=6)
+        im.line([(78, 0), (150, -110)], OUT, 6)
+        im.text(-34, 4, (row or {}).get("tag", "%"), 64, WHITE, stroke=6)
+        return im.get().rotate(-14 + sw, resample=Image.BICUBIC)
     elif kind == "coin":
         spin = abs(math.cos(t * 2.2))
         rx = 120 * (0.35 + 0.65 * spin)
         p.ell(0, 0, rx + 10, 120, (214, 150, 30))
         p.ell(0, 0, rx, 110, (255, 204, 60), ow=6)
         if spin > 0.45:
-            p.text(0, 6, "₹", int(130 * spin), (196, 132, 20))
+            p.text(0, 6, CUR, int(130 * spin), (196, 132, 20))
     return p.get()
 
 
@@ -603,6 +621,7 @@ ICON_REACT = {
     "hourglass": dict(eyes="flat", mouth="flat", pose="think", brow=0.2, sweat=0.2, lookx=0.7, looky=-0.6),
     "shield": dict(eyes="star", mouth="grin", pose="cheer", brow=0, sweat=0, hop=True, lookx=0, looky=0),
     "coin": dict(eyes="normal", mouth="smile", pose="shrug", brow=0.4, sweat=0),
+    "tag": dict(eyes="squint", mouth="flat", pose="think", brow=0.5, sweat=0, lookx=0.6, looky=-0.6),
 }
 
 
@@ -619,7 +638,7 @@ def jar(level, t):
         p.line([(-112, top + 4), (112, top + 4)], (120, 214, 146), 8, cap=False)
     p.rr(-96, 6, 96, 52, 14, (255, 196, 61), ow=7)
     p.rr(-60, 220, 60, 300, 16, WHITE, ow=6)
-    p.text(0, 262, "₹", 60, (40, 150, 80))
+    p.text(0, 262, CUR, 60, (40, 150, 80))
     p.rr(-104, 80, -84, 400, 10, (255, 255, 255), ow=0)
     return p.get()
 
@@ -649,7 +668,7 @@ def bd_keys(s):
 
 def render_breakdown(s, lt, dur):
     sk, tend = bd_keys(s)
-    img = room_frame("day", s["_t0"] + lt)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
     rows = s["rows"]
     val = s["start"]
     for i, r in enumerate(rows):
@@ -682,12 +701,12 @@ def render_breakdown(s, lt, dur):
         sc = popscale(q, 1.8) * (1 - out)
         if sc <= 0.02:
             continue
-        paste_c(img, obj_sprite(r.get("icon", "coin"), lt, r["amount"]), 770, 570, sc * 0.88)
+        paste_c(img, obj_sprite(r.get("icon", "coin"), lt, r["amount"], r), 770, 570, sc * 0.88)
         lab = Image.new("RGBA", (460, 300), (0, 0, 0, 0))
         ld = ImageDraw.Draw(lab)
         ld.text((230, 30), plain(r["label"]), font=font(HEAVY, 44), fill=INK, anchor="mm", stroke_width=6, stroke_fill=WHITE)
         good = r["amount"] >= 0
-        amt = "₹0" if r["amount"] == 0 else ("−₹" + inr(-r["amount"]) if r["amount"] < 0 else "+₹" + inr(r["amount"]))
+        amt = CUR + "0" if r["amount"] == 0 else (("−" if r["amount"] < 0 else "+") + CUR + money(r["amount"]))
         ld.text((230, 100), amt, font=font(HEAVY, 66), fill=(30, 160, 90) if good else (220, 40, 56), anchor="mm",
                 stroke_width=5, stroke_fill=WHITE)
         if r.get("note"):
@@ -711,6 +730,131 @@ def render_breakdown(s, lt, dur):
                 if 0 < fq < 1:
                     sparkle(img, 770 + dx, 570 + dy, 34 * math.sin(math.pi * fq))
     place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1330, "pose": "down"}), lt)
+    return img
+
+# ------------------------------------------------------------------ myth ("IS IT TRUE?")
+def gift_box(open_q, t):
+    """Gift box; open_q 0..1 lifts and tips the lid."""
+    p = Pen(560, 620, 280, 330)
+    p.rr(-190, -40, 190, 250, 22, (46, 190, 110), ow=10)
+    p.rr(-34, -40, 34, 250, 0, YEL, ow=7)
+    ly = -40 - 115 * ease(open_q) + 10 * math.sin(t * 9) * open_q * (1 - open_q)
+    lr = -18 * ease(open_q)
+    lid = Pen(500, 240, 250, 120)
+    lid.rr(-215, -40, 215, 50, 18, (36, 170, 96), ow=10)
+    lid.rr(-34, -40, 34, 50, 0, YEL, ow=7)
+    for s in (-1, 1):
+        lid.ell(s * 62, -78, 66, 40, YEL, ow=8)
+    lid.ell(0, -64, 30, 30, (255, 180, 30), ow=8)
+    im = p.get()
+    li = lid.get().rotate(lr, resample=Image.BICUBIC, expand=False)
+    im.alpha_composite(li, (280 - 250, int(330 + ly - 10 - 120)))
+    return im
+
+
+def myth_keys(s):
+    if "_keys" in s:
+        return s["_keys"]
+    tv = beat_at(s, s["verdict"]["line"])
+    tsc = s.get("scare_at", 1.1)
+    tb = tv + 1.25
+    tl = beat_at(s, s.get("bars", {}).get("line", 2))
+    sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="star", mouth="grin", pose="cheer", hop=True),
+          dict(t=tsc, eyes="shocked", mouth="open_o", pose="cheeks", sweat=1, brow=1, hop=True),
+          dict(t=tv, eyes="happy", mouth="grin", pose="thumbs", sweat=0, brow=0, hop=True),
+          dict(t=tb, eyes="normal", mouth="smile", pose="point", lookx=0, looky=-0.9),
+          dict(t=tl, eyes="happy", mouth="smile", pose="hold", looky=-0.5)]
+    s["_keys"] = (sk, tv, tsc, tb, tl)
+    return s["_keys"]
+
+
+def render_myth(s, lt, dur):
+    sk, tv, tsc, tb, tl = myth_keys(s)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
+    if lt < tv + 0.25:
+        out = clamp01((lt - tv) / 0.25)
+        sc = (0.3 + 0.7 * popscale(lt / 0.45, 1.8)) * (1 - out)
+        paste_c(img, gift_box(clamp01((lt - 0.3) / 0.35), lt), 540, 600, sc)
+        if "_gtag" not in s:
+            s["_gtag"] = sticker(s["gift"], YEL, 54, rot=4, fg=INK)
+        q = (lt - 0.25) / 0.35
+        if q > 0:
+            paste_c(img, s["_gtag"], 540, 248, popscale(q, 2.0) * (1 - out))
+        # confetti out of the box
+        d = ImageDraw.Draw(img)
+        for i in range(18):
+            fq = (lt - 0.35 - (i % 6) * 0.05) / 1.3
+            if 0 < fq < 1 and lt < tv:
+                ang = math.radians(-160 + i * 140 / 17)
+                x = 540 + math.cos(ang) * 420 * ease(fq)
+                y = 470 + math.sin(ang) * 380 * ease(fq) + 520 * fq * fq
+                c = (RED, YEL, (54, 110, 226), WHITE, (46, 190, 110))[i % 5]
+                rr = 14
+                d.rounded_rectangle([x - rr, y - rr * 0.5, x + rr, y + rr * 0.5], radius=4, fill=c, outline=OUT, width=3)
+        if lt >= tsc:
+            if "_scare" not in s:
+                s["_scare"] = sticker(s["scare"], RED, 56, rot=-6)
+            q = (lt - tsc) / 0.3
+            paste_c(img, s["_scare"], 540, 880, (1.6 - 0.6 * popscale(q, 2.0)) * (1 - out))
+    # FALSE burst, then parked as a small stamp
+    if lt >= tv:
+        q = (lt - tv) / 0.35
+        b = burst(s["verdict"]["text"], col=(30, 160, 96))
+        if lt < tb:
+            paste_c(img, b, 540, 620, 0.3 + 0.75 * popscale(q, 2.2))
+        else:
+            mq = ease((lt - tb) / 0.35)
+            paste_c(img, b, lerp(540, 860, mq), lerp(620, 262, mq), lerp(1.05, 0.34, mq), lerp(0, 8, mq))
+        if 0 <= lt - tv < 0.45:
+            speed_lines(img, 540, 620, (lt - tv) / 0.45)
+    # bracket bar
+    bs = s.get("bars")
+    if bs and lt >= tb + 0.1:
+        bx0, bx1, by0, by1, yl = 400, 680, 360, 980, 500
+        gq = ease((lt - tb - 0.1) / 0.5)
+        top = by1 - (by1 - by0) * gq
+        d = ImageDraw.Draw(img)
+        lowc, hic = (54, 110, 226), (234, 56, 70)
+        p = Pen(W, H)
+        p.rr(bx0 + 10, top + 12, bx1 + 10, by1 + 12, 26, mix((250, 214, 182), OUT, 0.35), ow=0)
+        p.rr(bx0, max(top, yl), bx1, by1, 26, lowc, ow=9)
+        if top < yl:
+            p.rr(bx0, top, bx1, yl + 26, 26, hic, ow=9)
+            p.rr(bx0 + 5, yl - 4, bx1 - 5, yl + 30, 0, lowc, ow=0)
+            p.line([(bx0 + 3, yl), (bx1 - 3, yl)], OUT, 9, cap=False)
+        bar = p.get()
+        img.alpha_composite(bar)
+        d = ImageDraw.Draw(img)
+        if gq > 0.6:
+            d.text(((bx0 + bx1) / 2, (yl + by1) / 2), bs["below"], font=font(HEAVY, 110), fill=WHITE, anchor="mm",
+                   stroke_width=8, stroke_fill=OUT)
+        if top < yl - 60:
+            d.text(((bx0 + bx1) / 2, (top + yl) / 2 + 4), bs["above"], font=font(HEAVY, 84), fill=WHITE, anchor="mm",
+                   stroke_width=8, stroke_fill=OUT)
+        # dashed bracket line and its label
+        lq = ease((lt - tb - 0.5) / 0.35)
+        if lq > 0:
+            x = 150
+            while x < 150 + 860 * lq:
+                d.line([(x, yl), (min(x + 34, 1010), yl)], fill=OUT, width=10)
+                x += 58
+            if "_lline" not in s:
+                s["_lline"] = sticker(bs["line_label"], YEL, 36, rot=-3, fg=INK)
+            paste_c(img, s["_lline"], 880, yl - 58, popscale(lq, 2.0))
+        # notes left of the bar
+        for key, y, col, tt in (("above_note", 400, (234, 56, 70), tb + 0.75), ("below_note", 760, (54, 110, 226), tl + 0.2)):
+            if bs.get(key) and lt >= tt:
+                sk_ = "_n" + key
+                if sk_ not in s:
+                    s[sk_] = sticker(bs[key], col, 42, rot=-4)
+                nq = (lt - tt) / 0.3
+                im = s[sk_]
+                paste_c(img, im, max(24 + im.width / 2, 200), y, popscale(nq, 2.0))
+    place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
+    if 0 <= lt - tsc < 0.25 and lt < tv:
+        img = shake(img, 0.5 * (1 - (lt - tsc) / 0.25), lt)
+    if 0 <= lt - tv < 0.3:
+        img = shake(img, 0.7 * (1 - (lt - tv) / 0.3), lt)
     return img
 
 
@@ -779,23 +923,28 @@ def render_cta(s, lt, dur):
     return img
 
 
-RENDER = {"phone": render_phone, "offer": render_offer, "breakdown": render_breakdown, "cta": render_cta}
+RENDER = {"phone": render_phone, "offer": render_offer, "breakdown": render_breakdown, "cta": render_cta,
+          "myth": render_myth}
 
 
 # ------------------------------------------------------------------ overlays
+BADGE_COLS = {"red": RED, "yellow": YEL, "green": (30, 160, 96), "blue": (54, 110, 226)}
+
+
 def badge(img, spec, gt):
     txt = spec.get("series", "")
     if not txt:
         return
     key = "_badge"
     if key not in spec:
-        red = spec.get("series_color", "red") == "red"
+        col = BADGE_COLS.get(spec.get("series_color", "red"), YEL)
+        light = col == YEL
         p = Pen(10, 10)
         tw = p.tlen(txt, 40)
         p = Pen(tw + 110, 110, 15, 15)
-        p.rr(0, 6, tw + 80, 76, 35, mix(RED if red else YEL, OUT, 0.45), ow=0)
-        p.rr(0, 0, tw + 80, 70, 35, RED if red else YEL, ow=7)
-        p.text((tw + 80) / 2, 37, txt, 40, WHITE if red else INK)
+        p.rr(0, 6, tw + 80, 76, 35, mix(col, OUT, 0.45), ow=0)
+        p.rr(0, 0, tw + 80, 70, 35, col, ow=7)
+        p.text((tw + 80) / 2, 37, txt, 40, INK if light else WHITE)
         spec[key] = p.get()
     a = gt / 0.4
     paste_c(img, spec[key], W / 2, 126 - (1 - ease(a)) * 120, 0.6 + 0.4 * popscale(a, 2.0), -2 + 2 * ease(a))
@@ -938,7 +1087,7 @@ def make_sfx(path, total, slides, sr=48000):
             add(t0, pop(), 0.8); add(t0 + 0.05, boing(), 0.5)
             for i in range(len(s["messages"])):
                 add(t0 + msg_time(s, i), pop(), 0.45)
-            rich_i = next((i for i, m in enumerate(s["messages"]) if "₹" in m), 2)
+            rich_i = next((i for i, m in enumerate(s["messages"]) if CUR in m), 2)
             add(t0 + msg_time(s, rich_i) + 0.15, coins(), 0.35)
             if s.get("verdict"):
                 step = max(0.5, (tv - 0.3) / 3)
@@ -962,6 +1111,17 @@ def make_sfx(path, total, slides, sr=48000):
             add(t0 + tg, sweep(600, 1200, 0.4, 2), 0.2)
             add(t0 + ta, pop(), 1.0); add(t0 + ta, sweep(900, 220, 0.6, 1.5), 0.35)
             add(t0 + ta + 0.1, hit(), 0.5)
+        elif k == "myth":
+            sk, tv, tsc, tb, tl = myth_keys(s)
+            add(t0, pop(), 0.8); add(t0 + 0.05, boing(), 0.45)
+            add(t0 + 0.3, ding(), 0.35); add(t0 + 0.4, coins(), 0.35)
+            add(t0 + tsc, hit(), 0.6); add(t0 + tsc, sweep(900, 300, 0.4, 3), 0.25)
+            add(t0 + tv, hit(), 1.0); add(t0 + tv + 0.05, sweep(400, 1600, 0.4, 2), 0.35); add(t0 + tv + 0.25, ding(), 0.4)
+            if s.get("bars"):
+                add(t0 + tb + 0.1, swish(), 0.5)
+                add(t0 + tb + 0.5, pop(), 0.5)
+                add(t0 + tb + 0.75, pop(), 0.6)
+                add(t0 + tl + 0.2, pop(), 0.6)
         elif k == "breakdown":
             for i, r in enumerate(s["rows"]):
                 tb = t0 + beat_at(s, i)
@@ -1013,9 +1173,14 @@ def main():
     os.makedirs(wd, exist_ok=True)
     spec = json.load(open(spec_path))
     slides = spec["slides"]
-    room_kind = "evening" if slides[0]["kind"] == "phone" else "day"
+    global CUR
+    CUR = spec.get("currency", "₹")
+    SEEKER.lanyard = bool(spec.get("seeker_lanyard"))
+    room_kind = spec.get("room") or ("evening" if slides[0]["kind"] == "phone" else "day")
     for s in slides:
         s["_room"] = room_kind
+        if spec.get("room"):
+            s["_room_override"] = room_kind
     LEAD, GAP, TAIL = 0.08, 0.16, 0.15
     n = 0
     for s in slides:
@@ -1043,6 +1208,8 @@ def main():
         t0 += s["_dur"]
     total = t0
     mp.lint(slides, total)
+    if slides[0]["kind"] == "myth" and beat_at(slides[0], slides[0]["verdict"]["line"]) > 3.5:
+        print("WARNING: verdict lands at %.1fs; aim for about 3s" % beat_at(slides[0], slides[0]["verdict"]["line"]))
     prev = os.environ.get("PREVIEW")
     if prev:
         times = [float(x) for x in prev.split(",")]
@@ -1105,7 +1272,8 @@ def main():
         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out)
     s0 = slides[0]
     print("slides", [s["_dur"] for s in slides], "total", round(total, 2),
-          "answer at", round(verdict_time(s0) if s0["kind"] == "phone" else beat_at(s0, s0.get("answer_line", 1)), 2))
+          "answer at", round(verdict_time(s0) if s0["kind"] == "phone" else
+                             beat_at(s0, s0["verdict"]["line"] if s0["kind"] == "myth" else s0.get("answer_line", 1)), 2))
 
 
 if __name__ == "__main__":
