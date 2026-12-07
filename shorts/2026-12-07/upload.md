@@ -48,7 +48,7 @@ Send this to a friend who's job hunting.
 - 2, Instagram, 6b16535566486dea50a97c9d, 2026-12-07T18:30:00+05:30
 - 3, Instagram, 6b165356171fd13e2f70b2e5, 2026-12-07T21:00:00+05:30
 - 2, YouTube, 6b165356a5bed0ae3e4466f2, 2026-12-08T21:00:00+05:30
-- 1, YouTube: not drafted; only on the user's OK to swap it into tonight's 6:30 PM slot (Incognito would move to Wed 9 Dec 6:30 PM).
-- 3, YouTube: not drafted; Buffer would hit its 10-post limit. Goes in a later free slot.
+- 1, YouTube, 6b16538985735df2139e0151, 2026-12-09T13:00:00+05:30 (user asked for both platforms at 12:04 PM; proposed swap would move it to tonight 6:30 PM and Incognito to Wed 9 PM)
+- 3, YouTube: not drafted; Buffer is at its 10-post limit. Proposed Wed 9 Dec 9:00 PM, or Wed 1 PM if the swap happens, once a spot frees.
 
 All saved as drafts; nothing scheduled until the user's OK.
