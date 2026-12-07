@@ -197,7 +197,8 @@ def pose_state(keys, t, init):
 
 
 class Character:
-    """kind: 'seeker' (brown skin, spiky hair, blue hoodie) or 'scammer' (purple hood, sunglasses)."""
+    """kind: 'seeker' (brown skin, spiky hair, blue hoodie), 'scammer' (purple hood, sunglasses) or
+    'exec' (a generic executive: grey hair, glasses, dark suit and tie; no likeness of anyone)."""
     SW, SH, AX, AY = 640, 1000, 320, 210     # sprite size; head centre sits at (AX, AY)
 
     def __init__(self, kind, phase=0.0):
@@ -205,6 +206,9 @@ class Character:
         if kind == "seeker":
             self.skin, self.skin_d = (198, 134, 92), (168, 106, 72)
             self.cloth, self.cloth_d = (72, 142, 238), (50, 110, 204)
+        elif kind == "exec":
+            self.skin, self.skin_d = (230, 190, 152), (204, 160, 124)
+            self.cloth, self.cloth_d = (52, 60, 84), (36, 42, 62)
         else:
             self.skin, self.skin_d = (214, 160, 118), (184, 128, 92)
             self.cloth, self.cloth_d = (128, 76, 186), (98, 54, 150)
@@ -320,17 +324,27 @@ class Character:
             for sx in (-34, 34):
                 p.limb([(sx + tx, 172), (sx * 1.1 + tx, 268)], (246, 246, 250), 9, ow=4)
                 p.ell(sx * 1.1 + tx, 272, 9, 9, (246, 246, 250), ow=4)
+        elif self.kind == "exec":
+            # white shirt V, red tie, lapels
+            p.poly([(-70 + tx, 150), (70 + tx, 150), (0 + tx, 420)], (246, 246, 250), ow=6)
+            p.poly([(-18 + tx, 168), (18 + tx, 168), (26 + tx, 360), (0 + tx, 400), (-26 + tx, 360)], (196, 40, 56), ow=5)
+            p.poly([(-24 + tx, 150), (24 + tx, 150), (14 + tx, 184), (-14 + tx, 184)], (170, 30, 46), ow=5)
+            for sg in (-1, 1):
+                p.poly([(sg * 72 + tx, 146), (sg * 108 + tx, 150), (sg * 40 + tx, 440), (sg * 8 + tx, 430)], self.cloth_d, ow=6)
         else:
             p.line([(0 + tx, 160), (0 + tx, 900)], self.cloth_d, 8)
             p.rr(-96 + tx, 500, 96 + tx, 610, 30, self.cloth_d, ow=6)
         # head
         hx, hy = lean, 0
-        if self.kind == "seeker":
+        if self.kind in ("seeker", "exec"):
             for s in (-1, 1):
                 p.ell(hx + s * 132, hy + 12, 26, 36, self.skin, ow=7)
                 p.ell(hx + s * 134, hy + 12, 12, 18, self.skin_d, ow=0)
             p.ell(hx, hy, 136, 150, self.skin)
-            self.hair(p, hx, hy)
+            if self.kind == "seeker":
+                self.hair(p, hx, hy)
+            else:
+                self.exec_hair(p, hx, hy)
         else:
             p.ell(hx, hy - 8, 178, 182, self.cloth)
             p.ell(hx, hy + 16, 140, 146, self.cloth_d, ow=0)
@@ -368,6 +382,22 @@ class Character:
         p.poly(pts + fr, (34, 28, 42))
         p.arc(hx - 40, hy - 120, 46, 26, 200, 300, (78, 70, 96), 7)
 
+    def exec_hair(self, p, hx, hy):
+        """Short grey hair with a side part and grey temples."""
+        grey, grey_d = (176, 178, 190), (140, 142, 158)
+        pts = []
+        for i in range(0, 25):
+            a = math.radians(184 + i * (172 / 24))
+            pts.append((hx + 150 * math.cos(a), hy - 6 + 164 * math.sin(a)))
+        fr = [(hx + 146, hy - 30), (hx + 122, hy - 62), (hx + 60, hy - 92), (hx - 10, hy - 102),
+              (hx - 40, hy - 86), (hx - 96, hy - 70), (hx - 132, hy - 40), (hx - 148, hy - 10)]
+        p.poly(pts + fr, grey)
+        p.line([(hx - 40, hy - 150), (hx - 34, hy - 96)], grey_d, 7)
+        p.arc(hx + 40, hy - 120, 60, 30, 200, 320, (214, 216, 226), 7)
+        for sg in (-1, 1):
+            p.poly([(hx + sg * 128, hy - 50), (hx + sg * 142, hy - 40), (hx + sg * 136, hy + 4), (hx + sg * 124, hy - 6)],
+                   grey, ow=5)
+
     def face(self, p, st, hx, hy, t):
         blink = 1.5 <= ((t + self.phase) % 3.4) < 1.61
         lx, ly = st["lookx"], st["looky"]
@@ -377,11 +407,19 @@ class Character:
             for s in (-1, 1):
                 p.ell(hx + s * 84, hy + 50, 30, 18, c, ow=0)
         p.ell(hx, hy + 38, 17, 12, self.skin_d, ow=0)
-        if self.kind == "seeker":
+        if self.kind in ("seeker", "exec"):
+            browc = (34, 28, 42) if self.kind == "seeker" else (110, 112, 128)
             for s in (-1, 1):
                 self.eye(p, hx + s * 52, hy - 2, st["eyes"], lx, ly, s, blink)
                 ix = hx + s * 26
-                p.line([(hx + s * 84, hy - 56 + by), (ix, hy - 56 + by - b * 16)], (34, 28, 42), 13)
+                p.line([(hx + s * 84, hy - 56 + by), (ix, hy - 56 + by - b * 16)], browc, 13)
+            if self.kind == "exec":
+                for s in (-1, 1):   # glasses: thin round frames
+                    p.d.rounded_rectangle(p.B(hx + s * 52 - 44, hy - 40, hx + s * 52 + 44, hy + 38), radius=30 * p.s,
+                                          outline=OUT, width=int(7 * p.s))
+                p.arc(hx, hy - 4, 12, 10, 200, 340, OUT, 7)
+                for s in (-1, 1):
+                    p.line([(hx + s * 96, hy - 10), (hx + s * 132, hy - 2)], OUT, 7)
             self.mouth(p, st["mouth"], hx, hy + 84, t)
         else:
             sl = st["slip"]

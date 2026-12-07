@@ -20,6 +20,7 @@ Scenes
              (row "icon": target, piggy, hourglass, shield, coin); notes fly from the jar to it.
   cta      : the seeker waves under a speech bubble with the question; the "Follow for more"
              button springs in and a cartoon cursor taps it.
+  hearing, series_end: a hearing room for news-story series; see hearing.py.
 """
 import json, math, os, subprocess, sys, wave
 import numpy as np
@@ -31,6 +32,10 @@ sys.path.insert(0, os.path.join(HERE, "..", "tips"))
 import make_tips as mt  # noqa: E402
 import make_pilot as mp  # noqa: E402
 import toon  # noqa: E402
+try:  # hearing-room scenes for news series; optional, so the daily run works with only the three files
+    import hearing  # noqa: E402
+except ImportError:
+    hearing = None
 from make_tips import W, H, FPS, font, HEAVY, REG, ease, ease_back, plain, draw_rich, wav_dur, run, wrap  # noqa: E402
 from make_pilot import inr, beat_at, chunks3, msg_time, verdict_time  # noqa: E402
 from toon import Pen, OUT, WHITE, PAPER, YEL, RED, GRN, Character, pose_state, place, room_frame, mix, star_pts, clamp01  # noqa: E402
@@ -780,6 +785,8 @@ def render_cta(s, lt, dur):
 
 
 RENDER = {"phone": render_phone, "offer": render_offer, "breakdown": render_breakdown, "cta": render_cta}
+if hearing:
+    RENDER.update(hearing=hearing.render_hearing, series_end=hearing.render_series_end)
 
 
 # ------------------------------------------------------------------ overlays
@@ -971,6 +978,8 @@ def make_sfx(path, total, slides, sr=48000):
                 else:
                     add(tb + 0.3, ding(), 0.4)
             add(t0 + bd_keys(s)[1], ding(), 0.35)
+        elif k in ("hearing", "series_end"):
+            hearing.sfx(add, s, t0, dict(pop=pop, hit=hit, swish=swish, clank=clank, ding=ding, boing=boing, sweep=sweep))
         elif k == "cta":
             add(t0 + 0.05, boing(), 0.4)
             tf = beat_at(s, 1)
