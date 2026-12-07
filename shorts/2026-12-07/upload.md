@@ -43,12 +43,11 @@ Got a fake offer letter? Comment YES or NO.
 Send this to a friend who's job hunting.
 #jobscam #realorscam #offerletter #freshers #cybersafety
 
-## Buffer drafts
+## Buffer posts (scheduled 2026-12-07 ~12:06 PM IST after the user's yes)
 - 1, Instagram, 6b165355171fd13e2f70b260, 2026-12-07T15:00:00+05:30
 - 2, Instagram, 6b16535566486dea50a97c9d, 2026-12-07T18:30:00+05:30
 - 3, Instagram, 6b165356171fd13e2f70b2e5, 2026-12-07T21:00:00+05:30
+- 1, YouTube, 6b16538985735df2139e0151, 2026-12-07T18:30:00+05:30 (took Incognito's slot)
 - 2, YouTube, 6b165356a5bed0ae3e4466f2, 2026-12-08T21:00:00+05:30
-- 1, YouTube, 6b16538985735df2139e0151, 2026-12-09T13:00:00+05:30 (user asked for both platforms at 12:04 PM; proposed swap would move it to tonight 6:30 PM and Incognito to Wed 9 PM)
-- 3, YouTube: not drafted; Buffer is at its 10-post limit. Proposed Wed 9 Dec 9:00 PM, or Wed 1 PM if the swap happens, once a spot frees.
-
-All saved as drafts; nothing scheduled until the user's OK.
+- 3, YouTube: not posted yet; Buffer is at its 10-post limit. Add in a later free slot.
+- Incognito (6b1393eeeaa13026b63bf4a6, from 2026-12-05) moved to 2026-12-09T18:30:00+05:30 on the user's yes.
