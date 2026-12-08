@@ -69,7 +69,7 @@ Look: a city bus (new room), pink badge, a pinned HR memo as the opening (no cou
 - The end card's speech bubble now grows to fit a 3-line question, so "Comment YES or NO" no longer runs off it (videos 2 and 3 re-rendered with this; video 1's question fits in 2 lines and is unchanged).
 - Hearing file card "icon": "building" for a company (no logo), used in Nvidia Part 2.
 
-## Buffer drafts (all saved as drafts, nothing scheduled)
+## Buffer posts (all 8 scheduled 2026-12-08 ~10:50 AM IST after the user approved the full captions; Buffer took 13 scheduled posts, so the 10-post cap did not bite)
 | Video | Platform | Post id | dueAt (India time) |
 |---|---|---|---|
 | 4 | Instagram | 6b178f66ca111b1e8731027b | 2026-12-08 18:30 +05:30 |
