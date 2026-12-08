@@ -79,6 +79,34 @@ What only the user can do (no bots, no bought followers, no mass DMs):
 - Ask one friend with a following to be a Collab partner on the breakout Reel (posted from the Instagram app).
 - Trial reels (shown to non-followers only) need 200 followers on a creator account (Buffer, Nov 2026), so they come after the goal.
 
+## Ongoing analysis: what drives reach (2026-12-08, every post since Dec 1)
+Instagram numbers read from Buffer Dec 8 (refreshed ~5 AM IST). YouTube numbers in Buffer refresh rarely and show 0 for many recent Shorts, so treat YouTube 0s as unknown. Buffer doesn't report followers or follows per post.
+
+| Reel | Format | IG views / reach | IG avg watch | YT views |
+|---|---|---|---|---|
+| What 12 LPA really pays (Dec 7) | cartoon, India money | **632 / 521** | **9.7 s of 22.6 (43%)** | due Dec 8 9 PM |
+| 5 interview prompts (Dec 1, in-app) | tips | 170 / 148 | 3.6 s, 3 saves | 100 |
+| Resume bullet prompt (Dec 2) | tips | 147 / 107 | 1.0 s | 31 |
+| Soket AI funding (Dec 4) | news | 115 / 97 | 4.2 s | ? |
+| Job-fee scam, like videos (Dec 7) | cartoon, Real or Scam | 113 / 99 | 5.7 s | ? |
+| Closing apps battery (Dec 5) | text-slide myth | 111 / 93 | 6.9 s | 70 |
+| GPT-5 API shutdown (Dec 2) | news, 36 s | 83 / 60 | 1.9 s | 114 |
+| OpenAI vs ANI (Dec 2) | news, 42 s | 62 / 54 | 3.0 s | 73 |
+| Anthropic delay (Dec 2) | news, 40 s | 50 / 43 | 3.4 s | ? |
+| TCS jobs and AI (Dec 4) | myth, Indian jobs | 15 / 13 | 6.6 s | **272** |
+| Amazon Ergo (Dec 3) | news | 15 / 9 | 6.6 s | 75 |
+| Internet mostly bots (Dec 5) | myth | 10 / 6 | 11.4 s | 102 |
+| Incognito, 300M jobs, 75% resumes, DSA, Apple vs OpenAI, phone listening | myths, tips | 0-11 | 3-13.6 s | 0-30 |
+
+What the numbers say:
+11. **Instagram tests about one Reel a day on ~100 strangers; the rest get ~10.** Only one Reel ever broke past that test: the 12 LPA one, which also had the highest watch share of any Reel that got tested (43%). So the lever on Instagram is watch share, not volume or time of day. Aim for 40%+ (about 9 s on a 22 s Reel).
+12. **What the 12 LPA Reel did:** a number the viewer half-believes about their own pay on screen from the first frame (offer letter, "₹1,00,000 a month?"), then the real number counting down cut by cut (the breakdown scene). Reuse that shape: a guess on screen, then a visible counter to the truth. A money jar or counter gives people a reason to stay to the end.
+13. **Cartoon beats text slides**: both cartoon Reels with numbers got the daily test (99 and 521 reach); most text-slide Reels after Dec 3 got 6-13. Small sample, but it matches the user's switch.
+14. **Tips prompts get tested but nobody stays** (1-3.6 s). News recaps over 30 s lose people in 2-3 s. Neither is coming back.
+15. **YouTube likes Indian jobs and money too**: TCS (272) is still the best Short. Dollar topics have no YouTube numbers yet; judge them from Dec 10.
+16. **Daily India money video** (the user's word, 2026-12-08: "keep it going"): one of the 3 daily videos is an India money "Is it true?" in rupees (in-hand salary, CTC, PF, tax, offer fine print), labelled India, at 6:30 PM. Make the first ones sequels to 12 LPA (6 LPA, 20 LPA, fresher vs 3 years in) and say "Part 2" on screen so the 12 LPA viewers have a reason to follow.
+17. **What would change the plan:** if a dollar video's Instagram reach stays under 20 for 3 days while India money Reels keep getting the test, move a second daily slot to India money and flag it to the user rather than doing it silently.
+
 ## What top creators do (research summary)
 - **Hook lands in 1-2.5 s**, stacked three ways: a 3-7 word text hook on screen from frame 0, a 5-10 word spoken hook, and a visual that shows the problem or the payoff (vidIQ, Opus).
 - **First frame = thumbnail.** High contrast, readable muted. About half of Reels are watched with sound off, so the frame must work silent (Buffer, citing Instagram's Adam Mosseri).
