@@ -1,0 +1,78 @@
+{
+ "title": "Is it true? You legally owe two weeks' notice",
+ "series": "IS IT TRUE?",
+ "series_color": "blue",
+ "currency": "$",
+ "room": "office",
+ "seeker_lanyard": true,
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "memo",
+   "memo_head": "I QUIT",
+   "memo": "Today is my last day.",
+   "gift": "NO TWO WEEKS' NOTICE",
+   "scare": "Is that illegal?",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "FALSE!",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "US: no law requires it",
+     "line": 2
+    },
+    {
+     "text": "Contracts can, so check",
+     "line": 3
+    },
+    {
+     "text": "UK: one week minimum",
+     "line": 4
+    }
+   ],
+   "lines": [
+    [
+     0.95,
+     "Is it true? You legally owe two weeks' notice?"
+    ],
+    [
+     0.95,
+     "False in the US. No state or federal law requires it.",
+     0.15
+    ],
+    [
+     0.95,
+     "But a contract can require it, so read yours before you quit."
+    ],
+    [
+     0.95,
+     "In the UK, it's at least one week after your first month."
+    ],
+    [
+     0.95,
+     "Still, give notice when you can. Your next job may call your old boss.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Would you ever quit *without notice*?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Quit smart, not loud",
+   "lines": [
+    [
+     0.95,
+     "Would you ever quit without notice? Comment yes or no."
+    ],
+    [
+     0.95,
+     "Follow for more work rights."
+    ]
+   ]
+  }
+ ]
+}
