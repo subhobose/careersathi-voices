@@ -493,6 +493,8 @@ def room(kind):
         top, bot, stripe = (255, 238, 214), (246, 214, 180), None
     elif kind == "store":
         top, bot, stripe = (70, 72, 120), (52, 52, 96), None
+    elif kind == "bus":
+        top, bot, stripe = (236, 240, 246), (214, 222, 234), None
     else:
         top, bot, stripe = (204, 240, 226), (172, 224, 206), (190, 234, 218)
     for y in range(0, H, 8):
@@ -512,6 +514,12 @@ def room(kind):
         for y in range(1200, 1460, 60):
             p.line([(0, y), (W, y)], (30, 124, 124), 4, cap=False)
         p.rr(-20, 1130, W + 20, 1160, 0, (176, 120, 84), ow=6)
+    elif kind == "bus":
+        # city bus: grab rail with hanging straps, mustard lower panel
+        p.rr(-20, 1150, W + 20, 1470, 0, (232, 186, 84), ow=6)
+        for x in range(40, W, 200):
+            p.rr(x, 1190, x + 150, 1440, 14, (242, 204, 112), ow=5)
+        p.rr(-20, 1130, W + 20, 1160, 0, (150, 156, 176), ow=6)
     elif kind == "store":
         # back room after hours: corrugated wall
         for x in range(0, W, 46):
@@ -524,7 +532,7 @@ def room(kind):
         p.rr(-20, 1130, W + 20, 1160, 0, (255, 250, 240), ow=6)
     # skirting and floor
     p.rr(-20, 1460, W + 20, 1500, 0, (238, 232, 246) if kind == "evening" else (255, 255, 255), ow=6)
-    floor = {"evening": (128, 86, 66), "office": (104, 116, 140), "store": (128, 132, 150)}.get(kind, (226, 180, 128))
+    floor = {"evening": (128, 86, 66), "office": (104, 116, 140), "store": (128, 132, 150), "bus": (78, 84, 100)}.get(kind, (226, 180, 128))
     p.rr(-20, 1500, W + 20, H + 20, 0, floor, ow=6)
     if kind == "cafe":
         for j, y in enumerate(range(1500, H, 90)):
@@ -556,7 +564,7 @@ def room(kind):
         for y in range(wy0, wy1, 6):
             d.rectangle(p.B(wx0, y, wx1, y + 6), fill=mix((120, 196, 255), (190, 232, 255), (y - wy0) / (wy1 - wy0)))
         p.ell(1010, 350, 50, 50, (255, 214, 70), ow=6)
-        if kind == "office":
+        if kind in ("office", "bus"):
             # city skyline with lit windows
             for bx0, bx1, by, c in ((896, 960, 560, (120, 136, 176)), (950, 1010, 470, (98, 112, 158)),
                                     (1004, 1066, 600, (132, 150, 190)), (1056, 1116, 520, (110, 124, 168))):
@@ -608,6 +616,35 @@ def room(kind):
         for a, c in ((-40, (60, 170, 90)), (0, (80, 196, 110)), (40, (60, 170, 90))):
             r = math.radians(a - 90)
             p.ell(995 + 70 * math.cos(r), 1290 + 90 * math.sin(r), 30, 62, c, ow=6)
+    elif kind == "bus":
+        # left window with a passing street, route sign, yellow poles, stop button, seats
+        bx0, by0, bx1, by1 = 30, 300, 300, 760
+        for y in range(by0, by1, 6):
+            d.rectangle(p.B(bx0, y, bx1, y + 6), fill=mix((120, 196, 255), (190, 232, 255), (y - by0) / (by1 - by0)))
+        for x0_, x1_, yy, c in ((30, 110, 520, (236, 150, 112)), (100, 190, 440, (120, 136, 176)),
+                                (180, 250, 560, (98, 170, 150)), (240, 310, 480, (236, 96, 120))):
+            p.rr(x0_, yy, x1_, by1 + 10, 4, c, ow=5)
+            for wy in range(yy + 24, by1 - 20, 44):
+                for wx in range(x0_ + 14, x1_ - 16, 24):
+                    d.rectangle(p.B(wx, wy, wx + 10, wy + 16), fill=(255, 240, 190))
+        p.d.rectangle(p.B(bx0, by0, bx1, by1), outline=OUT, width=10 * SS)
+        p.line([(165, by0), (165, by1)], OUT, 8)
+        p.rr(bx0 - 14, by1 - 10, bx1 + 14, by1 + 18, 6, (150, 156, 176), ow=6)
+        p.rr(30, 120, 330, 200, 12, (34, 36, 48), ow=7)
+        p.text(180, 160, "42 DOWNTOWN", 36, (255, 168, 60), face=HEAVY)
+        p.line([(-20, 236), (W + 20, 236)], (186, 190, 204), 14)
+        for x in (420, 660):
+            p.line([(x, 236), (x, 330)], (90, 96, 116), 8)
+            p.d.ellipse(p.B(x - 30, 322, x + 30, 382), outline=(90, 96, 116), width=10 * SS)
+        for x in (350, 800):
+            p.rr(x - 12, 236, x + 12, 1500, 10, (255, 200, 40), ow=6)
+        p.rr(780, 1150, 820, 1210, 10, (234, 56, 70), ow=6)
+        p.text(800, 1232, "STOP", 22, OUT, face=HEAVY)
+        for x0_ in (-60, 870):
+            p.rr(x0_, 1080, x0_ + 260, 1300, 30, (54, 110, 226), ow=8)
+            p.rr(x0_ + 20, 1110, x0_ + 240, 1180, 14, (84, 140, 240), ow=0)
+            p.rr(x0_ - 10, 1300, x0_ + 270, 1360, 14, (40, 86, 190), ow=8)
+        p.rr(-20, 1500, W + 20, 1520, 0, (255, 200, 40), ow=0)
     elif kind == "store":
         # metal shelves with boxes, a punch clock and a STAFF ONLY sign
         for y in (420, 700, 980, 1260):

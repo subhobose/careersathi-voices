@@ -171,6 +171,43 @@ def check_sprite(amount, stamp_q=0.0, stamp="BOUNCED"):
     return im
 
 
+def memo_sprite(head, text, t):
+    """A pinned paper memo for the myth opener (spec "opener": "memo")."""
+    p = Pen(520, 460, 260, 230)
+    p.rr(-210, -170, 222, 204, 10, mix((250, 214, 182), OUT, 0.35), ow=0)
+    p.rr(-220, -180, 210, 190, 10, (255, 252, 240), ow=9)
+    p.rr(-200, -150, 190, -86, 8, (226, 80, 140), ow=0)
+    p.text(-5, -118, head, 40, WHITE)
+    y = -40
+    for ln in wrap_words(text, 15):
+        p.text(-5, y, ln, 44, INK)
+        y += 58
+    for i in range(3):
+        p.line([(-150, 120 + i * 24), (150 - i * 50, 120 + i * 24)], (200, 196, 184), 6)
+    p.ell(-5, -168, 22, 22, RED, ow=6)
+    return p.get().rotate(3 * math.sin(t * 2.4), resample=Image.BICUBIC)
+
+
+def wrap_words(text, n):
+    out, cur = [], ""
+    for w_ in text.split():
+        if cur and len(cur) + 1 + len(w_) > n:
+            out.append(cur); cur = w_
+        else:
+            cur = (cur + " " + w_).strip()
+    return out + ([cur] if cur else [])
+
+
+def point_card(text):
+    p = Pen(820, 150, 10, 10)
+    p.rr(6, 10, 806, 136, 34, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 800, 126, 34, WHITE, ow=8)
+    p.ell(70, 63, 40, 40, (30, 160, 96), ow=6)
+    p.line([(50, 64), (66, 82), (92, 46)], WHITE, 11)
+    p.text(130, 66, plain(text), 50, INK, anchor="lm")
+    return p.get()
+
+
 def wall_clock(t, speed):
     """Big wall clock whose hands race forward (speed in minute-hand turns per second)."""
     p = Pen(420, 420, 210, 210)
@@ -824,6 +861,8 @@ def myth_keys(s):
     first = dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="star", mouth="grin", pose="cheer", hop=True)
     if s.get("opener") == "clock":
         first.update(eyes="flat", mouth="wobble", pose="down", sweat=0.7, hop=False, brow=0.6)
+    elif s.get("opener") == "memo":
+        first.update(eyes="wide", mouth="flat", pose="down", hop=False, brow=0.4)
     sk = [first,
           dict(t=tsc, eyes="shocked", mouth="open_o", pose="cheeks", sweat=1, brow=1, hop=True),
           dict(t=tv, eyes="happy", mouth="grin", pose="thumbs", sweat=0, brow=0, hop=True),
@@ -842,6 +881,10 @@ def render_myth(s, lt, dur):
         if s.get("opener") == "clock":
             spd = 0.9 if lt < tsc else 0.15
             paste_c(img, wall_clock(lt if lt < tsc else tsc + (lt - tsc) * 0.15, spd), 540, 600, sc)
+        elif s.get("opener") == "memo":
+            mq = ease(clamp01(lt / 0.45))
+            paste_c(img, memo_sprite(s.get("memo_head", "MEMO"), s.get("memo", ""), lt), 540, lerp(-200, 600, mq) if lt < 0.45 else 600,
+                    (1 - out), -6 + 6 * mq)
         else:
             paste_c(img, gift_box(clamp01((lt - 0.3) / 0.35), lt), 540, 600, sc)
         if "_gtag" not in s:
@@ -851,7 +894,7 @@ def render_myth(s, lt, dur):
             paste_c(img, s["_gtag"], 540, 248, popscale(q, 2.0) * (1 - out))
         # confetti out of the box
         d = ImageDraw.Draw(img)
-        for i in range(18 if s.get("opener") != "clock" else 0):
+        for i in range(18 if s.get("opener") not in ("clock", "memo") else 0):
             fq = (lt - 0.35 - (i % 6) * 0.05) / 1.3
             if 0 < fq < 1 and lt < tv:
                 ang = math.radians(-160 + i * 140 / 17)
@@ -919,6 +962,15 @@ def render_myth(s, lt, dur):
                 nq = (lt - tt) / 0.3
                 im = s[sk_]
                 paste_c(img, im, max(24 + im.width / 2, 200), y, popscale(nq, 2.0))
+    # point cards, one per line (spec "points": [{"text", "line"}])
+    for i, pt in enumerate(s.get("points") or []):
+        t = beat_at(s, pt["line"])
+        if lt >= t:
+            k = "_pt%d" % i
+            if k not in s:
+                s[k] = point_card(pt["text"])
+            q = (lt - t) / 0.35
+            paste_c(img, s[k], 540 + (1 - ease(clamp01(q))) * 600, 470 + i * 160, 0.6 + 0.4 * popscale(q, 2.0))
     place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
     if 0 <= lt - tsc < 0.25 and lt < tv:
         img = shake(img, 0.5 * (1 - (lt - tsc) / 0.25), lt)
@@ -936,10 +988,18 @@ def render_cta(s, lt, dur):
             dict(t=tf + 0.8, eyes="star", mouth="grin", pose="cheer", hop=True)]
     # speech bubble with the question
     if "_bub" not in s:
-        p = Pen(960, 560, 30, 30)
-        p.poly([(160, 400), (270, 400), (150, 500)], WHITE, ow=10)
-        p.rr(0, 0, 900, 420, 64, WHITE, ow=10)
-        p.d.rectangle(p.B(150, 380, 280, 412), fill=WHITE)
+        # measure the text first so the bubble grows to fit a 3-line question plus its sub line
+        m = Pen(960, 900, 30, 30)
+        ym = draw_rich(m.d, s["question"], 92 * m.s, 60 * m.s + m.ox * m.s, 60 * m.s + m.oy * m.s, 780 * m.s,
+                       color=INK, hicolor=(226, 34, 56), base=HEAVY, align="center", lh=104 * m.s)
+        if s.get("sub"):
+            ym = draw_rich(m.d, s["sub"], 52 * m.s, 60 * m.s + m.ox * m.s, ym + 20 * m.s, 780 * m.s, color=(90, 86, 110),
+                           align="center", lh=64 * m.s)
+        bh = max(420, int((ym / m.s - m.oy) + 44))
+        p = Pen(960, bh + 140, 30, 30)
+        p.poly([(160, bh - 20), (270, bh - 20), (150, bh + 80)], WHITE, ow=10)
+        p.rr(0, 0, 900, bh, 64, WHITE, ow=10)
+        p.d.rectangle(p.B(150, bh - 40, 280, bh - 8), fill=WHITE)
         dd = p.d
         y = draw_rich(dd, s["question"], 92 * p.s, 60 * p.s + p.ox * p.s, 60 * p.s + p.oy * p.s, 780 * p.s,
                       color=INK, hicolor=(226, 34, 56), base=HEAVY, align="center", lh=104 * p.s)
@@ -948,7 +1008,7 @@ def render_cta(s, lt, dur):
                       align="center", lh=64 * p.s)
         s["_bub"] = p.get()
     q = lt / 0.4
-    paste_c(img, s["_bub"], 540, 230 + 280, 0.3 + 0.7 * popscale(q, 1.6))
+    paste_c(img, s["_bub"], 540, 230 + s["_bub"].height / 2, 0.3 + 0.7 * popscale(q, 1.6))
     if lt >= tf:
         q = (lt - tf) / 0.35
         if "_btn" not in s:
@@ -1000,7 +1060,8 @@ if hearing:
 
 # ------------------------------------------------------------------ overlays
 BADGE_COLS = {"red": RED, "yellow": YEL, "green": (30, 160, 96), "blue": (54, 110, 226),
-              "orange": (240, 130, 40), "purple": (128, 92, 214)}
+              "orange": (240, 130, 40), "purple": (128, 92, 214),
+              "pink": (226, 80, 140)}
 
 
 def badge(img, spec, gt):
@@ -1192,10 +1253,14 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("opener") == "clock":
                 for j in range(int(tsc / 0.11)):
                     add(t0 + 0.1 + j * 0.11, tick, 0.5 if j % 2 else 0.3)
+            elif s.get("opener") == "memo":
+                add(t0 + 0.1, swish(), 0.6); add(t0 + 0.45, pop(), 0.5); add(t0 + 0.6, sweep(1400, 500, 0.35, 2), 0.2)
             else:
                 add(t0 + 0.3, ding(), 0.35); add(t0 + 0.4, coins(), 0.35)
             add(t0 + tsc, hit(), 0.6); add(t0 + tsc, sweep(900, 300, 0.4, 3), 0.25)
             add(t0 + tv, hit(), 1.0); add(t0 + tv + 0.05, sweep(400, 1600, 0.4, 2), 0.35); add(t0 + tv + 0.25, ding(), 0.4)
+            for pt in s.get("points") or []:
+                add(t0 + beat_at(s, pt["line"]), swish(), 0.4); add(t0 + beat_at(s, pt["line"]) + 0.25, ding(), 0.35)
             if s.get("bars"):
                 add(t0 + tb + 0.1, swish(), 0.5)
                 add(t0 + tb + 0.5, pop(), 0.5)

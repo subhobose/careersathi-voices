@@ -279,9 +279,19 @@ def file_card(c):
     p.text(180, -12, plain(c.get("tab", "CASE FILE")), 32, INK)
     # photo frame with a blank silhouette and a question mark: no face, no likeness
     p.rr(40, 40, 300, 340, 14, (230, 234, 242), ow=7)
-    p.ell(170, 150, 62, 70, (150, 156, 176), ow=0)
-    p.rr(80, 222, 260, 340, 60, (150, 156, 176), ow=0)
-    p.text(170, 160, "?", 96, WHITE)
+    if c.get("icon") == "building":
+        # a plain office block (no real logo) for a company's file
+        col = tuple(c.get("icon_color", (90, 120, 200)))
+        p.rr(90, 100, 250, 330, 8, col, ow=7)
+        p.rr(70, 316, 270, 340, 4, mix(col, INK, 0.3), ow=0)
+        for yy in range(124, 290, 40):
+            for xx in (112, 156, 200):
+                p.rr(xx, yy, xx + 28, yy + 24, 4, (255, 236, 160), ow=0)
+        p.rr(150, 284, 190, 330, 4, mix(col, INK, 0.4), ow=0)
+    else:
+        p.ell(170, 150, 62, 70, (150, 156, 176), ow=0)
+        p.rr(80, 222, 260, 340, 60, (150, 156, 176), ow=0)
+        p.text(170, 160, "?", 96, WHITE)
     yy = 110
     for k, ln in enumerate(wrap(p.d, plain(c["name"]), font(HEAVY, 62 * p.s), (w - 380) * p.s)):
         p.text(340, yy, ln, 62, INK, anchor="lm")
