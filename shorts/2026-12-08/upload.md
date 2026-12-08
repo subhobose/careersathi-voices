@@ -43,3 +43,11 @@ Sources (read 2026-12-08): dol.gov overtime page and Fact Sheet #23 (1.5x past 4
 - Breakdown "jar_max" (the jar fills up for a gain), notes fly into the jar for a positive row, row "hide_amount".
 - Badge colours "orange" and "purple"; the money sign on the eyes and the scammer's bag follows the spec currency.
 - make_cartoon.py merges the Dec 7 evening renderer (currency, office room, myth) with the Nvidia hearing scenes.
+
+## Buffer drafts (all saved as drafts, nothing scheduled)
+| Video | Platform | Post id | dueAt (India time) |
+|---|---|---|---|
+| 1 | Instagram | 6b1789c2ca111b1e872e47e2 | 2026-12-08 18:30 +05:30 |
+| 2 | Instagram | 6b1789c3633bd0885bb19792 | 2026-12-08 21:00 +05:30 |
+| 1 | YouTube | 6b1789c9b0e92e6cb1c28845 | 2026-12-10 13:00 +05:30 (today's slots full: 3 per 24 h, 8 h apart) |
+| 2 | YouTube | 6b1789cf2b7208a76147e833 | 2026-12-10 21:00 +05:30 |
