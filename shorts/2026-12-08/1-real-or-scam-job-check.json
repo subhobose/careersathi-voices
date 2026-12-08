@@ -1,0 +1,95 @@
+{
+ "title": "Real or scam? The new job mails you a check",
+ "series": "REAL OR SCAM?",
+ "series_color": "orange",
+ "currency": "$",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "check",
+   "check": "$2,950",
+   "contact": "Lumora Remote HR",
+   "status": "online",
+   "messages": [
+    "Great news! You're hired as a remote assistant.",
+    "We mailed you a $2,950 check.",
+    "Deposit it, then buy your laptop from our vendor.",
+    "Send the vendor $2,400 today, please!"
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "A check?",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Their vendor",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Send money",
+     "line": 4
+    }
+   ],
+   "lines": [
+    [
+     1.0,
+     "Real or scam? A job mailed you a check."
+    ],
+    [
+     1.0,
+     "It's a scam. That check will bounce.",
+     0.3
+    ],
+    [
+     1.0,
+     "No honest employer sends a check and asks for money back.",
+     0.2
+    ],
+    [
+     1.0,
+     "Their own vendor? That's where your money goes.",
+     0.2
+    ],
+    [
+     1.0,
+     "When the check bounces, the bank wants it back from you.",
+     0.2
+    ],
+    [
+     1.0,
+     "Got one? Don't deposit it. Report it.",
+     0.2
+    ]
+   ],
+   "outro": {
+    "text": "Don't deposit. Report it.",
+    "line": 5
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever got a *check* from a job?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Spot job scams in seconds",
+   "lines": [
+    [
+     0.95,
+     "Ever got a check from a job? Comment yes or no."
+    ],
+    [
+     0.95,
+     "Follow to spot job scams fast."
+    ]
+   ]
+  }
+ ]
+}

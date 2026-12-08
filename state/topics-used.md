@@ -5,3 +5,5 @@
 - 2026-12-07: What 12 LPA really pays, ₹75,395 in hand (cartoon)
 - 2026-12-07: Real or scam? Fake offer letter with a ₹2,500 document verification fee (cartoon)
 - 2026-12-07 extra: Is it true? A raise can shrink your paycheck (US tax brackets are marginal; IRS 2026), first dollar video
+- 2026-12-08: Real or scam? A job mails you a $2,950 check, then you pay its "vendor" (fake-check job scam, FTC), cartoon
+- 2026-12-08: Is it true? Salaried means no overtime (US: under $684 a week, 1.5x past 40 hours; DOL), cartoon

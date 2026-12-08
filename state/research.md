@@ -28,3 +28,10 @@ Today's plan: copy question and contradiction hooks with the payoff inside the v
 - Employee payroll tax: Social Security 6.2% + Medicare 1.45% = 7.65% (irs.gov Topic 751).
 - The higher rate applies only to income above the old bracket's limit (experian.com; marketplace.org and moneycrashers.com cover the same myth). UK bands work the same way (gov.uk income tax rates).
 Today's plan: one "IS IT TRUE?" cartoon in a new office room, green, dollars, gift-box and "FALSE!" opening, to look different from today's three.
+
+## 2026-12-08 (Tue)
+- Fake-check job scam: a new "employer" sends a check, has you deposit it and send part on (often to a "vendor" for equipment); the check bounces and the bank wants the full amount back while the scammer keeps what you sent. FTC: "No honest potential employer will ever send you a check to deposit and then tell you to send on part of the money." (consumer.ftc.gov job scams page and June 2025 alert; money.com, Dec 2026, on the equipment/vendor variant.)
+- US overtime: covered nonexempt workers get at least 1.5x their regular rate for hours over 40 in a workweek; no averaging over two weeks; the requirement "may not be waived by agreement" (dol.gov overtime page and Fact Sheet #23).
+- Salary threshold: on May 14, 2026 the Labor Department restored the 2019 levels: most exempt white-collar staff must be paid at least $684 a week ($35,568 a year, per SHRM); highly paid threshold $107,432. Above that, salary basis and duties tests still apply; California, New York and Washington set higher levels. (dol.gov news release, shrm.org)
+- Numbers: the cartoon 12 LPA Reel (Dec 7) reached 632 views at 9.7 s average watch, the best so far; the like-videos Real or Scam Reel 113 views at 5.7 s.
+Today's plan: two videos, one per series, since the brief now bars two of one series on a day and only two series exist: Real or Scam? (fake check, new café room, orange, check-and-stamp opening) and Is it true? (salaried overtime, new after-hours stockroom, purple, racing-clock opening), both in dollars.
