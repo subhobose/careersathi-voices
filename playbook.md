@@ -121,7 +121,7 @@ Rules from now on:
 20. **Number the series.** IS IT TRUE? and REAL OR SCAM? get running episode numbers (track them in /mnt/project-files/content/daily/series.md). Salary videos are a named run: "WHAT YOUR CTC REALLY PAYS" Part 1 (12 LPA), Part 2, Part 3.
 21. **Caption line 1 carries the follow reason**, line 2 the hook: "Part 2 of what your CTC really pays. Follow for Part 3 tomorrow." Comment question stays.
 22. **Instagram leans India; YouTube can go global.** On Instagram, prefer India or universal stories; dollar-only stories are fine on YouTube but are not the Instagram 6:30 PM slot.
-23. **One promise across the grid.** The channel is "career and money myths, busted, every day." Topics outside that (AI lab news, prompt tips) stay out.
+23. **One promise across the grid.** The channel is "career and money myths, busted, every day." Prompt tips and AI lab news stay out; the Nvidia story series is the user's choice and stays.
 
 What only the user can do (asked 2026-12-08):
 - Instagram bio along the lines of "Salary, job and scam myths, busted daily. New episode every evening." Pin the 12 LPA Reel first, then the two best others.
