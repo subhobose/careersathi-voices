@@ -76,3 +76,9 @@ Look: a city bus (new room), pink badge, a pinned HR memo as the opening (no cou
 | 2 | Instagram | 6b1789c3633bd0885bb19792 | 2026-12-08 21:00 +05:30 |
 | 1 | YouTube | 6b1789c9b0e92e6cb1c28845 | 2026-12-10 13:00 +05:30 (today's slots full: 3 per 24 h, 8 h apart) |
 | 2 | YouTube | 6b1789cf2b7208a76147e833 | 2026-12-10 21:00 +05:30 |
+| 3 | Instagram | 6b178d91b0e92e6cb1c4004c | 2026-12-08 13:00 +05:30 |
+| 3 | YouTube | 6b178d92b0e92e6cb1c4006b | 2026-12-11 13:30 +05:30 (no YouTube room before Friday) |
+
+Video 2 was re-rendered after its drafts were made (end-card bubble fix) at the same file address, so its drafts point at the fixed file.
+
+Buffer limit: Buffer holds 10 scheduled posts. Scheduling all of today's 6 normal posts plus Nvidia Part 2's 2 now would make 13 with the 5 already scheduled, so the Thursday and Friday YouTube posts should be scheduled after today's posts have gone out.

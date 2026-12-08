@@ -77,3 +77,9 @@ Send this to a friend who follows tech news.
 - Al Jazeera, "Megaspeed, firm at centre of Nvidia scandal, says Alice Huang left in 2025" (Nov 16, 2026, Reuters/AP copy): Singapore-based data centre company, major buyer of Nvidia GPUs; left her executive role on Aug 30, 2025 (company statement); "not supported by verifiable evidence"; internal investigation by outside counsel.
 - CBS News, "Megaspeed says Alice Huang left company in 2025, denies wrongdoing" (Nov 15, 2026): Singapore-based; left in August 2025, no current role (Megaspeed); nearly $5 billion in AI chips, per the NYT; Jensen Huang and Alice Huang "are not related".
 - Not used (one source so far): Singapore barring her re-entry (Al Jazeera only); a Justice Department foreign-agent probe reported Dec 7 (smaller outlets only, recheck for Part 4 onwards).
+
+## Buffer drafts (Part 2)
+| Platform | Post id | dueAt |
+|---|---|---|
+| YouTube (CareerSathi) | 6b178d93633bd0885bb33f0d | 2026-12-10T05:00:00+05:30 |
+| Instagram (careersathi_) | 6b178d93ca111b1e872fc834 | 2026-12-10T05:00:00+05:30 |
