@@ -1,6 +1,6 @@
-# CareerSaathi Shorts, 2026-12-08 (Tue): two cartoons, one per series
+# CareerSaathi Shorts, 2026-12-08 (Tue): three cartoons
 
-Two videos today, not three: the brief now says never two videos of the same series on one day, and there are only two series (REAL OR SCAM? and IS IT TRUE?). Both are new looks: a café (orange, check-and-stamp opening) and an after-hours stockroom (purple, racing-clock opening). Both in dollars for the global audience. Message, company and amounts in video 1 are made up; video 2's numbers are an example with its assumptions below.
+Videos 1 and 2 were made first; the user then said the one-per-series rule was meant only for the Nvidia story series (2026-12-08), so video 3 was added the same morning. Both are new looks: a café (orange, check-and-stamp opening) and an after-hours stockroom (purple, racing-clock opening). Both in dollars for the global audience. Message, company and amounts in video 1 are made up; video 2's numbers are an example with its assumptions below.
 
 Times are India time. Instagram uses today's 6:30 PM and 9:00 PM slots. YouTube can't take them today: 1:00 PM and 9:00 PM today, Wed 5:30 AM (Nvidia Part 1) and Wed 6:30 PM (Incognito) are already scheduled, so with 3 per 24 hours and 8 hours apart the next free slots are Thu 10 Dec 1:00 PM and 9:00 PM.
 
@@ -43,6 +43,31 @@ Sources (read 2026-12-08): dol.gov overtime page and Fact Sheet #23 (1.5x past 4
 - Breakdown "jar_max" (the jar fills up for a gain), notes fly into the jar for a positive row, row "hide_amount".
 - Badge colours "orange" and "purple"; the money sign on the eyes and the scammer's bag follows the spec currency.
 - make_cartoon.py merges the Dec 7 evening renderer (currency, office room, myth) with the Nvidia hearing scenes.
+
+
+## 3. 3-pay-talk-fired-myth.mp4 (Instagram Tue 8 Dec 1:00 PM; YouTube Fri 11 Dec 1:30 PM)
+YouTube has no free time before Friday: Wed 9 Dec has Nvidia Part 1 (5:30 AM) and Incognito (6:30 PM), Thu 10 Dec has Nvidia Part 2 (5:00 AM) and videos 1 and 2 (1:00 PM, 9:00 PM). 1:30 PM Friday keeps it more than 24 hours after Thursday 1:00 PM.
+**YouTube title:** Is it true? Talking about pay can get you fired
+**YouTube description:**
+False for most US workers. The National Labor Relations Board says it is unlawful for an employer to punish you for discussing wages with coworkers, or to have a rule banning it, union or not (supervisors and some other groups aren't covered). UK: the Equality Act 2010 protects pay talk aimed at checking for equal pay. Australia: pay secrecy terms can't be enforced in most cases, and can't go in contracts made since 7 Dec 2022 (Fair Work Ombudsman). Rules elsewhere differ.
+#shorts #salary #paytransparency #workerrights #knowyourrights #careeradvice #equalpay #jobsearch #salarynegotiation #personalfinance
+
+**Instagram caption:**
+Is it true? Talking about your salary at work can get you fired.
+False for most US workers. The National Labor Relations Board says it's unlawful for an employer to punish you for discussing pay with coworkers, or to have a rule banning it, union or not (supervisors and some other groups aren't covered).
+UK: protected when it's to check for equal pay (Equality Act 2010). Australia: pay secrecy terms can't be enforced in most cases, and can't go in contracts made since 7 Dec 2022 (Fair Work Ombudsman). Rules elsewhere differ.
+Do you know what your coworkers earn? Comment YES or NO.
+Send this to a friend who thinks salary talk is off limits.
+#salary #paytransparency #workerrights #equalpay #careeradvice
+
+Sources (read 2026-12-08): nlrb.gov "Your Rights to Discuss Wages"; legislation.gov.uk, Equality Act 2010 section 77; fairwork.gov.au "Pay secrecy".
+Look: a city bus (new room), pink badge, a pinned HR memo as the opening (no countdown), three country cards.
+
+## Renderer changes later the same morning
+- Room "bus" (city bus: route sign, yellow poles, hand straps, seats, street window), badge colour "pink".
+- Myth "opener": "memo" (a pinned memo, spec "memo_head" and "memo"), and myth "points" (one check-mark card per line).
+- The end card's speech bubble now grows to fit a 3-line question, so "Comment YES or NO" no longer runs off it (videos 2 and 3 re-rendered with this; video 1's question fits in 2 lines and is unchanged).
+- Hearing file card "icon": "building" for a company (no logo), used in Nvidia Part 2.
 
 ## Buffer drafts (all saved as drafts, nothing scheduled)
 | Video | Platform | Post id | dueAt (India time) |

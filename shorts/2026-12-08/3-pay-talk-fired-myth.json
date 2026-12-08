@@ -1,0 +1,44 @@
+{
+ "title": "Is it true? Talking about pay can get you fired",
+ "series": "IS IT TRUE?",
+ "series_color": "pink",
+ "currency": "$",
+ "room": "bus",
+ "seeker_lanyard": true,
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "memo",
+   "memo_head": "MEMO",
+   "memo": "Do NOT discuss your salary.",
+   "gift": "NEW HR MEMO",
+   "scare": "Talk pay = fired?",
+   "scare_at": 1.0,
+   "verdict": {"text": "FALSE!", "line": 1},
+   "points": [
+    {"text": "US: bans are unlawful", "line": 2},
+    {"text": "UK: equal pay checks", "line": 3},
+    {"text": "Australia: since 2022", "line": 4}
+   ],
+   "lines": [
+    [0.95, "Is it true? Talking about pay gets you fired?"],
+    [0.95, "False, in the US. Most workers can't be punished for it.", 0.15],
+    [0.95, "Even a company rule banning pay talk is unlawful."],
+    [0.95, "In the UK, it's protected when you check for equal pay."],
+    [0.95, "Australia banned new pay secrecy clauses in 2022."],
+    [0.95, "So compare pay. It's how you spot a lowball.", 0.1]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Do you know what your *coworkers* earn?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Know your rights at work",
+   "lines": [
+    [0.95, "Do you know what your coworkers earn? Comment yes or no."],
+    [0.95, "Follow for more work rights."]
+   ]
+  }
+ ]
+}
