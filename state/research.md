@@ -37,3 +37,10 @@ Today's plan: one "IS IT TRUE?" cartoon in a new office room, green, dollars, gi
 Today's plan: two videos, one per series, since the brief now bars two of one series on a day and only two series exist: Real or Scam? (fake check, new café room, orange, check-and-stamp opening) and Is it true? (salaried overtime, new after-hours stockroom, purple, racing-clock opening), both in dollars.
 - Added later (user: the one-per-series rule is only for the Nvidia story series): pay talk. US: the NLRB says it is unlawful for an employer to punish, threaten or question covered employees for discussing wages, or to have a rule banning it, union or not (nlrb.gov "Your Rights to Discuss Wages"). UK: Equality Act 2010 s.77 makes terms that stop a "relevant pay disclosure" (to find out about pay discrimination) unenforceable (legislation.gov.uk). Australia: pay secrecy terms can't be enforced in most cases and can't go in contracts made from 7 Dec 2022 (fairwork.gov.au).
 - Nvidia Part 2 (who's who): Megaspeed is a Singapore data centre company and big Nvidia buyer; Alice Huang left her executive role Aug 30, 2025 per Megaspeed; Megaspeed calls reports "not supported by verifiable evidence" (Al Jazeera via Reuters/AP, Nov 16; CBS News, Nov 15, which also cites the NYT on nearly $5bn of chips and says the two Huangs are not related). Seen, not used yet: a DOJ foreign-agent probe of Alice Huang reported Dec 7 by smaller outlets only.
+
+## 2026-12-08 replacement (two weeks' notice)
+- nolo.com: "No state or federal law requires you to notify your boss two weeks before leaving your job"; a contract's notice term binds.
+- shrm.org (2018): at-will lets either side end it without notice; some states let employers tie unused-vacation payout to notice.
+- gov.uk/handing-in-your-notice: at least a week's notice after more than a month in the job; too little can breach the contract.
+- acas.org.uk: minimum 1 week after 1 month; a contract or policy can say more.
+- Checked against past topics: no repeats. Closest ruled out: the $2,950 check (repeat of the fee and task-job scams), talking about pay (same rights theme, different verdict).

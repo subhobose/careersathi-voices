@@ -4,7 +4,7 @@ Videos 1 and 2 were made first; the user then said the one-per-series rule was m
 
 Times are India time. Instagram uses today's 6:30 PM and 9:00 PM slots. YouTube can't take them today: 1:00 PM and 9:00 PM today, Wed 5:30 AM (Nvidia Part 1) and Wed 6:30 PM (Incognito) are already scheduled, so with 3 per 24 hours and 8 hours apart the next free slots are Thu 10 Dec 1:00 PM and 9:00 PM.
 
-## 1. 1-real-or-scam-job-check.mp4 (Instagram Tue 8 Dec 6:30 PM, strongest hook; YouTube Thu 10 Dec 1:00 PM)
+## 1. 1-real-or-scam-job-check.mp4 (REPLACED by video 4 on the user's word: repeats earlier fee-scam Shorts; its drafts were deleted, never posted)
 **YouTube title:** Real or scam? A new job mails you a $2,950 check
 **YouTube description:**
 Verdict: scam. A job that mails you a check, then has you pay its "vendor" for equipment, is the fake-check job scam. The FTC says no honest employer sends you a check to deposit and then tells you to send on part of the money; when the check bounces, the bank wants the full amount back. Message, company and amounts are made up. Got one? Don't deposit it. Report it to your local fraud or cybercrime line (US: ReportFraud.ftc.gov; India: cybercrime.gov.in or 1930).
@@ -72,9 +72,9 @@ Look: a city bus (new room), pink badge, a pinned HR memo as the opening (no cou
 ## Buffer drafts (all saved as drafts, nothing scheduled)
 | Video | Platform | Post id | dueAt (India time) |
 |---|---|---|---|
-| 1 | Instagram | 6b1789c2ca111b1e872e47e2 | 2026-12-08 18:30 +05:30 |
+| 4 | Instagram | 6b178f66ca111b1e8731027b | 2026-12-08 18:30 +05:30 |
 | 2 | Instagram | 6b1789c3633bd0885bb19792 | 2026-12-08 21:00 +05:30 |
-| 1 | YouTube | 6b1789c9b0e92e6cb1c28845 | 2026-12-10 13:00 +05:30 (today's slots full: 3 per 24 h, 8 h apart) |
+| 4 | YouTube | 6b178f66ca111b1e873102c0 | 2026-12-10 13:00 +05:30 (today's slots full: 3 per 24 h, 8 h apart) |
 | 2 | YouTube | 6b1789cf2b7208a76147e833 | 2026-12-10 21:00 +05:30 |
 | 3 | Instagram | 6b178d91b0e92e6cb1c4004c | 2026-12-08 13:00 +05:30 |
 | 3 | YouTube | 6b178d92b0e92e6cb1c4006b | 2026-12-11 13:30 +05:30 (no YouTube room before Friday) |
@@ -82,3 +82,11 @@ Look: a city bus (new room), pink badge, a pinned HR memo as the opening (no cou
 Video 2 was re-rendered after its drafts were made (end-card bubble fix) at the same file address, so its drafts point at the fixed file.
 
 Buffer limit: Buffer holds 10 scheduled posts. Scheduling all of today's 6 normal posts plus Nvidia Part 2's 2 now would make 13 with the 5 already scheduled, so the Thursday and Friday YouTube posts should be scheduled after today's posts have gone out.
+
+## 4. 4-two-weeks-notice-myth.mp4 (replaces video 1; Instagram Tue 8 Dec 6:30 PM, strongest hook; YouTube Thu 10 Dec 1:00 PM)
+21.0 s, verdict at 2.7 s. Office room, blue badge, "I QUIT" note opener, three check cards.
+**YouTube title:** Is it true? You legally owe two weeks' notice
+Verdict: false in the US. No state or federal law requires it (Nolo); a contract can, so read yours. UK: at least one week's notice after a month in the job, or more if the contract says (GOV.UK, Acas). Facts checked 2026-12-08.
+YouTube tags: #shorts #twoweeksnotice #quittingmyjob #workrights #careeradvice #resignation #employeerights #worklife #jobtips #careertips
+Instagram tags: #twoweeksnotice #quittingmyjob #workrights #careeradvice #resignation
+CTA: "Would you ever quit without notice?" / Follow for more / Quit smart, not loud

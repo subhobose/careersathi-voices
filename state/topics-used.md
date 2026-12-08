@@ -5,7 +5,8 @@
 - 2026-12-07: What 12 LPA really pays, ₹75,395 in hand (cartoon)
 - 2026-12-07: Real or scam? Fake offer letter with a ₹2,500 document verification fee (cartoon)
 - 2026-12-07 extra: Is it true? A raise can shrink your paycheck (US tax brackets are marginal; IRS 2026), first dollar video
-- 2026-12-08: Real or scam? A job mails you a $2,950 check, then you pay its "vendor" (fake-check job scam, FTC), cartoon
+- 2026-12-08: Real or scam? A job mails you a $2,950 check, then you pay its "vendor" (fake-check job scam, FTC), cartoon [REPLACED: repeat of earlier fee-scam Shorts; never posted]
 - 2026-12-08: Is it true? Salaried means no overtime (US: under $684 a week, 1.5x past 40 hours; DOL), cartoon
 - 2026-12-08: Is it true? Talking about pay can get you fired (US NLRB, UK Equality Act s.77, Australia Fair Work), cartoon
 - 2026-12-08: Nvidia hearings Part 2, who's who (series, per content/series/jensen-huang/outline.md)
+- 2026-12-08 replacement: Is it true? You legally owe two weeks' notice (US: no law requires it, contracts can; UK: one week minimum after a month; Nolo, GOV.UK, Acas), cartoon
