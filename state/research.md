@@ -21,3 +21,10 @@ Today's plan: copy question and contradiction hooks with the payoff inside the v
 - Closing apps: Apple's Craig Federighi in 2016 answered "no and no" on force-quitting to save battery; iOS freezes idle apps and closes them as memory is needed; both iOS and Android suspend idle apps, reopening can use more power; close an app only if it freezes or keeps using location or data; check Settings > Battery. Apple's own support page was read only via Digital Trends. (macrumors.com, techradar.com, digitaltrends.com)
 - Numbers: personal-stake dramas hold longest on Instagram (13.6 s phone, 6.6 s TCS and Ergo); news and tips 1-4 s.
 Today's plan: three myths about the viewer's own phone, data and job; Instagram on today's slots, YouTube on the next free times under the 3-per-24-hours cap.
+Today's plan: copy question and contradiction hooks with the payoff inside the video, three different formats (dev alert checklist, India court explainer with both sides, 30-second news); avoid unverified rumours (the encryption-paper story) and naming replacement models where sources disagree. Next time aim nearer 30 seconds; today's ran 36 to 42.
+
+## 2026-12-07 (Mon, evening): one extra Short for a global audience
+- IRS 2026 brackets, single filers: 10% to $12,400, 12% over $12,400, 22% over $50,400, 24% over $105,700; standard deduction $16,100 (irs.gov newsroom, Rev. Proc. 2025-32).
+- Employee payroll tax: Social Security 6.2% + Medicare 1.45% = 7.65% (irs.gov Topic 751).
+- The higher rate applies only to income above the old bracket's limit (experian.com; marketplace.org and moneycrashers.com cover the same myth). UK bands work the same way (gov.uk income tax rates).
+Today's plan: one "IS IT TRUE?" cartoon in a new office room, green, dollars, gift-box and "FALSE!" opening, to look different from today's three.

@@ -1,0 +1,115 @@
+{
+ "title": "What 12 LPA really pays each month",
+ "series": "WHAT 12 LPA REALLY PAYS",
+ "series_color": "yellow",
+ "slides": [
+  {
+   "kind": "offer",
+   "company": "Your Company Pvt Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Software Engineer"
+    ],
+    [
+     "Location",
+     "Bengaluru"
+    ]
+   ],
+   "ctc": "₹12,00,000",
+   "guess": "₹1,00,000 a month?",
+   "guess_at": 0.9,
+   "start": 100000,
+   "real": 75395,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.92,
+     "Twelve L P A is not a lakh a month.",
+     0,
+     "12 LPA is not a lakh a month."
+    ],
+    [
+     0.95,
+     "You take home about seventy-five thousand."
+    ]
+   ],
+   "min": 4.2
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 100000,
+   "end_label": "Your real in-hand",
+   "rows": [
+    {
+     "label": "Variable pay",
+     "note": "Paid yearly, only if targets are met",
+     "amount": -10000
+    },
+    {
+     "label": "PF, both sides",
+     "note": "12% of basic: yours + company's",
+     "amount": -12000
+    },
+    {
+     "label": "Gratuity",
+     "note": "Only if you stay 5 years",
+     "amount": -2405
+    },
+    {
+     "label": "Income tax",
+     "note": "New regime: nil up to ₹12 lakh",
+     "amount": 0
+    },
+    {
+     "label": "Professional tax",
+     "note": "₹200 a month in Karnataka",
+     "amount": -200
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "Ten thousand is variable pay, only if you hit targets."
+    ],
+    [
+     0.93,
+     "Twelve thousand goes to P F, yours and the company's.",
+     0,
+     "Twelve thousand goes to PF, yours and the company's."
+    ],
+    [
+     0.93,
+     "Gratuity comes only if you stay five years."
+    ],
+    [
+     0.93,
+     "Income tax? Zero, under the new regime."
+    ],
+    [
+     0.93,
+     "And two hundred rupees of professional tax."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What's *your* CTC?",
+   "sub": "Comment it below",
+   "follow": "Follow for more",
+   "follow_sub": "Real salary math, decoded",
+   "lines": [
+    [
+     0.95,
+     "What's your CTC? Comment it below."
+    ],
+    [
+     0.95,
+     "Follow for more salary math."
+    ]
+   ]
+  }
+ ]
+}

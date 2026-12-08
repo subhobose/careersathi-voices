@@ -1,0 +1,91 @@
+{
+ "title": "Real or scam? The fake offer letter fee",
+ "series": "REAL OR SCAM?",
+ "series_color": "red",
+ "slides": [
+  {
+   "kind": "phone",
+   "contact": "Novaline Tech HR",
+   "status": "online",
+   "messages": [
+    "Congrats! You're selected at Novaline Tech.",
+    "Mail us at novaline.careers@gmail.com",
+    "₹40,000 a month, fresher, work from home!",
+    "Pay ₹2,500 for document verification."
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "Gmail ID",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Too good",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "A fee!",
+     "line": 4
+    }
+   ],
+   "lines": [
+    [
+     1.0,
+     "Real or scam? You've got three seconds."
+    ],
+    [
+     1.0,
+     "It's a scam. Here's how to tell.",
+     0.4
+    ],
+    [
+     1.0,
+     "Real companies mail from their own domain, not Gmail.",
+     0.3
+    ],
+    [
+     1.0,
+     "Forty thousand a month for a fresher at home? Too good to be true.",
+     0.3
+    ],
+    [
+     1.0,
+     "And a fee for document checks. Real recruiters never charge you.",
+     0.3
+    ],
+    [
+     1.0,
+     "Got one? Report it on one nine three zero.",
+     0.3
+    ]
+   ],
+   "outro": {
+    "text": "Report: call 1930",
+    "line": 5
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Got a fake *offer letter*?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Spot job scams in seconds",
+   "lines": [
+    [
+     0.95,
+     "Ever got a message like this? Comment yes or no."
+    ],
+    [
+     0.95,
+     "Follow for more scam checks."
+    ]
+   ]
+  }
+ ]
+}
