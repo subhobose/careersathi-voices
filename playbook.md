@@ -60,6 +60,11 @@ What changed:
 8. **Instagram gives roughly one Reel a day a ~100-person test; the rest get ~10** (inferred from Dec 4-5: Soket and closing apps went out 1-4 PM IST; evening Reels reached 6-13). Put the strongest hook in the 1:00 PM slot (4:00 PM on weekends), not the evening. Revisit once there are more days.
 9. The resume reel's Instagram hook lost people in 3 s. Don't reuse its opening ("You've heard..."): open on the claim as a question with the number on screen from frame 0.
 
+Update 2026-12-08 (Buffer, read ~8:45 AM IST; Instagram metrics last refreshed Dec 8 ~5 AM IST):
+- **"12 LPA in hand" cartoon Reel (Dec 7, 6:30 PM IST): 632 views, reach 521, 9.7 s average watch, 3 likes, 1 save.** About five times any other Reel. The YouTube copy goes out Dec 8, 9 PM IST.
+- Job-fee scam Reel (Dec 7, 3 PM): 113 views, reach 99, 5.7 s. Dollar tax-bracket Reel and Short (Dec 8 early morning IST): no numbers yet.
+10. **Rule 8 was wrong.** The biggest Reel went out at 6:30 PM, so the time of day doesn't explain reach; the topic does. An Indian salary-in-hand number ("12 LPA isn't 1 lakh a month") is the strongest hook so far on Instagram, where the account is tested on Indian viewers first.
+
 Story leads for the week (unchecked: verify each against primary sources on the day before using it). Used on Dec 5: incognito, closing apps, 300 million jobs.
 - "Recruiters look at your resume for only 6 seconds?" (Ladders eye-tracking study)
 - "AI will take 300 million jobs?" (Goldman Sachs 2023 said jobs exposed to automation, not lost)
