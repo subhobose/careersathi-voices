@@ -107,6 +107,27 @@ What the numbers say:
 16. **Daily India money video** (the user's word, 2026-12-08: "keep it going"): one of the 3 daily videos is an India money "Is it true?" in rupees (in-hand salary, CTC, PF, tax, offer fine print), labelled India, at 6:30 PM. Make the first ones sequels to 12 LPA (6 LPA, 20 LPA, fresher vs 3 years in) and say "Part 2" on screen so the 12 LPA viewers have a reason to follow.
 17. **What would change the plan:** if a dollar video's Instagram reach stays under 20 for 3 days while India money Reels keep getting the test, move a second daily slot to India money and flag it to the user rather than doing it silently.
 
+## Turning viewers into followers (2026-12-08)
+Followers on 2026-12-08: 0 on Instagram and 0 on YouTube (user), after about 2,000 Instagram views and 1,300 YouTube views. Reach exists; nothing converts it. Likely reasons (inferred, from Buffer numbers and our specs):
+- **Almost nobody reaches the ask.** Average watch is 3-10 s on 22-28 s videos, and the follow line sits in the last 2 s. Fewer than 1 in 5 viewers ever sees it.
+- **No reason to come back.** Each video is a one-off answer. Nothing says "there's more of this tomorrow", so a viewer who liked it has no next thing to wait for.
+- **The account looks like five channels.** The grid mixes AI news, prompt tips, myths, job scams, a Nvidia saga and US tax. A stranger who taps the profile can't tell what they'd get by following.
+- **Audience mismatch on Instagram.** Instagram tests Reels on Indian viewers first; a dollar or US tax Reel can win the view but not the follow from them.
+- **Profile basics may be missing** (bio, pinned Reels, YouTube handle and description): unchecked; only the user can see and change them.
+
+Rules from now on:
+18. **Promise the next one, specifically.** Every video ends on what comes next in the same series, not a generic follow line: "Tomorrow: what 20 LPA really pays. Follow so you see it." The follow line names the next episode. Keep it under 2 s on screen and in the voice.
+19. **Put the ask before most people leave.** Say the series name and episode in the first 2 s on screen ("IS IT TRUE? #5") and make the CTA land by about 80% of the runtime, with the answer reveal or the last cut after it, so viewers who stay for the answer see the ask.
+20. **Number the series.** IS IT TRUE? and REAL OR SCAM? get running episode numbers (track them in /mnt/project-files/content/daily/series.md). Salary videos are a named run: "WHAT YOUR CTC REALLY PAYS" Part 1 (12 LPA), Part 2, Part 3.
+21. **Caption line 1 carries the follow reason**, line 2 the hook: "Part 2 of what your CTC really pays. Follow for Part 3 tomorrow." Comment question stays.
+22. **Instagram leans India; YouTube can go global.** On Instagram, prefer India or universal stories; dollar-only stories are fine on YouTube but are not the Instagram 6:30 PM slot.
+23. **One promise across the grid.** The channel is "career and money myths, busted, every day." Topics outside that (AI lab news, prompt tips) stay out.
+
+What only the user can do (asked 2026-12-08):
+- Instagram bio along the lines of "Salary, job and scam myths, busted daily. New episode every evening." Pin the 12 LPA Reel first, then the two best others.
+- YouTube: change the handle from the auto one, add the same one-line description, and set the channel trailer or a pinned Short to the 12 LPA Short once it's up.
+- Pin a comment on each new Reel saying when the next part comes out (only the account can pin).
+
 ## What top creators do (research summary)
 - **Hook lands in 1-2.5 s**, stacked three ways: a 3-7 word text hook on screen from frame 0, a 5-10 word spoken hook, and a visual that shows the problem or the payoff (vidIQ, Opus).
 - **First frame = thumbnail.** High contrast, readable muted. About half of Reels are watched with sound off, so the frame must work silent (Buffer, citing Instagram's Adam Mosseri).
