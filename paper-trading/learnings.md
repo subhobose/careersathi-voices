@@ -16,3 +16,6 @@
 - Both trades were long shots: strikes about 7% and 13% from the price, the only ones $100 buys on NVDA. That needs a big move within days, the same pattern that lost money in the backtest.
 - Missed runs matter: with Dec 2-3 skipped, the call missed its exit day and the benchmark only got 2 of 4 days. Score only counts days a trade was logged.
 - Change for week 2 (picking direction): follow a trend only when the stock moved the same way on the last 2 trading days; after a single big day, prefer the name and direction with the steadier 2-day move. Still logged against QQQ the same way.
+
+## 2026-12-09: both NVDA Dec 11 puts stopped out
+- A +2.8% NVDA bounce sent the 115 and 116 puts (strikes ~10-13% below price, 2 days left) to the -50% stop: -$59.00 and -$46.50. Far out-of-the-money puts with little time left lose half their value on a small move against them.
