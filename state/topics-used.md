@@ -10,3 +10,7 @@
 - 2026-12-08: Is it true? Talking about pay can get you fired (US NLRB, UK Equality Act s.77, Australia Fair Work), cartoon
 - 2026-12-08: Nvidia hearings Part 2, who's who (series, per content/series/jensen-huang/outline.md)
 - 2026-12-08 replacement: Is it true? You legally owe two weeks' notice (US: no law requires it, contracts can; UK: one week minimum after a month; Nolo, GOV.UK, Acas), cartoon
+- 2026-12-09: Real or scam? #1 A job pays you to reship boxes (reshipping scam, FTC/USPIS), cartoon
+- 2026-12-09: Is it true? #1 Your old boss can't give you a bad reference (US: no federal law, defamation for lies; UK fair and accurate), cartoon
+- 2026-12-09: What your CTC really pays, Part 2: 20 LPA, about ₹1,12,672 in hand (India), cartoon
+- 2026-12-09: Nvidia hearings Part 3, the chip worry (series)

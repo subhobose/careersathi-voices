@@ -83,3 +83,40 @@ Send this to a friend who follows tech news.
 |---|---|---|
 | YouTube (CareerSathi) | 6b178d93633bd0885bb33f0d | 2026-12-10T05:00:00+05:30 |
 | Instagram (careersathi_) | 6b178d93ca111b1e872fc834 | 2026-12-10T05:00:00+05:30 |
+
+# The Nvidia hearings, Part 3: the chip worry
+
+Status: Buffer drafts only (nothing scheduled), made 2026-12-09. Proposed time: Fri 11 Dec 2026, 5:00 AM India time (Thu 10 Dec, 6:30 PM US Eastern), YouTube and Instagram, 24 hours after Part 2.
+
+File: part-3.mp4 (24.3 s, 1080x1920). Spec: part-3.json. New look: lime badge and a question-board opening (Part 1 opened on dates, Part 2 on the gavel).
+
+Voice lines:
+1. Why did these chips worry Washington?
+2. U.S. rules bar selling some top AI chips to China.
+3. Lawmakers are examining whether chips reached China through firms like Megaspeed.
+4. Huang testified Nvidia put Megaspeed on a no-sell list in June 2025.
+5. He said he did not believe Megaspeed was sending chips to China.
+6. Megaspeed denies any wrongdoing.
+7. So what lit the fuse?
+8. Part 3. Follow for Part 4.
+
+## YouTube
+**Title:** The Nvidia hearings, Part 3: the chip worry
+**Description:**
+Why did Nvidia's chips worry Washington? U.S. rules bar selling some of the most advanced AI chips to China, and lawmakers are examining whether chips reached China through intermediaries such as Megaspeed (CNBC, WION). Jensen Huang testified that Nvidia put Megaspeed on a no-sell list in June 2025 and that he did not believe it was diverting chips. Megaspeed denies wrongdoing. Cartoon; based on public testimony and reporting. Part 4 next: the report that lit the fuse.
+#shorts #nvidia #jensenhuang #megaspeed #exportcontrols #aichips #senatehearing #technews #semiconductors #bigtech
+
+## Instagram
+The Nvidia hearings, Part 3: the chip worry. Part 4 next: the report that lit the fuse.
+U.S. rules bar selling some of the most advanced AI chips to China. Lawmakers are examining whether chips got there through intermediaries such as Megaspeed, CNBC and WION report. Jensen Huang testified Nvidia put Megaspeed on a no-sell list in June 2025, and said he did not believe it was diverting chips to China. Megaspeed denies wrongdoing.
+Told from the public record: Huang's Senate testimony and reporting by CNBC, WION, TechCrunch, CBS News and Al Jazeera.
+Should chip makers police who their buyers sell to? Comment below.
+Send this to a friend who follows tech news.
+#nvidia #jensenhuang #technews #aichips #exportcontrols
+
+## Sources checked (2026-12-09)
+- Export rules: wionews.com (Dec 4, 2026) and gadgetreview.com citing Reuters (Nvidia said it did not sell restricted chips to customers it believed would divert them to China).
+- Lawmakers examining intermediaries including Megaspeed: gadgetreview.com citing CNBC; wionews.com ("over smuggling concerns").
+- No-sell list, June 2025, and Huang's belief that Megaspeed was not diverting chips: unite.ai (Dec 3, 2026) citing TechCrunch and his Senate testimony; wionews.com; CNBC via gadgetreview.com ("to the best of my knowledge").
+- Megaspeed denies wrongdoing: CBS News (Nov 15) and Al Jazeera (Nov 16), from Part 2.
+- Not used (one source only): learning of government probes "sometime in 2024", inspection details, $800M shipping records.

@@ -41,3 +41,31 @@ date, title, format, YT views, IG views, IG avg watch (s), saves, shares
 - 2026-12-07, Real or scam? Offer letter fee (₹), cartoon Real or Scam?, -, no metrics yet (under 24 h), -, -, -
 - 2026-12-08, Raise and tax brackets ($), cartoon Is it true?, too early, too early, -, -, -
 Held viewers longest: the cartoon "Is it true?" salary Reel (9.7 s, 632 views, about 5x any other Reel); old-format myths about the viewer's own phone or data held 7-11 s on tiny samples. Hook style that holds: a number the viewer half-believes about their own pay, answered with the real figure. Slot: the 6:30 PM Reel was the biggest, but one day isn't enough to call a slot.
+
+## Buffer snapshot, read 2026-12-09 ~10:00 AM IST (last 7 days; posts under 24 h old marked too early)
+date, title, format, YT views, IG views, IG avg watch (s), saves, shares
+- 2026-12-02, GPT-5 API shutdown, news, 114, 83, -, 0, 0
+- 2026-12-02, OpenAI vs ANI Delhi HC, news, 74, 62, -, 0, 0
+- 2026-12-02, Anthropic delays Claude, news, -, 50, -, 0, 0
+- 2026-12-02, Resume bullet fixer, tips, 31, 147, -, 0, 0
+- 2026-12-02, Is your phone listening?, drama, -, 0, -, 0, 0
+- 2026-12-03, Amazon Ergo catch, drama, 75, 15, -, 0, 0
+- 2026-12-03, DSA hints-only prompt, tips, 39, 4, -, 0, 0
+- 2026-12-04, IndiaAI Soket 3 things, news, 63, 115, 4.35, 2, 0
+- 2026-12-04, AI took TCS jobs?, drama, 290, 21, 5.83, 0, 0
+- 2026-12-04, OpenAI and Apple secrets, drama, 46, 2, 6.37, 0, 0
+- 2026-12-05, Internet mostly bots?, tips (Is it true?), 115, 10, 11.43, 0, 0
+- 2026-12-05, Closing apps saves battery?, tips (Is it true?), 83, 111, 6.98, 1, 0
+- 2026-12-05, Bots reject 75% of resumes?, tips (Is it true?), 44, 10, 8.13, 0, 0
+- 2026-12-05, Incognito hides you?, tips (Is it true?), - (YT today), 19, 8.21, 0, 0
+- 2026-12-06, AI 300 million jobs?, tips (Is it true?), 1, 11, 6.52, 0, 0
+- 2026-12-07, Real or scam? Like-videos job (₹), cartoon Real or Scam?, 65, 113, 5.51, 0, 0
+- 2026-12-07, What 12 LPA really pays (₹), cartoon Is it true?, - (YT today 6:30 PM), 1233 (reach 1046), 10.53, 2, 0
+- 2026-12-07, Real or scam? Offer letter fee (₹), cartoon Real or Scam?, -, no metrics shown, -, -, -
+- 2026-12-08, Raise and tax brackets ($), cartoon Is it true?, 286, 20, 7.74, 0, 0
+- 2026-12-08, Talking pay gets you fired? ($), cartoon Is it true?, - (YT not yet), 112, 9.46, 0, 0
+- 2026-12-08, Two weeks' notice ($), cartoon Is it true?, 0 (too early), 185, 11.07, 0, 0
+- 2026-12-08, Salaried = no overtime? ($), cartoon Is it true?, - (YT Dec 10), 20, 12.89, 0, 0
+- 2026-12-09, Nvidia hearings Part 1, cartoon series, 0 (too early), too early, -, -, -
+Held viewers longest: cartoon "Is it true?" work-rights myths (overtime 12.9 s, notice 11.1 s, pay talk 9.5 s), all above the 9 s bar; the 12 LPA salary Reel is still the reach outlier (1,233 views, 10.5 s, 2 saves, 6x any other Reel). Scam phone Reels hold less (like-videos 5.5 s). Hook style that holds: a yes/no claim about the viewer's own pay or job rights. Slot: the 6:30 PM Reels lead reach two days running (12 LPA, notice).
+2026-12-09 tried: series episode numbers on the badge, an on-screen FOLLOW banner naming tomorrow's episode at about 80% of runtime, and CTC Part 2 (20 LPA) at 6:30 PM, because 12 LPA reached 1,233 with 10.5 s watch while every other Reel sits under 200 views and no follows show; result of yesterday's try: none recorded (this is the first tried line).

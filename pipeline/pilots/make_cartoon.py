@@ -171,6 +171,56 @@ def check_sprite(amount, stamp_q=0.0, stamp="BOUNCED"):
     return im
 
 
+def _stamp(im, stamp_q, stamp, cx, cy, w=170):
+    q = clamp01(stamp_q)
+    st = Pen(2 * w + 80, 140, w + 40, 70)
+    st.rr(-w, -46, w, 46, 14, (0, 0, 0, 0), ow=10, out=RED)
+    st.text(0, 4, stamp, 64, RED)
+    sim = st.get().rotate(14, resample=Image.BICUBIC)
+    sc = 1.8 - 0.8 * popscale(q, 2.2)
+    sim = sim.resize((max(1, int(sim.width * sc)), max(1, int(sim.height * sc))), Image.BILINEAR)
+    paste_c(im, sim, cx, cy, 1.0)
+
+
+def box_sprite(label, stamp_q=0.0, stamp="STOLEN"):
+    """A cartoon parcel for the phone opener (spec "opener": "box"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 380, 230, 190)
+    p.rr(-200, -150, 200, 170, 12, (214, 164, 108), ow=9)
+    p.poly([(-200, -150), (-150, -186), (250, -186), (200, -150)], (232, 186, 130), ow=8)
+    p.rr(-26, -150, 26, 170, 0, (240, 214, 170), ow=0)
+    p.line([(-200, -150), (200, -150)], OUT, 8)
+    p.rr(-170, 10, 60, 140, 8, WHITE, ow=6)
+    p.text(-55, 44, "SHIP TO:", 28, (90, 86, 110))
+    p.text(-55, 96, label, 34, INK)
+    for k in range(3):
+        p.line([(90 + k * 26, 40), (90 + k * 26, 130)], OUT, 4 + (k % 2) * 4)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 150)
+    return im
+
+
+def call_sprite(head, text, t):
+    """An incoming-call card for the myth opener (spec "opener": "call")."""
+    p = Pen(560, 520, 280, 260)
+    p.rr(-230, -220, 242, 252, 40, mix((40, 60, 140), OUT, 0.4), ow=0)
+    p.rr(-240, -230, 230, 240, 40, (30, 36, 60), ow=9)
+    p.text(-5, -170, "INCOMING CALL", 34, (150, 220, 230))
+    ring = 0.5 + 0.5 * math.sin(t * 14)
+    p.ell(-5, -60, 70 + 10 * ring, 70 + 10 * ring, (20, 150, 160), ow=0)
+    p.ell(-5, -60, 62, 62, (240, 240, 250), ow=6)
+    p.ell(-5, -82, 22, 22, (150, 156, 176), ow=0)
+    p.ell(-5, -30, 38, 22, (150, 156, 176), ow=0)
+    p.text(-5, 46, head, 40, WHITE)
+    y = 102
+    for ln in wrap_words(text, 18)[:2]:
+        p.text(-5, y, ln, 36, (200, 206, 226))
+        y += 46
+    p.ell(-120, 196, 34, 34, (226, 60, 70), ow=6)
+    p.ell(110, 196, 34, 34, (40, 180, 100), ow=6)
+    return p.get().rotate(4 * math.sin(t * 30) * max(0.0, math.sin(t * 3)), resample=Image.BICUBIC)
+
+
 def memo_sprite(head, text, t):
     """A pinned paper memo for the myth opener (spec "opener": "memo")."""
     p = Pen(520, 460, 260, 230)
@@ -438,6 +488,15 @@ def render_phone(s, lt, dur):
             rot = lerp(-30, -8, ease(min(q, 1.0))) + 3 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, check_sprite(s.get("check", "$2,950"), sq), x + 20, 200, 0.82 * (1 - out_q), rot)
+    # opener: a parcel slides in and gets stamped at the verdict (spec "opener": "box")
+    elif s.get("opener") == "box":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-24, -6, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, box_sprite(s.get("box", "YOU"), sq, s.get("box_stamp", "STOLEN")), x + 20, 230, 0.72 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -741,6 +800,12 @@ def bill():
     return p.get()
 
 
+def row_at(s, i):
+    """When breakdown row i lands: its own "line" (default i) plus an optional "delay" in seconds."""
+    r = s["rows"][i]
+    return beat_at(s, r.get("line", i)) + r.get("delay", 0.0)
+
+
 def bd_keys(s):
     if "_keys" in s:
         return s["_keys"]
@@ -749,9 +814,9 @@ def bd_keys(s):
     for i, r in enumerate(rows):
         k = dict(ICON_REACT.get(r.get("icon", "coin"), {}))
         k.update(r.get("react", {}))
-        k["t"] = beat_at(s, i) + 0.3
+        k["t"] = row_at(s, i) + 0.3
         sk.append(k)
-    tend = beat_at(s, len(rows) - 1) + 0.9
+    tend = row_at(s, len(rows) - 1) + 0.9
     sk.append(dict(t=tend + 0.3, eyes="happy", mouth="smile", pose="thumbs", sweat=0, brow=0, lookx=0, looky=0))
     s["_keys"] = (sk, tend)
     return s["_keys"]
@@ -763,7 +828,7 @@ def render_breakdown(s, lt, dur):
     rows = s["rows"]
     val = s["start"]
     for i, r in enumerate(rows):
-        val += r["amount"] * ease((lt - beat_at(s, i) - 0.4) / 0.45)
+        val += r["amount"] * ease((lt - row_at(s, i) - 0.4) / 0.45)
     done = lt >= tend
     # counter board
     if "_board" not in s:
@@ -783,8 +848,8 @@ def render_breakdown(s, lt, dur):
     paste_c(img, jar(val / s.get("jar_max", s["start"]) * 0.92, lt), 260, 470 + 250)
     # current object and its label
     for i, r in enumerate(rows):
-        t = beat_at(s, i)
-        nxt = beat_at(s, i + 1) if i + 1 < len(rows) else 1e9
+        t = row_at(s, i)
+        nxt = row_at(s, i + 1) if i + 1 < len(rows) else 1e9
         if lt < t or lt >= nxt + 0.2:
             continue
         q = (lt - t) / 0.35
@@ -863,6 +928,8 @@ def myth_keys(s):
         first.update(eyes="flat", mouth="wobble", pose="down", sweat=0.7, hop=False, brow=0.6)
     elif s.get("opener") == "memo":
         first.update(eyes="wide", mouth="flat", pose="down", hop=False, brow=0.4)
+    elif s.get("opener") == "call":
+        first.update(eyes="wide", mouth="open_o", pose="cheeks", hop=False, brow=0.5)
     sk = [first,
           dict(t=tsc, eyes="shocked", mouth="open_o", pose="cheeks", sweat=1, brow=1, hop=True),
           dict(t=tv, eyes="happy", mouth="grin", pose="thumbs", sweat=0, brow=0, hop=True),
@@ -885,6 +952,10 @@ def render_myth(s, lt, dur):
             mq = ease(clamp01(lt / 0.45))
             paste_c(img, memo_sprite(s.get("memo_head", "MEMO"), s.get("memo", ""), lt), 540, lerp(-200, 600, mq) if lt < 0.45 else 600,
                     (1 - out), -6 + 6 * mq)
+        elif s.get("opener") == "call":
+            mq = ease_back(clamp01(lt / 0.45), 1.3)
+            paste_c(img, call_sprite(s.get("memo_head", "NEW JOB"), s.get("memo", ""), lt), lerp(1400, 540, mq), 600,
+                    (1 - out), lerp(12, 0, mq))
         else:
             paste_c(img, gift_box(clamp01((lt - 0.3) / 0.35), lt), 540, 600, sc)
         if "_gtag" not in s:
@@ -894,7 +965,7 @@ def render_myth(s, lt, dur):
             paste_c(img, s["_gtag"], 540, 248, popscale(q, 2.0) * (1 - out))
         # confetti out of the box
         d = ImageDraw.Draw(img)
-        for i in range(18 if s.get("opener") not in ("clock", "memo") else 0):
+        for i in range(18 if s.get("opener") not in ("clock", "memo", "call") else 0):
             fq = (lt - 0.35 - (i % 6) * 0.05) / 1.3
             if 0 < fq < 1 and lt < tv:
                 ang = math.radians(-160 + i * 140 / 17)
@@ -1061,7 +1132,8 @@ if hearing:
 # ------------------------------------------------------------------ overlays
 BADGE_COLS = {"red": RED, "yellow": YEL, "green": (30, 160, 96), "blue": (54, 110, 226),
               "orange": (240, 130, 40), "purple": (128, 92, 214),
-              "pink": (226, 80, 140)}
+              "pink": (226, 80, 140), "teal": (20, 150, 160), "brown": (150, 100, 60),
+              "navy": (40, 60, 140), "lime": (118, 185, 0)}
 
 
 def badge(img, spec, gt):
@@ -1081,6 +1153,27 @@ def badge(img, spec, gt):
         spec[key] = p.get()
     a = gt / 0.4
     paste_c(img, spec[key], W / 2, 126 - (1 - ease(a)) * 120, 0.6 + 0.4 * popscale(a, 2.0), -2 + 2 * ease(a))
+
+
+def follow_banner(img, spec, s, lt):
+    """Slide field "follow_banner": {"line": n, "text": "..."} pins a FOLLOW ask under the badge from that line on."""
+    fb = s.get("follow_banner")
+    if not fb:
+        return
+    tb = beat_at(s, fb["line"])
+    if lt < tb:
+        return
+    if "_fban" not in s:
+        col = BADGE_COLS.get(spec.get("series_color", "red"), YEL)
+        a = sticker("FOLLOW", RED, 40)
+        b = sticker(fb["text"], col, 40, fg=INK if col == YEL else WHITE)
+        im = Image.new("RGBA", (a.width + b.width - 10, max(a.height, b.height)), (0, 0, 0, 0))
+        im.alpha_composite(b, (a.width - 10, (im.height - b.height) // 2))
+        im.alpha_composite(a, (0, (im.height - a.height) // 2))
+        s["_fban"] = im
+    q = (lt - tb) / 0.35
+    sc = min(1.0, 1000 / s["_fban"].width) * (0.6 + 0.4 * popscale(q, 2.0))
+    paste_c(img, s["_fban"], W / 2, 236 - (1 - ease(q)) * 60, sc)
 
 
 def caption(img, words, lt, line_dur):
@@ -1225,6 +1318,8 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
+                elif s.get("opener") == "box":
+                    add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)
                     for j in range(3):
@@ -1255,6 +1350,10 @@ def make_sfx(path, total, slides, sr=48000):
                     add(t0 + 0.1 + j * 0.11, tick, 0.5 if j % 2 else 0.3)
             elif s.get("opener") == "memo":
                 add(t0 + 0.1, swish(), 0.6); add(t0 + 0.45, pop(), 0.5); add(t0 + 0.6, sweep(1400, 500, 0.35, 2), 0.2)
+            elif s.get("opener") == "call":
+                add(t0 + 0.1, swish(), 0.6)
+                for j in range(4):
+                    add(t0 + 0.15 + j * 0.22, sweep(1300, 1500, 0.12, 8), 0.22)
             else:
                 add(t0 + 0.3, ding(), 0.35); add(t0 + 0.4, coins(), 0.35)
             add(t0 + tsc, hit(), 0.6); add(t0 + tsc, sweep(900, 300, 0.4, 3), 0.25)
@@ -1268,7 +1367,7 @@ def make_sfx(path, total, slides, sr=48000):
                 add(t0 + tl + 0.2, pop(), 0.6)
         elif k == "breakdown":
             for i, r in enumerate(s["rows"]):
-                tb = t0 + beat_at(s, i)
+                tb = t0 + row_at(s, i)
                 add(tb, pop(), 0.5)
                 if r["amount"] < 0:
                     add(tb + 0.3, swish(), 0.4); add(tb + 0.75, coins(), 0.3)
@@ -1303,6 +1402,7 @@ def frame_at(spec, slides, s, lt, prev_last):
         img = canvas
     base = img.copy()
     badge(img, spec, s["_t0"] + lt)
+    follow_banner(img, spec, s, lt)
     progress(img, slides, s, lt)
     for a, b, ws in s["_caps"]:
         if a - 0.1 <= lt < b + 0.16:
