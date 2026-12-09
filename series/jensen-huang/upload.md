@@ -125,8 +125,8 @@ Send this to a friend who follows tech news.
 Scheduled 2026-12-09 after the user's "Post them"; checked in Buffer: status scheduled, video attached.
 | Platform | Post id | dueAt |
 |---|---|---|
-| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-12T19:45:00+05:30 |
-| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-12T19:45:00+05:30 |
+| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-11T19:45:00+05:30 |
+| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-11T19:45:00+05:30 |
 
 ## Prime-time move and Part 1 repost (2026-12-09)
 The user: "Lets post the nvidia series on primetime", then "Repost part 1 too to garner more attention. I have archived it", then "For Instagram let's do it at India primetime".
@@ -136,7 +136,7 @@ Buffer's YouTube limit is 3 posts per calendar day (its error on 2026-12-09), no
 
 | Part | YouTube (7:45 PM IST) | Instagram (7:45 PM IST) |
 |---|---|---|
-| 1 (repost) | Thu 10 Dec, 6b18f39203621d50717514cf | Thu 10 Dec, 6b18f37f94ff6218564a249a |
-| 2 | Fri 11 Dec, 6b178d93633bd0885bb33f0d | Fri 11 Dec, 6b178d93ca111b1e872fc834 |
-| 3 | Sat 12 Dec, 6b18dd989deff8d778e9f8f6 | Sat 12 Dec, 6b18dd9894ff6218563fc5ed |
-All six checked scheduled in Buffer with the right video. Part 1 video served from the claude/project-thread-8zobqh branch (raw URL 200). Part 4 next: Sun 13 Dec.
+| 1 (repost) | Wed 9 Dec, 6b18f39203621d50717514cf | Wed 9 Dec, 6b18f37f94ff6218564a249a |
+| 2 | Thu 10 Dec, 6b178d93633bd0885bb33f0d | Thu 10 Dec, 6b178d93ca111b1e872fc834 |
+| 3 | Fri 11 Dec, 6b18dd989deff8d778e9f8f6 | Fri 11 Dec, 6b18dd9894ff6218563fc5ed |
+All six checked scheduled in Buffer with the right video. Part 1 video served from the claude/project-thread-8zobqh branch (raw URL 200). Part 4 next: Sat 12 Dec. The user then said "Repost today", so Part 1 moved to Wed 9 Dec and the rest moved up a day.
