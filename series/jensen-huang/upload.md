@@ -128,7 +128,15 @@ Scheduled 2026-12-09 after the user's "Post them"; checked in Buffer: status sch
 | YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-12T08:30:00+05:30 |
 | Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-11T08:30:00+05:30 |
 
-## Prime-time move (2026-12-09, the user's ask: "Lets post the nvidia series on primetime")
-Peaks found: US evening 6 to 11 PM local (Buffer, 9.6M Instagram posts; SocialPilot Shorts 7 to 9 PM ET) = 4:30 to 9:30 AM IST for the East Coast; India evening 6 to 9 PM IST (WsCube, Lilach Bullock; no own data). Own Buffer numbers: Instagram's best Reels went out at 6:30 PM IST; YouTube's best were US evenings (Sat 9 AM IST 290 views, Tue 4:30 AM IST 286).
-No single slot hits both evenings. Chosen: 8:30 AM IST (10 PM ET, 7 PM PT; near Buffer's 9 AM local top Instagram slot for India). India's 6 to 9 PM is taken on YouTube by approved Shorts.
-Moved, all checked scheduled in Buffer: Part 2 IG 6b178d93ca111b1e872fc834 and YT 6b178d93633bd0885bb33f0d to Thu 10 Dec 8:30 AM; Part 3 IG to Fri 11 Dec 8:30 AM, YT to Sat 12 Dec 8:30 AM (Friday on YouTube already holds 3 within 24 hours). Later parts: routine brief updated to 8:30 AM.
+## Prime-time move and Part 1 repost (2026-12-09)
+The user: "Lets post the nvidia series on primetime", then "Repost part 1 too to garner more attention. I have archived it", then "For Instagram let's do it at India primetime".
+Peaks found: US evening 6 to 11 PM local (Buffer, 9.6M Instagram posts; SocialPilot Shorts 7 to 9 PM ET); India evening 6 to 9 PM IST (WsCube, Lilach Bullock). Own numbers: Instagram's best Reels went out at 6:30 PM IST; YouTube's best in US evenings.
+Slots: Instagram 7:45 PM IST (India prime, between the 6:30 and 9:00 PM Reels); YouTube 8:30 AM IST (10 PM ET, 7 PM PT).
+Buffer's YouTube limit is 3 posts per calendar day (its error on 2026-12-09), not a rolling 24 hours.
+
+| Part | YouTube (8:30 AM IST) | Instagram (7:45 PM IST) |
+|---|---|---|
+| 1 (repost) | Thu 10 Dec, 6b18f39203621d50717514cf | Thu 10 Dec, 6b18f37f94ff6218564a249a |
+| 2 | Fri 11 Dec, 6b178d93633bd0885bb33f0d | Fri 11 Dec, 6b178d93ca111b1e872fc834 |
+| 3 | Sat 12 Dec, 6b18dd989deff8d778e9f8f6 | Sat 12 Dec, 6b18dd9894ff6218563fc5ed |
+All six checked scheduled in Buffer with the right video. Part 1 video served from the claude/project-thread-8zobqh branch (raw URL 200). Part 4 next: Sun 13 Dec.
