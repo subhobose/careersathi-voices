@@ -125,5 +125,10 @@ Send this to a friend who follows tech news.
 Scheduled 2026-12-09 after the user's "Post them"; checked in Buffer: status scheduled, video attached.
 | Platform | Post id | dueAt |
 |---|---|---|
-| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-11T05:00:00+05:30 |
-| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-11T05:00:00+05:30 |
+| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-12T08:30:00+05:30 |
+| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-11T08:30:00+05:30 |
+
+## Prime-time move (2026-12-09, the user's ask: "Lets post the nvidia series on primetime")
+Peaks found: US evening 6 to 11 PM local (Buffer, 9.6M Instagram posts; SocialPilot Shorts 7 to 9 PM ET) = 4:30 to 9:30 AM IST for the East Coast; India evening 6 to 9 PM IST (WsCube, Lilach Bullock; no own data). Own Buffer numbers: Instagram's best Reels went out at 6:30 PM IST; YouTube's best were US evenings (Sat 9 AM IST 290 views, Tue 4:30 AM IST 286).
+No single slot hits both evenings. Chosen: 8:30 AM IST (10 PM ET, 7 PM PT; near Buffer's 9 AM local top Instagram slot for India). India's 6 to 9 PM is taken on YouTube by approved Shorts.
+Moved, all checked scheduled in Buffer: Part 2 IG 6b178d93ca111b1e872fc834 and YT 6b178d93633bd0885bb33f0d to Thu 10 Dec 8:30 AM; Part 3 IG to Fri 11 Dec 8:30 AM, YT to Sat 12 Dec 8:30 AM (Friday on YouTube already holds 3 within 24 hours). Later parts: routine brief updated to 8:30 AM.
