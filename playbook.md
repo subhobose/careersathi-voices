@@ -107,6 +107,22 @@ What the numbers say:
 16. **Daily India money video** (the user's word, 2026-12-08: "keep it going"): one of the 3 daily videos is an India money "Is it true?" in rupees (in-hand salary, CTC, PF, tax, offer fine print), labelled India, at 6:30 PM. Make the first ones sequels to 12 LPA (6 LPA, 20 LPA, fresher vs 3 years in) and say "Part 2" on screen so the 12 LPA viewers have a reason to follow.
 17. **What would change the plan:** if a dollar video's Instagram reach stays under 20 for 3 days while India money Reels keep getting the test, move a second daily slot to India money and flag it to the user rather than doing it silently.
 
+## Midweek check (2026-12-09, Buffer read ~5:45 AM IST; Instagram refreshed Dec 9 ~5 AM IST)
+| Video | IG views / reach | IG avg watch | YT views |
+|---|---|---|---|
+| What 12 LPA really pays (Dec 7) | **1,233 / 1,046**, 5 likes, 2 saves | 10.5 s | goes out Dec 9 6:30 PM |
+| Two weeks' notice myth (Dec 8, 6:30 PM) | 185 / 139, 3 likes | 11.1 s | Dec 10 |
+| Talking about pay gets you fired? (Dec 8, 1 PM) | 112 / 98 | 9.5 s | 0 so far |
+| Job-fee scam, like videos (Dec 7) | 113 / 99 | 5.5 s | 65 |
+| Raise and tax brackets, dollars (Dec 8, 6:30 AM) | **20 / 18** | 7.7 s | **286** |
+| Salaried overtime myth (Dec 8, 9 PM) | 20 / 14 | 12.9 s | Dec 10 |
+| Offer-letter fee scam (Dec 7) | no numbers in Buffer after a day | - | - |
+Followers: 0 on both (user, Dec 8 morning); no newer count.
+
+24. **The 12 LPA Reel is the "well-viewed reel"**: past 1,200 views and still climbing two days later. Its sequels (Part 2, 3) are the best follow bet this week.
+25. **Dollar amounts split the platforms.** The tax-bracket video got 286 YouTube views but 18 Instagram reach. Keep dollar figures for videos whose main home is YouTube; for Instagram, use India money or myths with no currency (two weeks' notice, pay talk), which got the daily test at 98-139 reach.
+26. **Rule 11 update:** Instagram tested two Reels on Dec 8, not one, both workplace myths held 9-11 s. Watch share still decides who gets the test; 9 s+ is the bar.
+
 ## Turning viewers into followers (2026-12-08)
 Followers on 2026-12-08: 0 on Instagram and 0 on YouTube (user), after about 2,000 Instagram views and 1,300 YouTube views. Reach exists; nothing converts it. Likely reasons (inferred, from Buffer numbers and our specs):
 - **Almost nobody reaches the ask.** Average watch is 3-10 s on 22-28 s videos, and the follow line sits in the last 2 s. Fewer than 1 in 5 viewers ever sees it.
