@@ -125,8 +125,8 @@ Send this to a friend who follows tech news.
 Scheduled 2026-12-09 after the user's "Post them"; checked in Buffer: status scheduled, video attached.
 | Platform | Post id | dueAt |
 |---|---|---|
-| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-12T08:30:00+05:30 |
-| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-11T08:30:00+05:30 |
+| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-12T19:45:00+05:30 |
+| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-12T19:45:00+05:30 |
 
 ## Prime-time move and Part 1 repost (2026-12-09)
 The user: "Lets post the nvidia series on primetime", then "Repost part 1 too to garner more attention. I have archived it", then "For Instagram let's do it at India primetime".
