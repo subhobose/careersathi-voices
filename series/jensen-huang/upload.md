@@ -120,3 +120,9 @@ Send this to a friend who follows tech news.
 - No-sell list, June 2025, and Huang's belief that Megaspeed was not diverting chips: unite.ai (Dec 3, 2026) citing TechCrunch and his Senate testimony; wionews.com; CNBC via gadgetreview.com ("to the best of my knowledge").
 - Megaspeed denies wrongdoing: CBS News (Nov 15) and Al Jazeera (Nov 16), from Part 2.
 - Not used (one source only): learning of government probes "sometime in 2024", inspection details, $800M shipping records.
+
+## Buffer drafts (Part 3)
+| Platform | Post id | dueAt |
+|---|---|---|
+| YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-11T05:00:00+05:30 |
+| Instagram (careersathi_) | 6b18dd9894ff6218563fc5ed | 2026-12-11T05:00:00+05:30 |

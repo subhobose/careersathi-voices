@@ -7,11 +7,11 @@ Times are India time. Instagram takes all three normal Shorts today (1:00 PM, 6:
 ## 1. 1-reshipping-job-scam.mp4 (22.9 s; Instagram Wed 9 Dec 1:00 PM; YouTube Fri 11 Dec 1:00 PM)
 **YouTube title:** Real or scam? A job that pays you to reship boxes
 **YouTube description:**
-Real or Scam? #1. Verdict: scam. A "job" that has you receive parcels at home, repack them and post them on is reshipping fraud: the goods were bought with stolen cards, the paycheck never comes, and your identity can be stolen too. The US FTC says reshipping goods is never a real job. Message and company are made up. Got this offer? Don't ship. Report it (US: ReportFraud.ftc.gov). Next: Real or Scam? #2, the fake chat-app interview.
+Real or Scam? No. 1. Verdict: scam. A "job" that has you receive parcels at home, repack them and post them on is reshipping fraud: the goods were bought with stolen cards, the paycheck never comes, and your identity can be stolen too. The US FTC says reshipping goods is never a real job. Message and company are made up. Got this offer? Don't ship. Report it (US: ReportFraud.ftc.gov). Next: Real or Scam? No. 2, the fake chat-app interview.
 #shorts #jobscam #scamalert #reshippingscam #workfromhome #remotejobs #jobsearch #fakerecruiter #scamawareness #identitytheft
 
 **Instagram caption:**
-Real or Scam? #1: a job that pays you to reship boxes. Next: #2, the fake chat-app interview. Follow so you catch it.
+Real or Scam? No. 1: a job that pays you to reship boxes. Next: No. 2, the fake chat-app interview. Follow so you catch it.
 Verdict: scam. You get a "quality control" job, parcels arrive at your home, you repack them and post them to new addresses. The US FTC says the goods were bought with stolen card or bank details, the paycheck never arrives, and your personal details can be used for identity theft. "Reshipping goods is never a real job."
 Message and company are made up. Got this offer? Don't ship. Report it to your local fraud line (US: ReportFraud.ftc.gov or the Postal Inspection Service).
 Ever been offered a reship job? Comment YES or NO.
@@ -27,7 +27,7 @@ What your CTC really pays, Part 2. A ₹20 lakh CTC is not ₹1.66 lakh a month:
 #shorts #salary #ctc #inhandsalary #incometax #newtaxregime #salaryindia #personalfinance #careeradvice #jobsinindia
 
 **Instagram caption:**
-What your CTC really pays, Part 2: 20 LPA. Part 3 tomorrow: what 6 LPA pays. Follow for it.
+What your CTC really pays, Part 2: 20 LPA in-hand salary. Part 3 tomorrow: what 6 LPA pays. Follow for it.
 20 LPA is not ₹1.66 lakh a month. You take home about ₹1,12,672.
 Each month: variable pay ₹16,667 (paid only if targets are met), PF on both sides ₹20,000, income tax about ₹13,120 (new regime, 4% cess, tax on ₹17,56,900), gratuity ₹4,008 (only after 5 years), professional tax ₹200.
 Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, FY 2026-27 slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction). Your offer letter may split differently.
@@ -40,7 +40,7 @@ Sources (read 2026-12-09): businesstoday.in, Feb 1, 2026 (new-regime slabs uncha
 ## 3. 3-bad-reference-myth.mp4 (20.3 s; Instagram Wed 9 Dec 9:00 PM; Instagram-only)
 **YouTube title (not posted on YouTube):** Is it true? Your old boss can't give a bad reference
 **Instagram caption:**
-Is it true? #1: your old boss can't legally give you a bad reference. #2 tomorrow: the 6-second resume. Follow for it.
+Is it true? No. 1: your old boss can't legally give you a bad reference. No. 2 tomorrow: the 6-second resume. Follow for it.
 False in the US. No federal law limits what a former employer can say. An honest bad review of your work is legal, and "dates and title only" is a company policy, not the law. What's not OK: false statements, which can be defamation, and many states protect only good-faith references.
 UK: no one has to give a reference, but if they do it must be fair, accurate and honest. Rules elsewhere differ.
 Would your old boss praise you? Comment YES or NO.
@@ -59,3 +59,16 @@ Sources (read 2026-12-09): shrm.org (2018, no federal law on references; state q
 
 ## Nvidia Part 3 (series/jensen-huang/part-3.mp4, 24.3 s; Instagram and YouTube Fri 11 Dec 5:00 AM)
 Captions and sources are in series/jensen-huang/upload.md.
+
+Captions write "No. 1" rather than "#1", because Instagram reads "#1" as a hashtag and the caption must carry exactly 5.
+
+## Buffer drafts (made 2026-12-09 ~10:18 AM IST; drafts only, nothing scheduled)
+| Video | Platform | Post id | dueAt |
+|---|---|---|---|
+| 1 Reshipping scam | Instagram | 6b18dd77ee4647a4ea5ae37f | 2026-12-09T13:00:00+05:30 |
+| 2 What 20 LPA pays | Instagram | 6b18dd966c8b830c75fc767d | 2026-12-09T18:30:00+05:30 |
+| 3 Bad reference myth | Instagram (Instagram-only) | 6b18dd979deff8d778e9f88a | 2026-12-09T21:00:00+05:30 |
+| Nvidia Part 3 | Instagram | 6b18dd9894ff6218563fc5ed | 2026-12-11T05:00:00+05:30 |
+| Nvidia Part 3 | YouTube | 6b18dd989deff8d778e9f8f6 | 2026-12-11T05:00:00+05:30 |
+| 1 Reshipping scam | YouTube | 6b18dd989deff8d778e9f93a | 2026-12-11T13:00:00+05:30 |
+| 2 What 20 LPA pays | YouTube | 6b18dd99ee4647a4ea5afe63 | 2026-12-11T21:00:00+05:30 |
