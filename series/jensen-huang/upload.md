@@ -131,10 +131,10 @@ Scheduled 2026-12-09 after the user's "Post them"; checked in Buffer: status sch
 ## Prime-time move and Part 1 repost (2026-12-09)
 The user: "Lets post the nvidia series on primetime", then "Repost part 1 too to garner more attention. I have archived it", then "For Instagram let's do it at India primetime".
 Peaks found: US evening 6 to 11 PM local (Buffer, 9.6M Instagram posts; SocialPilot Shorts 7 to 9 PM ET); India evening 6 to 9 PM IST (WsCube, Lilach Bullock). Own numbers: Instagram's best Reels went out at 6:30 PM IST; YouTube's best in US evenings.
-Slots: Instagram 7:45 PM IST (India prime, between the 6:30 and 9:00 PM Reels); YouTube 8:30 AM IST (10 PM ET, 7 PM PT).
+Slots: 7:45 PM IST on both (India prime, between the 6:30 and 9:00 PM posts). The user, for YouTube: "Same for yt. We'll change it once we move back to us".
 Buffer's YouTube limit is 3 posts per calendar day (its error on 2026-12-09), not a rolling 24 hours.
 
-| Part | YouTube (8:30 AM IST) | Instagram (7:45 PM IST) |
+| Part | YouTube (7:45 PM IST) | Instagram (7:45 PM IST) |
 |---|---|---|
 | 1 (repost) | Thu 10 Dec, 6b18f39203621d50717514cf | Thu 10 Dec, 6b18f37f94ff6218564a249a |
 | 2 | Fri 11 Dec, 6b178d93633bd0885bb33f0d | Fri 11 Dec, 6b178d93ca111b1e872fc834 |
