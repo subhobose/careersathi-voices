@@ -62,7 +62,8 @@ Captions and sources are in series/jensen-huang/upload.md.
 
 Captions write "No. 1" rather than "#1", because Instagram reads "#1" as a hashtag and the caption must carry exactly 5.
 
-## Buffer drafts (made 2026-12-09 ~10:18 AM IST; drafts only, nothing scheduled)
+## Buffer posts (drafts made 2026-12-09 ~10:18 AM IST; scheduled ~11:00 AM IST after the user's "Post them")
+All 7 checked in Buffer's scheduled list: status scheduled, right channel, right time, video attached.
 | Video | Platform | Post id | dueAt |
 |---|---|---|---|
 | 1 Reshipping scam | Instagram | 6b18dd77ee4647a4ea5ae37f | 2026-12-09T13:00:00+05:30 |

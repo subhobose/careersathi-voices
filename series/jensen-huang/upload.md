@@ -121,7 +121,8 @@ Send this to a friend who follows tech news.
 - Megaspeed denies wrongdoing: CBS News (Nov 15) and Al Jazeera (Nov 16), from Part 2.
 - Not used (one source only): learning of government probes "sometime in 2024", inspection details, $800M shipping records.
 
-## Buffer drafts (Part 3)
+## Buffer posts (Part 3)
+Scheduled 2026-12-09 after the user's "Post them"; checked in Buffer: status scheduled, video attached.
 | Platform | Post id | dueAt |
 |---|---|---|
 | YouTube (CareerSathi) | 6b18dd989deff8d778e9f8f6 | 2026-12-11T05:00:00+05:30 |
