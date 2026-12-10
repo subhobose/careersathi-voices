@@ -66,7 +66,7 @@ Captions and sources are in series/jensen-huang/upload.md.
 
 Captions write "No. 2" rather than "#2", because Instagram reads "#2" as a hashtag and the caption must carry exactly 5.
 
-## Buffer drafts (made 2026-12-10 ~10:12 AM IST; drafts only, nothing scheduled)
+## Buffer posts (drafts made 2026-12-10 ~10:12 AM IST; all 8 scheduled ~11:39 AM IST after the user's "Post them")
 | Video | Platform | Post id | dueAt |
 |---|---|---|---|
 | 1 WhatsApp interview scam | Instagram | 6b1a2d89daef79825d7b1d50 | 2026-12-10T13:00:00+05:30 |
@@ -77,4 +77,4 @@ Captions write "No. 2" rather than "#2", because Instagram reads "#2" as a hasht
 | Nvidia Part 4 | YouTube | 6b1a2daa263843d08b3f687c | 2026-12-12T19:45:00+05:30 |
 | Nvidia Part 4 | Instagram | 6b1a2dab263843d08b3f687d | 2026-12-12T19:45:00+05:30 |
 | 3 Six-second resume | YouTube | 6b1a2daa563a660e279abb14 | 2026-12-13T11:00:00+05:30 |
-Buffer's limit is 10 scheduled posts and 8 were already scheduled at 10 AM; Dec 10's three already-scheduled posts free their places as they go out (1:00, 7:45 and 9:00 PM).
+All 8 were accepted as scheduled; Buffer did not enforce the expected 10-post limit (16 scheduled, none in error, checked by list_posts at ~11:40 AM IST).
