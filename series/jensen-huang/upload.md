@@ -174,3 +174,10 @@ Send this to a friend who follows tech news.
 - Nvidia's response: NYT reprint (spokesman John Rizzo, "Jensen's interactions with Ms. Huang are not unusual or unexpected"); ibtimes.co.uk ("were not unusual"). TweakTown quotes another line ("Meetings with customers are part of a CEO's job").
 - China's embassy, "groundless smears": NYT reprint and IBTimes UK. Alice Huang did not respond: both.
 - Left out: Megaspeed's outside counsel (paraphrase only), the affair and any private-life detail, anything implying espionage happened.
+
+## Buffer drafts (Part 4)
+Drafts made 2026-12-10, nothing scheduled.
+| Platform | Post id | dueAt |
+|---|---|---|
+| YouTube (CareerSathi) | 6b1a2daa263843d08b3f687c | 2026-12-12T19:45:00+05:30 |
+| Instagram (careersathi_) | 6b1a2dab263843d08b3f687d | 2026-12-12T19:45:00+05:30 |

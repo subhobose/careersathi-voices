@@ -65,3 +65,16 @@ Sources (read 2026-12-10): The Ladders 2012 eye-tracking study (copy hosted at b
 Captions and sources are in series/jensen-huang/upload.md.
 
 Captions write "No. 2" rather than "#2", because Instagram reads "#2" as a hashtag and the caption must carry exactly 5.
+
+## Buffer drafts (made 2026-12-10 ~10:12 AM IST; drafts only, nothing scheduled)
+| Video | Platform | Post id | dueAt |
+|---|---|---|---|
+| 1 WhatsApp interview scam | Instagram | 6b1a2d89daef79825d7b1d50 | 2026-12-10T13:00:00+05:30 |
+| 2 What 6 LPA pays | Instagram | 6b1a2da8daef79825d7b277f | 2026-12-10T18:30:00+05:30 |
+| 3 Six-second resume | Instagram | 6b1a2da8263843d08b3f6869 | 2026-12-10T21:00:00+05:30 |
+| 1 WhatsApp interview scam | YouTube | 6b1a2da9c0e3979f17c6c5f2 | 2026-12-12T11:00:00+05:30 |
+| 2 What 6 LPA pays | YouTube | 6b1a2da9eaf8fcd7aca50df7 | 2026-12-12T16:00:00+05:30 |
+| Nvidia Part 4 | YouTube | 6b1a2daa263843d08b3f687c | 2026-12-12T19:45:00+05:30 |
+| Nvidia Part 4 | Instagram | 6b1a2dab263843d08b3f687d | 2026-12-12T19:45:00+05:30 |
+| 3 Six-second resume | YouTube | 6b1a2daa563a660e279abb14 | 2026-12-13T11:00:00+05:30 |
+Buffer's limit is 10 scheduled posts and 8 were already scheduled at 10 AM; Dec 10's three already-scheduled posts free their places as they go out (1:00, 7:45 and 9:00 PM).
