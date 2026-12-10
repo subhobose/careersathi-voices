@@ -1,0 +1,102 @@
+{
+ "title": "Real or scam? A job interview held all on WhatsApp",
+ "series": "REAL OR SCAM? #2",
+ "series_color": "maroon",
+ "room": "kitchen",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "id",
+   "id_label": "YOUR ID",
+   "id_stamp": "DON'T SEND",
+   "contact": "HR Team (Recruiter)",
+   "status": "online",
+   "messages": [
+    "Hi! You're shortlisted. Interview here on WhatsApp?",
+    "Great answers. You're selected!",
+    "Send a photo of your ID card for HR paperwork.",
+    "And your bank details for salary."
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 0,
+     "label": "Chat-only interview",
+     "line": 2
+    },
+    {
+     "msg": 1,
+     "label": "Hired in minutes",
+     "line": 3
+    },
+    {
+     "msg": 2,
+     "label": "ID + bank asks",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#3 tomorrow: the login-stealing link"
+   },
+   "lines": [
+    [
+     1.0,
+     "Real or scam? A WhatsApp job interview."
+    ],
+    [
+     1.0,
+     "Scam. Real employers don't ask for your I D before they hire you.",
+     0.2,
+     "Scam. Real employers don't ask for your ID before they hire you."
+    ],
+    [
+     1.0,
+     "The interview is text only, in a chat app.",
+     0.15
+    ],
+    [
+     1.0,
+     "You're hired in minutes, with no real interview.",
+     0.15
+    ],
+    [
+     1.0,
+     "Then they want your I D and bank details. That's identity theft.",
+     0.15,
+     "Then they want your ID and bank details. That's identity theft."
+    ],
+    [
+     1.0,
+     "Tomorrow, scam number three. Follow so you catch it.",
+     0.1
+    ],
+    [
+     1.0,
+     "Got this chat? Stop, and report it.",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Stop. Report it.",
+    "line": 6
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever had a *WhatsApp* job offer?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Real or scam #3",
+   "follow_sub": "Follow so you don't miss it",
+   "lines": [
+    [
+     1.0,
+     "Had one? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

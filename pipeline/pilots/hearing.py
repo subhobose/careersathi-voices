@@ -9,6 +9,7 @@ Scenes (registered in make_cartoon.RENDER):
                  dates    two calendar pages with stamps (e.g. QUIT / BACK) and an arrow label
                  gavel    a gavel slams on its block under a plaque (e.g. U.S. SENATE / DEC 3, 2026)
                  quote    a paper card with a header, an exact quote typed on word by word, and its source
+                          ("type_line": the line the quote is spoken on, when the card shows up a line earlier)
                  file     a case-file folder with a blank silhouette (no face), a name and a role,
                           plus an optional sticker with an attributed claim
                  question a big question-mark board with one line
@@ -462,11 +463,12 @@ def render_card(img, s, i, c, lt, t0, t1):
             paste_c(img, s[key], 800, CARD_Y + 120, 1.5 - 0.5 * popscale((lt - th - 0.25) / 0.3, 2.0), 0, al)
     elif ty == "quote":
         words = plain(c["text"]).split()
-        a, b, ws = s["_caps"][c["line"]]
+        tline = c.get("type_line", c["line"])   # the line the quote is spoken on, if later than the card
+        a, b, ws = s["_caps"][tline]
         off = c.get("quote_from_word", 0)       # caption words before the quote ("His testimony:")
         n = 0
         for k in range(len(words)):
-            if lt >= word_time(s, c["line"], off + k) - 0.03:
+            if lt >= word_time(s, tline, off + k) - 0.03:
                 n = k + 1
         key = f"_q{i}_{n}"
         if key not in s:

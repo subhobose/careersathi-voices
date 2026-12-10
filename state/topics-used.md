@@ -14,3 +14,7 @@
 - 2026-12-09: Is it true? #1 Your old boss can't give you a bad reference (US: no federal law, defamation for lies; UK fair and accurate), cartoon
 - 2026-12-09: What your CTC really pays, Part 2: 20 LPA, about ₹1,12,672 in hand (India), cartoon
 - 2026-12-09: Nvidia hearings Part 3, the chip worry (series)
+- 2026-12-10: Real or scam? #2 A job interview held all on WhatsApp that asks for ID and bank details (identity theft; FTC, ITRC), cartoon
+- 2026-12-10: What your CTC really pays, Part 3: 6 LPA, about ₹37,597 in hand, tax nil (India), cartoon
+- 2026-12-10: Is it true? #2 Recruiters skim your resume in 6 seconds (mostly true for the first skim; Ladders 2012 and 2018), cartoon
+- 2026-12-10: Nvidia hearings Part 4, the report that lit the fuse (series)

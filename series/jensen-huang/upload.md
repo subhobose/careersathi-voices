@@ -140,3 +140,37 @@ Buffer's YouTube limit is 3 posts per calendar day (its error on 2026-12-09), no
 | 2 | Thu 10 Dec, 6b178d93633bd0885bb33f0d | Thu 10 Dec, 6b178d93ca111b1e872fc834 |
 | 3 | Fri 11 Dec, 6b18dd989deff8d778e9f8f6 | Fri 11 Dec, 6b18dd9894ff6218563fc5ed |
 All six checked scheduled in Buffer with the right video. Part 1 video served from the claude/project-thread-8zobqh branch (raw URL 200). Part 4 next: Sat 12 Dec. The user then said "Repost today", so Part 1 moved to Wed 9 Dec and the rest moved up a day.
+
+
+# Part 4: the report that lit the fuse (2026-12-10)
+File: part-4.mp4 (23.4 s, 1080x1920; spec part-4.json). Magenta badge, newspaper-quote opening. Note on every frame: "Based on public testimony and reporting".
+
+Script (captions):
+1. Oct 29: a New York Times report.
+2. U.S. officials had concluded that she was a Chinese intelligence asset.
+3. No one has been charged. What she passed on, if anything, is unclear.
+4. Nvidia's spokesman: “Jensen's interactions with Ms. Huang are not unusual or unexpected.”
+5. China's embassy called it smears.
+6. So what did he later tell the Senate?
+7. Part 4. Follow for Part 5.
+
+## YouTube
+**Title:** The Nvidia hearings, Part 4: the report that lit the fuse
+**Description:**
+On Oct 29, 2026 The New York Times reported, citing unnamed people briefed on classified intelligence, that U.S. officials had concluded Alice Huang was a Chinese intelligence asset. It was unclear whether that view had since changed or what she passed on, if anything, and no one has been charged. Nvidia's spokesman told the Times: "Jensen's interactions with Ms. Huang are not unusual or unexpected." China's embassy called the report smears; Alice Huang did not respond. Cartoon; based on public testimony and reporting. Part 5 next: what he told the Senate.
+#shorts #nvidia #jensenhuang #megaspeed #newyorktimes #aichips #senatehearing #technews #semiconductors #bigtech
+
+## Instagram
+The Nvidia hearings, Part 4: the report that lit the fuse. Part 5 next: what he told the Senate.
+On Oct 29, 2026, The New York Times reported that U.S. officials had concluded Alice Huang was a Chinese intelligence asset, citing unnamed people briefed on classified intelligence. No one has been charged, and what she passed on, if anything, is unclear. Nvidia: his interactions with her are "not unusual or unexpected." China's embassy called it smears; Alice Huang did not respond.
+Told from the public record: reporting by The New York Times, TweakTown and IBTimes UK.
+How much weight do you give unnamed sources? Comment below.
+Send this to a friend who follows tech news.
+#nvidia #jensenhuang #technews #aichips #newyorktimes
+
+## Sources checked (2026-12-10)
+- The NYT report (Oct 29, 2026), "U.S. officials had concluded that she was a Chinese intelligence asset", unnamed people briefed on classified intelligence, unclear whether the assessment was updated: GV Wire reprint of the NYT; ibtimes.co.uk (Oct 30, "concluded that she was a Chinese intelligence asset"); tweaktown.com (Oct 29, cites nytimes.com/2026/10/29, unnamed sources).
+- No charges and unproven: TweakTown ("the claims remain unconfirmed"); no source mentions charges; the NYT says it is not clear what she passed along, if anything.
+- Nvidia's response: NYT reprint (spokesman John Rizzo, "Jensen's interactions with Ms. Huang are not unusual or unexpected"); ibtimes.co.uk ("were not unusual"). TweakTown quotes another line ("Meetings with customers are part of a CEO's job").
+- China's embassy, "groundless smears": NYT reprint and IBTimes UK. Alice Huang did not respond: both.
+- Left out: Megaspeed's outside counsel (paraphrase only), the affair and any private-life detail, anything implying espionage happened.

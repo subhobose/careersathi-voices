@@ -69,3 +69,19 @@ date, title, format, YT views, IG views, IG avg watch (s), saves, shares
 - 2026-12-09, Nvidia hearings Part 1, cartoon series, 0 (too early), too early, -, -, -
 Held viewers longest: cartoon "Is it true?" work-rights myths (overtime 12.9 s, notice 11.1 s, pay talk 9.5 s), all above the 9 s bar; the 12 LPA salary Reel is still the reach outlier (1,233 views, 10.5 s, 2 saves, 6x any other Reel). Scam phone Reels hold less (like-videos 5.5 s). Hook style that holds: a yes/no claim about the viewer's own pay or job rights. Slot: the 6:30 PM Reels lead reach two days running (12 LPA, notice).
 2026-12-09 tried: series episode numbers on the badge, an on-screen FOLLOW banner naming tomorrow's episode at about 80% of runtime, and CTC Part 2 (20 LPA) at 6:30 PM, because 12 LPA reached 1,233 with 10.5 s watch while every other Reel sits under 200 views and no follows show; result of yesterday's try: none recorded (this is the first tried line).
+
+## Buffer snapshot, read 2026-12-10 ~10:00 AM IST (last 7 days; posts under 24 h old marked too early)
+date, title, format, YT views, IG views, IG avg watch (s), saves, shares
+- 2026-12-09, Real or Scam? #1 reshipping, cartoon Real or Scam?, - (YT Dec 11), 175 (reach 151), 10.23, 0, 0
+- 2026-12-09, What your CTC really pays Part 2, 20 LPA (₹), cartoon Is it true?, - (YT later), 1580 (reach 1294), 9.82, 3, 0
+- 2026-12-09, Is it true? #1 bad references ($), cartoon Is it true?, - (YT later), 171 (reach 141), 9.11, 0, 0
+- 2026-12-09, Nvidia hearings Part 1 (repost, 7:45 PM IST), cartoon series, 0 (too early), 195 (reach 153), 12.33, 0, 0
+- 2026-12-09, Nvidia hearings Part 1 (first post, 5:30 AM IST), cartoon series, 42, archived, -, -, -
+- 2026-12-09, What 12 LPA really pays, YouTube copy (6:30 PM), cartoon Is it true?, 0 (too early), -, -, -, -
+- 2026-12-08, Talking pay gets you fired? ($), cartoon Is it true?, 80, 130, 9.21, 0, 0
+- 2026-12-08, Two weeks' notice, cartoon Is it true?, - (YT 1 PM today), 215, 10.81, 0, 0
+- 2026-12-08, Salaried = no overtime? ($), cartoon Is it true?, - (YT 9 PM today), 140, 10.40, 0, 0
+- 2026-12-07, What 12 LPA really pays (₹), cartoon Is it true?, 0 (too early), 1244 (reach 1048), 10.53, 2, 0
+- 2026-12-07, Raise and tax brackets ($), cartoon Is it true?, 294, 32, 8.17, 0, 0
+Held viewers longest: Nvidia Part 1 repost (12.3 s on Instagram), then the work-rights and scam cartoons at 9.1-10.8 s. Reach: the CTC salary run again, 20 LPA passed 12 LPA (1,580 views, 3 saves) in under a day; every other Reel sits at 130-215. Hook that wins: an Indian in-hand salary number. Slot: 6:30 PM led reach for the third day running.
+2026-12-10 tried: CTC Part 3 (6 LPA) stays at 6:30 PM, and Real or Scam? #2 is told as an Indian WhatsApp "interview" with no currency, because the two CTC Reels are the only ones past 1,000 views and Instagram leans India (rule 22); result of yesterday's try: better for the CTC run (20 LPA 1,580 views vs 12 LPA's 1,233 in its first two days), too early for the FOLLOW banner since Buffer shows no follower numbers.

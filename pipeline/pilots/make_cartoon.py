@@ -200,6 +200,63 @@ def box_sprite(label, stamp_q=0.0, stamp="STOLEN"):
     return im
 
 
+def id_sprite(label, stamp_q=0.0, stamp="DON'T SEND"):
+    """A cartoon ID card for the phone opener (spec "opener": "id"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 300, 230, 150)
+    p.rr(-200, -120, 200, 120, 22, (206, 228, 250), ow=9)
+    p.rr(-200, -120, 200, -64, 22, (150, 30, 60), ow=0)
+    p.rr(-200, -86, 200, -64, 0, (150, 30, 60), ow=0)
+    p.line([(-200, -64), (200, -64)], OUT, 6)
+    p.text(0, -92, "ID CARD", 34, WHITE)
+    p.rr(-176, -44, -66, 92, 10, (240, 244, 250), ow=5)
+    p.ell(-121, -2, 26, 26, (150, 156, 176), ow=0)
+    p.ell(-121, 66, 42, 26, (150, 156, 176), ow=0)
+    p.rr(-176, 60, -66, 92, 0, (240, 244, 250), ow=0)
+    p.rr(-176, -44, -66, 92, 10, (0, 0, 0, 0), ow=5)
+    p.text(-40, -18, label, 34, INK, anchor="lm")
+    p.text(-40, 30, "No. 4821 0937", 28, (90, 86, 110), face=REG, anchor="lm")
+    p.line([(-40, 74), (150, 74)], (160, 170, 190), 6)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 150, w=200)
+    return im
+
+
+def resume_sprite(head, t):
+    """A resume page with a stopwatch counting 6 to 1 and an eye skimming it (spec "opener": "resume")."""
+    p = Pen(560, 560, 280, 280)
+    p.rr(-200, -200, 222, 244, 10, mix((236, 214, 170), OUT, 0.35), ow=0)
+    p.rr(-210, -210, 212, 234, 10, (255, 253, 246), ow=9)
+    p.rr(-186, -186, 188, -120, 8, (0, 160, 205), ow=0)
+    p.text(0, -153, head, 40, WHITE)
+    y = -84
+    for k in range(4):
+        p.rr(-176, y, -60, y + 16, 6, (0, 160, 205), ow=0)
+        for j in range(2):
+            p.line([(-176, y + 40 + j * 24), (170 - ((k + j) % 3) * 50, y + 40 + j * 24)], (200, 196, 184), 7)
+        y += 76
+    n = max(1, 6 - int(t / 0.38))
+    sx, sy = 170, -196
+    p.ell(sx, sy, 62, 62, (255, 252, 240), ow=8)
+    p.rr(sx - 12, sy - 88, sx + 12, sy - 60, 4, OUT, ow=0)
+    p.text(sx, sy + 4, f"{n}s", 50, RED)
+    ex = -60 + 120 * math.sin(t * 5)
+    p.ell(ex, 214, 54, 30, WHITE, ow=7)
+    p.ell(ex + 10 * math.cos(t * 5), 214, 18, 18, INK, ow=0)
+    return p.get().rotate(2 * math.sin(t * 2.4), resample=Image.BICUBIC)
+
+
+def envelope_sprite():
+    """An open envelope the offer letter rises out of (spec "opener": "envelope")."""
+    p = Pen(860, 360, 430, 180)
+    p.rr(-400, -140, 400, 160, 18, (240, 226, 196), ow=9)
+    p.poly([(-400, -140), (0, 60), (400, -140)], (226, 208, 172), ow=8)
+    p.poly([(-400, 160), (-40, -20), (40, -20), (400, 160)], (232, 216, 182), ow=7)
+    p.ell(0, 40, 40, 40, (204, 150, 10), ow=6)
+    p.text(0, 44, "₹", 44, WHITE)
+    return p.get()
+
+
 def call_sprite(head, text, t):
     """An incoming-call card for the myth opener (spec "opener": "call")."""
     p = Pen(560, 520, 280, 260)
@@ -497,6 +554,15 @@ def render_phone(s, lt, dur):
             rot = lerp(-24, -6, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, box_sprite(s.get("box", "YOU"), sq, s.get("box_stamp", "STOLEN")), x + 20, 230, 0.72 * (1 - out_q), rot)
+    # opener: an ID card slides in and gets stamped at the verdict (spec "opener": "id")
+    elif s.get("opener") == "id":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-20, -7, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, id_sprite(s.get("id_label", "YOUR ID"), sq, s.get("id_stamp", "DON'T SEND")), x + 10, 220, 0.74 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -659,7 +725,16 @@ def render_offer(s, lt, dur):
     droop = ease((lt - ta) / 0.5) if lt >= ta else 0
     rot = (-10 * (1 - ease(a)) - 2) + 7 * droop
     sc = 0.5 + 0.5 * popscale(a, 1.6)
-    paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop, sc, rot)
+    if s.get("opener") == "envelope":
+        rq = ease(clamp01((lt - 0.05) / 0.55))
+        paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop + 260 * (1 - rq), 1.0, rot * rq)
+        eq = ease(clamp01((lt - 0.55) / 0.45))
+        if eq < 1:
+            if "_env" not in s:
+                s["_env"] = envelope_sprite()
+            paste_c(img, s["_env"], LX + LW / 2, LY + LH - 60 + 900 * eq, 1.0, 6 * eq)
+    else:
+        paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop, sc, rot)
     for i, (x, y, ph) in enumerate(((180, 210, 0.0), (900, 260, 0.2), (150, 640, 0.35), (930, 700, 0.1))):
         q = (lt - 0.35 - ph) / 0.9
         if 0 < q < 1 and lt < ta:
@@ -930,6 +1005,8 @@ def myth_keys(s):
         first.update(eyes="wide", mouth="flat", pose="down", hop=False, brow=0.4)
     elif s.get("opener") == "call":
         first.update(eyes="wide", mouth="open_o", pose="cheeks", hop=False, brow=0.5)
+    elif s.get("opener") == "resume":
+        first.update(eyes="wide", mouth="wobble", pose="down", hop=False, brow=0.6, sweat=0.5)
     sk = [first,
           dict(t=tsc, eyes="shocked", mouth="open_o", pose="cheeks", sweat=1, brow=1, hop=True),
           dict(t=tv, eyes="happy", mouth="grin", pose="thumbs", sweat=0, brow=0, hop=True),
@@ -956,6 +1033,10 @@ def render_myth(s, lt, dur):
             mq = ease_back(clamp01(lt / 0.45), 1.3)
             paste_c(img, call_sprite(s.get("memo_head", "NEW JOB"), s.get("memo", ""), lt), lerp(1400, 540, mq), 600,
                     (1 - out), lerp(12, 0, mq))
+        elif s.get("opener") == "resume":
+            mq = ease_back(clamp01(lt / 0.45), 1.3)
+            paste_c(img, resume_sprite(s.get("memo_head", "RESUME"), lt if lt < tsc + 1.2 else tsc + 1.2), 540, lerp(1500, 610, mq),
+                    (1 - out), lerp(-10, 0, mq))
         else:
             paste_c(img, gift_box(clamp01((lt - 0.3) / 0.35), lt), 540, 600, sc)
         if "_gtag" not in s:
@@ -965,7 +1046,7 @@ def render_myth(s, lt, dur):
             paste_c(img, s["_gtag"], 540, 248, popscale(q, 2.0) * (1 - out))
         # confetti out of the box
         d = ImageDraw.Draw(img)
-        for i in range(18 if s.get("opener") not in ("clock", "memo", "call") else 0):
+        for i in range(18 if s.get("opener") not in ("clock", "memo", "call", "resume") else 0):
             fq = (lt - 0.35 - (i % 6) * 0.05) / 1.3
             if 0 < fq < 1 and lt < tv:
                 ang = math.radians(-160 + i * 140 / 17)
@@ -1133,7 +1214,8 @@ if hearing:
 BADGE_COLS = {"red": RED, "yellow": YEL, "green": (30, 160, 96), "blue": (54, 110, 226),
               "orange": (240, 130, 40), "purple": (128, 92, 214),
               "pink": (226, 80, 140), "teal": (20, 150, 160), "brown": (150, 100, 60),
-              "navy": (40, 60, 140), "lime": (118, 185, 0)}
+              "navy": (40, 60, 140), "lime": (118, 185, 0),
+              "maroon": (150, 30, 60), "gold": (204, 150, 10), "cyan": (0, 160, 205), "magenta": (186, 40, 170)}
 
 
 def badge(img, spec, gt):
@@ -1318,7 +1400,7 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
-                elif s.get("opener") == "box":
+                elif s.get("opener") in ("box", "id"):
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)
@@ -1337,6 +1419,8 @@ def make_sfx(path, total, slides, sr=48000):
         elif k == "offer":
             sk, ta, tg = offer_keys(s)
             add(t0, pop(), 0.8); add(t0 + 0.05, boing(), 0.45)
+            if s.get("opener") == "envelope":
+                add(t0 + 0.05, swish(), 0.6); add(t0 + 0.6, swish(), 0.4)
             add(t0 + 0.45, sweep(800, 1600, 0.25, 4), 0.25)
             add(t0 + 0.5, ding(), 0.3)
             add(t0 + tg, sweep(600, 1200, 0.4, 2), 0.2)
@@ -1350,6 +1434,10 @@ def make_sfx(path, total, slides, sr=48000):
                     add(t0 + 0.1 + j * 0.11, tick, 0.5 if j % 2 else 0.3)
             elif s.get("opener") == "memo":
                 add(t0 + 0.1, swish(), 0.6); add(t0 + 0.45, pop(), 0.5); add(t0 + 0.6, sweep(1400, 500, 0.35, 2), 0.2)
+            elif s.get("opener") == "resume":
+                add(t0 + 0.1, swish(), 0.6)
+                for j in range(6):
+                    add(t0 + 0.2 + j * 0.38, tick, 0.5)
             elif s.get("opener") == "call":
                 add(t0 + 0.1, swish(), 0.6)
                 for j in range(4):
