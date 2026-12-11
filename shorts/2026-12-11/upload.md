@@ -62,3 +62,14 @@ Send this to a friend who just switched jobs.
 - Login link: malwarebytes.com (Apr 3, 2026: fake recruiter scheduling and sign-in pages, codes relayed live, "Never enter your passwords on a scheduling page"); consumer.ftc.gov (Jul 7, 2025: recruiters generally email from a corporate account) and its phishing guide (contact the company through a site you know is real).
 - 30 LPA: slabs unchanged for FY 2026-27 (moneylife.in, scroll.in, zeebiz.com); same assumptions and method as Parts 1-3.
 - PF: pib.gov.in / epfindia.gov.in press release, Jan 19, 2025; freepressjournal.in, Jul 13, 2026; upstox.com, May 25, 2026; business-standard.com, 2017 (UAN doesn't change).
+
+## Buffer drafts (saved as drafts, not scheduled)
+
+| Video | Platform | Post id | dueAt |
+|---|---|---|---|
+| 1 login-link job scam | Instagram | 6b1b7f3df8a960ad80e9f95b | 2026-12-11T13:00:00+05:30 |
+| 1 login-link job scam | YouTube | 6b1b7f3e04d05f6a736dcdbc | 2026-12-14T13:00:00+05:30 |
+| 2 what 30 LPA really pays | Instagram | 6b1b7f3e8bef3245b357951a | 2026-12-11T18:30:00+05:30 |
+| 2 what 30 LPA really pays | YouTube | 6b1b7f3f04d05f6a736dcdbf | 2026-12-13T16:00:00+05:30 |
+| 3 switch jobs lose PF myth | Instagram | 6b1b7f3f661563a3c283bfdb | 2026-12-11T21:00:00+05:30 |
+| 3 switch jobs lose PF myth | YouTube | 6b1b7f408bef3245b357951b | 2026-12-14T21:00:00+05:30 |

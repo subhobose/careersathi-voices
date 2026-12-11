@@ -215,3 +215,10 @@ Send this to a friend who follows tech news.
 - "It did not raise a red flag": defenseone.com; sfstandard.com (Dec 3).
 - Bipartisan pushback: fortune.com (Dec 3: Sen. Ricketts and Sen. Warren); cyprus-mail.com (Dec 4, "bipartisan rebuke").
 - Not used: "misled colleagues" (Reuters' own earlier reporting, not his testimony); "I did not volunteer my affairs to the board" (Fortune only); his affair with an Nvidia executive (another person's private life, left out per the outline).
+
+### Part 5 Buffer drafts (saved as drafts, not scheduled)
+
+| Platform | Post id | dueAt |
+|---|---|---|
+| Instagram | 6b1b7f40661563a3c283c0dc | 2026-12-13T19:45:00+05:30 |
+| YouTube | 6b1b7f41623bb2854048e7a6 | 2026-12-13T19:45:00+05:30 |
