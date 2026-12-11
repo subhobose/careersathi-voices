@@ -222,6 +222,48 @@ def id_sprite(label, stamp_q=0.0, stamp="DON'T SEND"):
     return im
 
 
+def login_sprite(label, stamp_q=0.0, stamp="FAKE PAGE"):
+    """A fake sign-in card for the phone opener (spec "opener": "login"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 380, 230, 190)
+    p.rr(-200, -160, 200, 170, 24, (250, 250, 255), ow=9)
+    p.rr(-200, -160, 200, -96, 24, (40, 150, 90), ow=0)
+    p.rr(-200, -120, 200, -96, 0, (40, 150, 90), ow=0)
+    p.line([(-200, -96), (200, -96)], OUT, 6)
+    p.text(0, -128, label, 32, WHITE)
+    p.rr(-170, -70, 170, -20, 10, WHITE, ow=5)
+    p.text(-150, -45, "Email", 26, (150, 156, 176), face=REG, anchor="lm")
+    p.rr(-170, 2, 170, 52, 10, WHITE, ow=5)
+    for k in range(7):
+        p.ell(-140 + k * 30, 27, 8, 8, INK, ow=0)
+    p.rr(-170, 80, 170, 140, 16, (54, 110, 226), ow=6)
+    p.text(0, 110, "SIGN IN", 32, WHITE)
+    p.rr(130, -60, 166, -28, 4, (255, 196, 61), ow=4)
+    p.arc(148, -60, 12, 14, 180, 360, OUT, 5)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 190, w=200)
+    return im
+
+
+def passbook_sprite(head, text, t):
+    """A PF passbook that opens to show its balance (spec "opener": "passbook")."""
+    p = Pen(560, 480, 280, 240)
+    p.rr(-236, -186, 246, 214, 14, mix((30, 110, 170), OUT, 0.4), ow=0)
+    p.rr(-246, -196, 236, 204, 14, (30, 110, 170), ow=9)
+    p.rr(-226, -176, 216, 184, 8, (250, 248, 236), ow=5)
+    p.line([(-5, -176), (-5, 184)], (200, 196, 184), 6)
+    p.text(-115, -130, head, 34, (30, 110, 170))
+    for k in range(4):
+        p.line([(-200, -70 + k * 50), (-30, -70 + k * 50)], (200, 196, 184), 5)
+    y = -110
+    for ln in wrap_words(text, 9)[:3]:
+        p.text(110, y, ln, 40, INK)
+        y += 56
+    p.rr(30, 90, 190, 150, 12, (255, 196, 61), ow=5)
+    p.text(110, 120, "UAN", 34, INK)
+    return p.get().rotate(3 * math.sin(t * 2.2), resample=Image.BICUBIC)
+
+
 def resume_sprite(head, t):
     """A resume page with a stopwatch counting 6 to 1 and an eye skimming it (spec "opener": "resume")."""
     p = Pen(560, 560, 280, 280)
@@ -563,6 +605,15 @@ def render_phone(s, lt, dur):
             rot = lerp(-20, -7, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, id_sprite(s.get("id_label", "YOUR ID"), sq, s.get("id_stamp", "DON'T SEND")), x + 10, 220, 0.74 * (1 - out_q), rot)
+    # opener: a fake sign-in card slides in and gets stamped at the verdict (spec "opener": "login")
+    elif s.get("opener") == "login":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-22, -6, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, login_sprite(s.get("login_label", "VIEW YOUR OFFER"), sq, s.get("login_stamp", "FAKE PAGE")), x + 10, 240, 0.72 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -725,7 +776,11 @@ def render_offer(s, lt, dur):
     droop = ease((lt - ta) / 0.5) if lt >= ta else 0
     rot = (-10 * (1 - ease(a)) - 2) + 7 * droop
     sc = 0.5 + 0.5 * popscale(a, 1.6)
-    if s.get("opener") == "envelope":
+    if s.get("opener") == "drop":
+        dq = clamp01(lt / 0.5)
+        yoff = -1500 * (1 - dq) ** 2 if dq < 1 else -40 * math.sin(math.pi * clamp01((lt - 0.5) / 0.25))
+        paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop + yoff, 1.0, rot * 0.3 + (4 if dq < 1 else 0))
+    elif s.get("opener") == "envelope":
         rq = ease(clamp01((lt - 0.05) / 0.55))
         paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop + 260 * (1 - rq), 1.0, rot * rq)
         eq = ease(clamp01((lt - 0.55) / 0.45))
@@ -1007,6 +1062,8 @@ def myth_keys(s):
         first.update(eyes="wide", mouth="open_o", pose="cheeks", hop=False, brow=0.5)
     elif s.get("opener") == "resume":
         first.update(eyes="wide", mouth="wobble", pose="down", hop=False, brow=0.6, sweat=0.5)
+    elif s.get("opener") == "passbook":
+        first.update(eyes="wide", mouth="open_o", pose="cheeks", hop=False, brow=0.6, sweat=0.4)
     sk = [first,
           dict(t=tsc, eyes="shocked", mouth="open_o", pose="cheeks", sweat=1, brow=1, hop=True),
           dict(t=tv, eyes="happy", mouth="grin", pose="thumbs", sweat=0, brow=0, hop=True),
@@ -1033,6 +1090,10 @@ def render_myth(s, lt, dur):
             mq = ease_back(clamp01(lt / 0.45), 1.3)
             paste_c(img, call_sprite(s.get("memo_head", "NEW JOB"), s.get("memo", ""), lt), lerp(1400, 540, mq), 600,
                     (1 - out), lerp(12, 0, mq))
+        elif s.get("opener") == "passbook":
+            mq = ease_back(clamp01(lt / 0.45), 1.3)
+            paste_c(img, passbook_sprite(s.get("memo_head", "PF"), s.get("memo", ""), lt), 540, lerp(-300, 610, mq),
+                    (1 - out), lerp(8, 0, mq))
         elif s.get("opener") == "resume":
             mq = ease_back(clamp01(lt / 0.45), 1.3)
             paste_c(img, resume_sprite(s.get("memo_head", "RESUME"), lt if lt < tsc + 1.2 else tsc + 1.2), 540, lerp(1500, 610, mq),
@@ -1046,7 +1107,7 @@ def render_myth(s, lt, dur):
             paste_c(img, s["_gtag"], 540, 248, popscale(q, 2.0) * (1 - out))
         # confetti out of the box
         d = ImageDraw.Draw(img)
-        for i in range(18 if s.get("opener") not in ("clock", "memo", "call", "resume") else 0):
+        for i in range(18 if s.get("opener") not in ("clock", "memo", "call", "resume", "passbook") else 0):
             fq = (lt - 0.35 - (i % 6) * 0.05) / 1.3
             if 0 < fq < 1 and lt < tv:
                 ang = math.radians(-160 + i * 140 / 17)
@@ -1215,7 +1276,8 @@ BADGE_COLS = {"red": RED, "yellow": YEL, "green": (30, 160, 96), "blue": (54, 11
               "orange": (240, 130, 40), "purple": (128, 92, 214),
               "pink": (226, 80, 140), "teal": (20, 150, 160), "brown": (150, 100, 60),
               "navy": (40, 60, 140), "lime": (118, 185, 0),
-              "maroon": (150, 30, 60), "gold": (204, 150, 10), "cyan": (0, 160, 205), "magenta": (186, 40, 170)}
+              "maroon": (150, 30, 60), "gold": (204, 150, 10), "cyan": (0, 160, 205), "magenta": (186, 40, 170),
+              "indigo": (75, 60, 180), "coral": (240, 100, 80)}
 
 
 def badge(img, spec, gt):
@@ -1400,7 +1462,7 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
-                elif s.get("opener") in ("box", "id"):
+                elif s.get("opener") in ("box", "id", "login"):
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)
@@ -1421,6 +1483,8 @@ def make_sfx(path, total, slides, sr=48000):
             add(t0, pop(), 0.8); add(t0 + 0.05, boing(), 0.45)
             if s.get("opener") == "envelope":
                 add(t0 + 0.05, swish(), 0.6); add(t0 + 0.6, swish(), 0.4)
+            elif s.get("opener") == "drop":
+                add(t0 + 0.05, sweep(1600, 500, 0.4, 2), 0.35); add(t0 + 0.5, clank(), 0.55)
             add(t0 + 0.45, sweep(800, 1600, 0.25, 4), 0.25)
             add(t0 + 0.5, ding(), 0.3)
             add(t0 + tg, sweep(600, 1200, 0.4, 2), 0.2)
@@ -1434,6 +1498,8 @@ def make_sfx(path, total, slides, sr=48000):
                     add(t0 + 0.1 + j * 0.11, tick, 0.5 if j % 2 else 0.3)
             elif s.get("opener") == "memo":
                 add(t0 + 0.1, swish(), 0.6); add(t0 + 0.45, pop(), 0.5); add(t0 + 0.6, sweep(1400, 500, 0.35, 2), 0.2)
+            elif s.get("opener") == "passbook":
+                add(t0 + 0.1, swish(), 0.6); add(t0 + 0.45, clank(), 0.4); add(t0 + 0.55, coins(), 0.3)
             elif s.get("opener") == "resume":
                 add(t0 + 0.1, swish(), 0.6)
                 for j in range(6):

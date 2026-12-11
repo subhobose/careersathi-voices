@@ -476,7 +476,8 @@ def window_front(p, kind):
     curtain = {"evening": (236, 96, 120), "office": (64, 168, 120), "cafe": (240, 140, 60),
                "store": (128, 104, 206), "porch": (60, 120, 170), "lobby": (54, 90, 150),
                "home": (226, 110, 80), "kitchen": (176, 40, 70), "hostel": (0, 170, 210),
-               "library": (120, 60, 60)}.get(kind, (255, 170, 90))
+               "library": (120, 60, 60), "metro": (40, 150, 90), "pfoffice": (30, 110, 170),
+               "terrace": (226, 60, 60)}.get(kind, (255, 170, 90))
     p.poly([(wx0 - 40, wy0 - 30), (wx0 + 30, wy0 - 30), (wx0 + 4, wy1 + 60), (wx0 - 50, wy1 + 60)], curtain, ow=7)
 
 
@@ -509,6 +510,12 @@ def room(kind):
         top, bot, stripe = (226, 236, 210), (204, 222, 188), None
     elif kind == "library":
         top, bot, stripe = (236, 214, 170), (220, 190, 140), None
+    elif kind == "metro":
+        top, bot, stripe = (206, 220, 228), (182, 200, 212), None
+    elif kind == "pfoffice":
+        top, bot, stripe = (246, 240, 222), (232, 222, 196), None
+    elif kind == "terrace":
+        top, bot, stripe = (255, 214, 170), (250, 170, 150), None
     else:
         top, bot, stripe = (204, 240, 226), (172, 224, 206), (190, 234, 218)
     for y in range(0, H, 8):
@@ -578,6 +585,38 @@ def room(kind):
         for x in range(20, W, 150):
             p.rr(x, 1186, x + 120, 1436, 10, (170, 112, 70), ow=5)
         p.rr(-20, 1130, W + 20, 1160, 0, (110, 66, 40), ow=6)
+    elif kind == "metro":
+        # metro carriage: green seat row under a grey rail, route map strip
+        p.rr(-20, 1150, W + 20, 1470, 0, (150, 160, 172), ow=6)
+        for x in range(10, W, 170):
+            p.rr(x, 1180, x + 150, 1300, 20, (40, 150, 90), ow=6)
+            p.rr(x + 6, 1300, x + 144, 1350, 10, (30, 120, 70), ow=5)
+        p.rr(-20, 1130, W + 20, 1160, 0, (120, 130, 146), ow=6)
+        p.rr(60, 130, 800, 200, 10, WHITE, ow=6)
+        p.line([(100, 165), (760, 165)], (40, 150, 90), 12)
+        for k, x in enumerate(range(110, 770, 110)):
+            p.ell(x, 165, 16, 16, WHITE if k != 3 else (255, 196, 61), ow=5)
+    elif kind == "pfoffice":
+        # government office: blue counter with a glass screen and a token display
+        p.rr(-20, 1150, W + 20, 1470, 0, (30, 110, 170), ow=6)
+        for x in range(30, W, 180):
+            p.rr(x, 1196, x + 140, 1430, 12, (50, 130, 190), ow=5)
+        p.rr(-20, 1130, W + 20, 1160, 0, (240, 236, 226), ow=6)
+        p.rr(60, 260, 400, 400, 14, (30, 40, 60), ow=8)
+        p.text(230, 300, "TOKEN", 34, (255, 196, 61))
+        p.text(230, 358, "No. 42", 46, (90, 230, 140))
+    elif kind == "terrace":
+        # rooftop terrace at sunset: low brick parapet, string lights
+        for row, y in enumerate(range(1150, 1460, 52)):
+            off = 0 if row % 2 else 60
+            for x in range(-120 + off, W + 120, 120):
+                p.rr(x + 5, y + 5, x + 115, y + 47, 6, mix((200, 90, 70), (226, 120, 90), ((x * 3 + y) % 5) / 5), ow=0)
+        p.rr(-20, 1130, W + 20, 1160, 0, (176, 120, 84), ow=6)
+        for k in range(10):
+            x = 30 + k * 86
+            y = 150 + 40 * math.sin(math.pi * (k % 5) / 4)
+            p.ell(x, y, 16, 20, ((255, 214, 70), (255, 120, 120), (120, 220, 255))[k % 3], ow=5)
+        p.line([(0, 140)] + [(30 + k * 86, 150 + 40 * math.sin(math.pi * (k % 5) / 4) - 18) for k in range(10)], OUT, 5)
     else:
         # office: panelled lower wall with a rail
         p.rr(-20, 1150, W + 20, 1470, 0, (64, 168, 120), ow=6)
@@ -588,7 +627,8 @@ def room(kind):
     p.rr(-20, 1460, W + 20, 1500, 0, (238, 232, 246) if kind == "evening" else (255, 255, 255), ow=6)
     floor = {"evening": (128, 86, 66), "office": (104, 116, 140), "store": (128, 132, 150), "bus": (78, 84, 100),
              "porch": (176, 128, 84), "lobby": (150, 156, 176), "home": (196, 140, 96),
-             "kitchen": (90, 70, 80), "hostel": (180, 176, 168), "library": (128, 40, 48)}.get(kind, (226, 180, 128))
+             "kitchen": (90, 70, 80), "hostel": (180, 176, 168), "library": (128, 40, 48),
+             "metro": (96, 104, 116), "pfoffice": (176, 168, 150), "terrace": (190, 150, 120)}.get(kind, (226, 180, 128))
     p.rr(-20, 1500, W + 20, H + 20, 0, floor, ow=6)
     if kind == "cafe":
         for j, y in enumerate(range(1500, H, 90)):
@@ -599,7 +639,7 @@ def room(kind):
             p.line([(0, y), (W, y)], mix(floor, OUT, 0.25), 4, cap=False)
     # window on the right
     wx0, wy0, wx1, wy1 = 900, 250, 1110, 760
-    if kind in ("store", "kitchen"):
+    if kind in ("store", "kitchen", "metro"):
         for y in range(wy0, wy1, 6):
             d.rectangle(p.B(wx0, y, wx1, y + 6), fill=mix((20, 24, 60), (60, 40, 110), (y - wy0) / (wy1 - wy0)))
         p.ell(1000, 340, 44, 44, (255, 244, 200), ow=0)
@@ -611,7 +651,7 @@ def room(kind):
                 for k, xx in enumerate(range(bx0 + 12, bx1 - 14, 22)):
                     if (xx + yy + k) % 3:
                         d.rectangle(p.B(xx, yy, xx + 10, yy + 16), fill=(255, 220, 120))
-    elif kind == "evening":
+    elif kind in ("evening", "terrace"):
         for y in range(wy0, wy1, 6):
             d.rectangle(p.B(wx0, y, wx1, y + 6), fill=mix((255, 150, 120), (70, 50, 140), ((y - wy0) / (wy1 - wy0)) ** 0.7))
         p.ell(990, 360, 44, 44, (255, 244, 200), ow=0)
@@ -863,6 +903,35 @@ def room(kind):
         p.rr(940, 1230, 960, 1250, 4, OUT, ow=0)
         p.line([(1060, 1250), (1060, 1100)], OUT, 8)
         p.poly([(1020, 1100), (1100, 1100), (1084, 1050), (1036, 1050)], (30, 120, 80), ow=6)
+    elif kind == "metro":
+        # standing pole and hanging handles, a ceiling grab bar
+        p.rr(-20, 230, 860, 252, 10, (190, 196, 206), ow=6)
+        for x in (120, 360, 600):
+            p.line([(x, 252), (x, 330)], OUT, 6)
+            p.ell(x, 352, 28, 28, (0, 0, 0, 0), ow=8)
+        p.rr(760, 230, 790, 1480, 12, (200, 206, 216), ow=6)
+    elif kind == "pfoffice":
+        # filing cabinet and a stack of files on the right, wall clock
+        p.rr(20, 900, 260, 1480, 10, (150, 156, 176), ow=8)
+        for y in (1000, 1160, 1320):
+            p.rr(40, y - 80, 240, y + 60, 8, (170, 176, 196), ow=5)
+            p.rr(110, y - 20, 170, y, 6, OUT, ow=0)
+        for k, c in enumerate(((255, 196, 61), (226, 110, 80), (54, 110, 226), (30, 160, 96))):
+            p.rr(860 + (k % 2) * 10, 1250 - k * 40, 1080, 1290 - k * 40, 4, c, ow=5)
+        p.ell(600, 300, 70, 70, WHITE, ow=8)
+        p.line([(600, 300), (600, 252)], OUT, 7)
+        p.line([(600, 300), (640, 312)], OUT, 7)
+    elif kind == "terrace":
+        # potted plants and a folding chair
+        for x0_ in (40, 200):
+            p.rr(x0_, 1330, x0_ + 120, 1480, 16, (226, 110, 80), ow=7)
+            for a, c in ((-40, (60, 170, 90)), (0, (80, 196, 110)), (40, (60, 170, 90))):
+                r = math.radians(a - 90)
+                p.ell(x0_ + 60 + 60 * math.cos(r), 1290 + 80 * math.sin(r), 26, 56, c, ow=6)
+        p.rr(880, 1290, 1080, 1320, 8, (54, 110, 226), ow=6)
+        p.line([(890, 1320), (1060, 1480)], OUT, 9)
+        p.line([(1070, 1320), (900, 1480)], OUT, 9)
+        p.rr(900, 1150, 1070, 1290, 10, (54, 110, 226), ow=6)
     else:
         # certificate, plant and coin stack
         p.rr(28, 300, 172, 470, 8, (255, 250, 236), ow=7)
@@ -909,7 +978,7 @@ def room_frame(kind, t):
     wx0, wy0, wx1, wy1 = WIN
     sky = Image.new("RGBA", (wx1 - wx0, wy1 - wy0), (0, 0, 0, 0))
     d = ImageDraw.Draw(sky)
-    if kind in ("evening", "store", "kitchen"):
+    if kind in ("evening", "store", "kitchen", "metro", "terrace"):
         for i, (x, y) in enumerate(((930, 300), (1060, 430), (950, 520), (1040, 600), (1010, 470))):
             k = 0.5 + 0.5 * math.sin(t * 3 + i * 1.7)
             r = 3 + 3 * k

@@ -1,0 +1,93 @@
+{
+ "title": "Is it true? Switch jobs and you lose your PF",
+ "series": "IS IT TRUE? #3 · INDIA",
+ "series_color": "yellow",
+ "currency": "₹",
+ "room": "pfoffice",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "passbook",
+   "memo_head": "PF",
+   "memo": "Old job's PF: gone?",
+   "gift": "LOST?",
+   "scare": "My savings?!",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "FALSE",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "Same UAN for life",
+     "line": 2
+    },
+    {
+     "text": "Transfer it online",
+     "line": 3
+    },
+    {
+     "text": "Often automatic now",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#4 tomorrow: can't negotiate your 1st salary?"
+   },
+   "lines": [
+    [
+     0.95,
+     "Is it true? Switch jobs and you lose your P F?",
+     0,
+     "Is it true? Switch jobs, lose your PF?"
+    ],
+    [
+     0.95,
+     "False. Your P F money stays yours.",
+     0.15,
+     "False. Your PF money stays yours."
+    ],
+    [
+     0.95,
+     "Your U A N stays the same. Only the member ID changes.",
+     0,
+     "Your UAN stays the same. Only the member ID changes."
+    ],
+    [
+     0.95,
+     "Move the old balance with an online transfer claim."
+    ],
+    [
+     0.95,
+     "U A N linked to Aadhaar? Many transfers now run on their own.",
+     0.1,
+     "UAN linked to Aadhaar? Many transfers now run on their own."
+    ],
+    [
+     0.95,
+     "Tomorrow: can't negotiate your first salary? Follow.",
+     0
+    ],
+    [
+     0.95,
+     "Not moved yet? It waits in your old account. Check your passbook.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Did you move your *old PF*?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: negotiate your 1st salary?",
+   "follow_sub": "Follow for Is it true? #4",
+   "lines": [
+    [
+     0.95,
+     "Moved yours? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

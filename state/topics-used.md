@@ -18,3 +18,7 @@
 - 2026-12-10: What your CTC really pays, Part 3: 6 LPA, about ₹37,597 in hand, tax nil (India), cartoon
 - 2026-12-10: Is it true? #2 Recruiters skim your resume in 6 seconds (mostly true for the first skim; Ladders 2012 and 2018), cartoon
 - 2026-12-10: Nvidia hearings Part 4, the report that lit the fuse (series)
+- 2026-12-11: Real or scam? #3 A job offer you open with a login link (fake sign-in page steals your password; Malwarebytes, FTC), cartoon
+- 2026-12-11: What your CTC really pays, Part 4: 30 LPA, about ₹1,55,693 in hand (India), cartoon
+- 2026-12-11: Is it true? #3 Switch jobs and you lose your PF (false: same UAN, transfer claim or auto-transfer; EPFO/PIB), India, cartoon
+- 2026-12-11: Nvidia hearings Part 5, what he told the Senate (series)

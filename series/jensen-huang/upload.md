@@ -181,3 +181,37 @@ Drafts made 2026-12-10; both scheduled ~11:39 AM IST after the user's "Post them
 |---|---|---|
 | YouTube (CareerSathi) | 6b1a2daa263843d08b3f687c | 2026-12-12T19:45:00+05:30 |
 | Instagram (careersathi_) | 6b1a2dab263843d08b3f687d | 2026-12-12T19:45:00+05:30 |
+
+# Part 5: what he told the Senate (2026-12-11)
+File: part-5.mp4 (20.4 s, 1080x1920; spec part-5.json). Indigo badge, case-file opening ("UNDER OATH"). Note on every frame: "Based on public testimony and reporting".
+Proposed: Sun 13 Dec, 7:45 PM India time, YouTube and Instagram (Part 4 has Sat 12 Dec).
+
+Script (captions):
+1. Dec 3: under oath, before the Senate.
+2. He said he never reported the relationship to the U.S. government.
+3. “My understanding is that I did not have to disclose Alice in the form.”
+4. Was it a red flag? “It did not raise a red flag.”
+5. Senators from both parties pushed back.
+6. But how had he lost the job weeks before?
+7. Part 5. Follow for Part 6.
+
+## YouTube
+**Title:** The Nvidia hearings, Part 5: what he told the Senate
+**Description:**
+On Dec 3, 2026, under oath before the Senate Banking Committee, Jensen Huang said he never reported his relationship with Alice Huang to the U.S. government (Defense One, Katie Couric Media). "My understanding is that I did not have to disclose Alice in the form," he said (Reuters); NPR reports his attorneys said the clearance form did not require it. Asked if it raised a red flag: "It did not raise a red flag" (Defense One, SF Standard). Senators from both parties pushed back (Fortune). No one has been charged with any crime. Cartoon; based on public testimony and reporting. Part 6 next: the day he stepped down.
+#shorts #nvidia #jensenhuang #senatehearing #technews #aichips #semiconductors #bigtech #uspolitics #congress
+
+## Instagram
+The Nvidia hearings, Part 5: what he told the Senate. Part 6 next: the day he stepped down.
+Under oath on Dec 3, 2026, Jensen Huang said he never reported his relationship with Alice Huang to the U.S. government. "My understanding is that I did not have to disclose Alice in the form," he said, per Reuters; NPR reports his lawyers said the clearance form didn't require it. Did it raise a red flag? "It did not raise a red flag." Senators from both parties pushed back. No one has been charged with any crime.
+Told from the public record: reporting by Reuters, NPR, Defense One, SF Standard and Fortune.
+Should CEOs have to report relationships like this? Comment below.
+Send this to a friend who follows tech news.
+#nvidia #jensenhuang #technews #senatehearing #aichips
+
+## Sources checked (2026-12-11)
+- Never reported to the U.S. government: defenseone.com / nextgov.com (Dec 3); katiecouric.com (Dec 3, "following his lawyers' advice").
+- Form quote: Reuters via koreatimes.co.kr (Dec 4 KST); NPR via kuow.org (Dec 3: his attorneys said he did not have to disclose on a clearance form).
+- "It did not raise a red flag": defenseone.com; sfstandard.com (Dec 3).
+- Bipartisan pushback: fortune.com (Dec 3: Sen. Ricketts and Sen. Warren); cyprus-mail.com (Dec 4, "bipartisan rebuke").
+- Not used: "misled colleagues" (Reuters' own earlier reporting, not his testimony); "I did not volunteer my affairs to the board" (Fortune only); his affair with an Nvidia executive (another person's private life, left out per the outline).
