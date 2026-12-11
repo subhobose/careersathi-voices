@@ -43,7 +43,7 @@ Rules for the sprint (on top of everything above):
 2. **Series name for a reason to follow:** say "Is it true?" in the caption's first line and the end card's follow line ("Follow for more myths, busted").
 3. **20-25 s.** Every second over costs retention.
 4. **Comment question from their own life** ("Ever been rejected within minutes of applying?"), not an opinion poll about a company.
-5. **YouTube cap:** YouTube refuses a 4th Short inside any 24 hours (inferred from Buffer's errors: Dec 3 6:30 PM, 9 PM and Dec 4 1 PM went out; Dec 4 6:30 PM was refused). Never schedule more than 3 YouTube posts in any rolling 24 hours, counting ones already scheduled; leave 8 hours between them.
+5. **YouTube cap:** (Update 2026-12-09: Buffer's own error says YouTube allows 3 posts per calendar day; count by day, not rolling 24 hours.) YouTube refuses a 4th Short inside any 24 hours (inferred from Buffer's errors: Dec 3 6:30 PM, 9 PM and Dec 4 1 PM went out; Dec 4 6:30 PM was refused). Never schedule more than 3 YouTube posts in any rolling 24 hours, counting ones already scheduled; leave 8 hours between them.
 6. Breakout candidate made 2026-12-04: "Bots reject 75% of resumes?" (content/breakout/).
 
 Update 2026-12-06 (Buffer, read ~2:15 PM IST; Instagram metrics last refreshed Dec 6 ~5 AM IST):
@@ -122,6 +122,13 @@ Followers: 0 on both (user, Dec 8 morning); no newer count.
 24. **The 12 LPA Reel is the "well-viewed reel"**: past 1,200 views and still climbing two days later. Its sequels (Part 2, 3) are the best follow bet this week.
 25. **Dollar amounts split the platforms.** The tax-bracket video got 286 YouTube views but 18 Instagram reach. Keep dollar figures for videos whose main home is YouTube; for Instagram, use India money or myths with no currency (two weeks' notice, pay talk), which got the daily test at 98-139 reach.
 26. **Rule 11 update:** Instagram tested two Reels on Dec 8, not one, both workplace myths held 9-11 s. Watch share still decides who gets the test; 9 s+ is the bar.
+27. **6:30 PM CTC Reels lead reach three days running (Dec 7-9).** 12 LPA (1,244) and 20 LPA (1,580) are the only Reels past 1,000 views; the 6:30 PM Reel led each day. Keep the CTC run in that slot until a sequel drops under 500 views in its first day.
+
+## Saturday check (2026-12-12 ~2 AM IST; Instagram refreshed Dec 11 ~8 PM IST)
+- **Reel goal met:** What 20 LPA really pays (Dec 9) 1,603 views, reach 1,309, 9.9 s, 8 likes, 3 saves, 1 share; 12 LPA (Dec 7) past 1,200. Nvidia Part 1 on Instagram 592 views at 13.3 s; Part 2 118.
+- India money: bigger salaries win (20 LPA 1,603, 12 LPA 1,233) and 6 LPA didn't (124, 7.7 s). Pick salaries people aspire to (12-30 LPA).
+- Workplace myths and scams settle at 100-220 views each with 5-11 s watch: steady, not breakouts.
+27. **YouTube cap, corrected:** refused uploads seem to count, and a post exactly 24 h after another still counts against it (Dec 11: Real or Scam No. 1 unknown error at 1 PM, then Nvidia Part 3 refused at 7:45 PM). We make 4 YouTube videos a day and YouTube takes at most 3, so the YouTube queue falls further behind every day. Proposed to the user on Dec 12: YouTube at 2 a day (Nvidia part plus the India money Short), the other Shorts Instagram-only unless a YouTube slot is free. Not changed in the routine until they say yes.
 
 ## Turning viewers into followers (2026-12-08)
 Followers on 2026-12-08: 0 on Instagram and 0 on YouTube (user), after about 2,000 Instagram views and 1,300 YouTube views. Reach exists; nothing converts it. Likely reasons (inferred, from Buffer numbers and our specs):
