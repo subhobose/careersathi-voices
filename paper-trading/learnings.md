@@ -19,3 +19,12 @@
 
 ## 2026-12-09: both NVDA Dec 11 puts stopped out
 - A +2.8% NVDA bounce sent the 115 and 116 puts (strikes ~10-13% below price, 2 days left) to the -50% stop: -$59.00 and -$46.50. Far out-of-the-money puts with little time left lose half their value on a small move against them.
+
+## 2026-12-12: week 2 score (Dec 7-11; 5 trades, one each trading day)
+- Score this week: $472.50 of paper money spent, worth $394.50 now: -$78.00 (-16.5%). Closed: NVDA 115 put -$59.00, NVDA 116 put -$46.50, TSLA 325 put -$28.50. Open, marked at the Dec 11 close (OptionCharts, read Dec 12, 15-min delayed): MSFT 420 put (Dec 16) at mid 1.73 (1.46/2.00), +$73.50; TSLA 302.5 put (Dec 18) at mid 0.79 (0.69/0.89), -$17.50. The week 1 NVDA 120 put closed Dec 7 at +$81.00.
+- Total since Dec 1: $657.00 spent, worth $568.00: -$89.00 (-13.5%). Win rate: 1 of 5 closed trades (20%); counting open marks, 2 of 7 are ahead. QQQ benchmark ($100 on each of the 7 trade days at the logged entry prices, marked at the Dec 11 close $640.57 per OptionCharts): -$10.40 (-1.5%) total, -$3.75 (-0.8%) for week 2. Still well behind QQQ.
+- The 2-day trend rule cut the weekly loss (-16.5% vs -44%) but did not make money: 3 of 5 trend trades lost, and the one big gain (MSFT) is still only on paper.
+- Stacking hurt: the Dec 7 and Dec 8 NVDA puts were the same bet (same stock, direction and expiry), and one +2.8% bounce stopped both for -$105.50 together.
+- Being right slowly still lost: TSLA fell about 3.7% while the 325 put was held (from $358.27 to $345.19), yet the put lost a third of its value to time decay because the strike was still about 6% away.
+- Once-a-day checks miss the exits: MSFT was +49% at the Dec 11 check (held, just short of +50%) and +74% by the close. The Dec 15 run should apply the +50% rule to it first.
+- Change for week 3 (picking): don't open a trade in a stock and direction that is already open in the ledger; take the next name that meets the 2-day rule, or skip the day if none does.
