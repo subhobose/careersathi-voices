@@ -22,3 +22,7 @@
 - 2026-12-11: What your CTC really pays, Part 4: 30 LPA, about ₹1,55,693 in hand (India), cartoon
 - 2026-12-11: Is it true? #3 Switch jobs and you lose your PF (false: same UAN, transfer claim or auto-transfer; EPFO/PIB), India, cartoon
 - 2026-12-11: Nvidia hearings Part 5, what he told the Senate (series)
+- 2026-12-12: Real or scam? #4 An interview that needs you to install their app (spyware; Malwarebytes, USC, California DFPI), cartoon
+- 2026-12-12: What your CTC really pays, Part 5: 50 LPA, about ₹2,34,056 in hand (India), cartoon
+- 2026-12-12: Is it true? #4 You can't negotiate your first salary (false; CareerBuilder 73% of employers expect it, Fidelity 85% got some; via CNBC), cartoon
+- 2026-12-12: Nvidia hearings Part 6, the day he stepped down (series)

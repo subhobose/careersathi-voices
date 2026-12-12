@@ -222,3 +222,22 @@ Send this to a friend who follows tech news.
 |---|---|---|
 | Instagram | 6b1b7f40661563a3c283c0dc | 2026-12-13T19:45:00+05:30 |
 | YouTube | 6b1b7f41623bb2854048e7a6 | 2026-12-13T19:45:00+05:30 |
+
+## Part 6: the day he stepped down (part-6.mp4, made 2026-12-12)
+Proposed: Instagram Mon 14 Dec, 7:45 PM; YouTube Tue 15 Dec, 7:45 PM (YouTube's posts for Sat to Mon already fill each 24 hours). Drafts only.
+File: part-6.mp4 (about 22 s). Spec: part-6.json. Red badge.
+Sources, two per beat: Nvidia's Nov 12 release (GlobeNewswire copy on finviz), theaiinsider.tech, techaeris.com, mixed-news.com. All say he resigned as president, CEO and director on Nov 12, 2026, effective immediately; CFO Colette Kress (EVP and CFO since 2013) became interim CEO and keeps the CFO role; Harvey C. Jones became board chair. Quote (release; TechAeris): "The Board has full confidence in Colette and the leadership team". The announcement gave no reason (mixed-news, theaiinsider). Left out: reporting on the board investigation and his conduct (not tied to the resignation by the announcement).
+
+### YouTube
+**Title:** The Nvidia hearings, Part 6: the day he stepped down
+**Description:**
+On Nov 12, 2026, Nvidia announced that Jensen Huang had resigned as president and CEO and left the board, effective immediately (Nvidia's release; TheAIInsider; TechAeris). CFO Colette Kress became interim CEO and keeps her finance role; Harvey C. Jones became board chair. "The Board has full confidence in Colette and the leadership team," Jones said in the release. The announcement gave no reason (Mixed News). Cartoon; based on public testimony and reporting. Part 7 next: 11 days later.
+#shorts #nvidia #jensenhuang #colettekress #technews #aichips #semiconductors #bigtech #ceo #business
+
+### Instagram
+The Nvidia hearings, Part 6: the day he stepped down. Part 7 next: what happened 11 days later.
+On Nov 12, 2026, Nvidia said Jensen Huang had resigned as CEO and left its board, effective immediately. CFO Colette Kress became interim CEO; Harvey C. Jones became chair. "The Board has full confidence in Colette and the leadership team," Jones said. The announcement gave no reason.
+Told from the public record: Nvidia's release and reporting by TheAIInsider, TechAeris and Mixed News.
+Should a company say why its CEO left? Comment below.
+Send this to a friend who follows tech news.
+#nvidia #jensenhuang #technews #aichips #bigtech

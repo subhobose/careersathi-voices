@@ -1,0 +1,101 @@
+{
+ "title": "Real or scam? An interview that needs an app",
+ "series": "REAL OR SCAM? #4",
+ "series_color": "orange",
+ "currency": "$",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "app",
+   "app_label": "Interview App",
+   "app_stamp": "SPYWARE",
+   "contact": "Hiring Team",
+   "status": "online",
+   "messages": [
+    "Hi! Loved your resume. Interview today?",
+    "We don't use Zoom. Get our Interview App:",
+    "get-interview-app.download",
+    "Install it and allow all access. Starts in 10 min!"
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "Not a known app",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "A download link",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Full access, fast",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#5 tomorrow: the job that moves money"
+   },
+   "lines": [
+    [
+     1.0,
+     "Real or scam? An interview that needs an app."
+    ],
+    [
+     1.0,
+     "Scam. That app is spyware. It steals your logins.",
+     0.2
+    ],
+    [
+     1.0,
+     "Real interviews use known apps, like Zoom or Teams.",
+     0.15
+    ],
+    [
+     1.0,
+     "It's a download link, not an app store.",
+     0.15
+    ],
+    [
+     1.0,
+     "And it wants full access, fast.",
+     0.15
+    ],
+    [
+     1.0,
+     "Tomorrow, scam number five. Follow so you catch it.",
+     0.1
+    ],
+    [
+     1.0,
+     "Installed it? Remove it and change your passwords.",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Remove it. Change passwords.",
+    "line": 6
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever asked to *install an app* to interview?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Real or scam #5",
+   "follow_sub": "Follow so you don't miss it",
+   "lines": [
+    [
+     1.0,
+     "Ever asked? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

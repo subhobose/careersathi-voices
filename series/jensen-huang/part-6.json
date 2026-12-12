@@ -1,0 +1,137 @@
+{
+ "title": "The Nvidia hearings, Part 6: the day he stepped down",
+ "series": "THE NVIDIA HEARINGS · PART 6",
+ "series_color": "red",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "file",
+     "line": 0,
+     "word": 0,
+     "tab": "NOV 12, 2026",
+     "icon": "building",
+     "icon_color": [
+      118,
+      185,
+      0
+     ],
+     "name": "Nvidia",
+     "role": "Jensen Huang resigns, effective immediately"
+    },
+    {
+     "type": "file",
+     "line": 1,
+     "word": 0,
+     "tab": "INTERIM CEO",
+     "icon": "building",
+     "icon_color": [
+      54,
+      110,
+      226
+     ],
+     "name": "Colette Kress",
+     "role": "Finance chief since 2013, keeps that job too"
+    },
+    {
+     "type": "file",
+     "line": 2,
+     "word": 0,
+     "tab": "NEW CHAIR",
+     "icon": "building",
+     "icon_color": [
+      128,
+      92,
+      214
+     ],
+     "name": "Harvey C. Jones",
+     "role": "Named chair of Nvidia's board"
+    },
+    {
+     "type": "quote",
+     "line": 3,
+     "word": 0,
+     "quote_from_word": 3,
+     "header": "THE BOARD",
+     "size": 46,
+     "text": "The Board has full confidence in Colette and the leadership team",
+     "source": "Harvey Jones, in Nvidia's release; TechAeris"
+    },
+    {
+     "type": "file",
+     "line": 4,
+     "word": 0,
+     "tab": "THE REASON",
+     "icon": "building",
+     "icon_color": [
+      200,
+      60,
+      70
+     ],
+     "name": "Not stated",
+     "role": "The announcement gave no reason"
+    },
+    {
+     "type": "question",
+     "line": 5,
+     "word": 0,
+     "text": "Then, 11 days later..."
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "November twelfth. Jensen Huang resigned as Nvidia's CEO, effective immediately.",
+     0.0,
+     "Nov 12: Jensen Huang resigns as CEO, effective immediately."
+    ],
+    [
+     0.93,
+     "Finance chief Colette Kress became interim CEO.",
+     0.1
+    ],
+    [
+     0.93,
+     "Harvey Jones was named chair of the board.",
+     0.1
+    ],
+    [
+     0.93,
+     "The board said: The Board has full confidence in Colette and the leadership team.",
+     0.1,
+     "The board said: “The Board has full confidence in Colette and the leadership team.”"
+    ],
+    [
+     0.93,
+     "The announcement gave no reason.",
+     0.1
+    ],
+    [
+     0.93,
+     "Then, eleven days later, a twist.",
+     0.1,
+     "Then, 11 days later, a twist."
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 6",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 7",
+   "follow_word": 2,
+   "next": "Next: 11 days later",
+   "lines": [
+    [
+     0.95,
+     "Part six. Follow for part seven.",
+     0.0,
+     "Part 6. Follow for Part 7."
+    ]
+   ]
+  }
+ ]
+}

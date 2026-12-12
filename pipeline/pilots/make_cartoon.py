@@ -245,6 +245,28 @@ def login_sprite(label, stamp_q=0.0, stamp="FAKE PAGE"):
     return im
 
 
+def app_sprite(label, t, stamp_q=0.0, stamp="SPYWARE"):
+    """An app-install card with a filling progress bar for the phone opener (spec "opener": "app"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 380, 230, 190)
+    p.rr(-200, -160, 200, 170, 24, (250, 250, 255), ow=9)
+    p.rr(-170, -136, -70, -36, 22, (240, 130, 40), ow=6)
+    p.ell(-120, -86, 26, 26, WHITE, ow=0)
+    p.ell(-120, -86, 12, 12, (240, 130, 40), ow=0)
+    p.text(-50, -104, label, 30, INK, anchor="lm")
+    p.text(-50, -64, "Required to join", 24, (150, 156, 176), face=REG, anchor="lm")
+    q = clamp01(t / 1.2)
+    p.rr(-170, -6, 170, 30, 18, (226, 230, 240), ow=5)
+    if q > 0.05:
+        p.rr(-170, -6, -170 + 340 * q, 30, 18, (54, 110, 226), ow=0)
+    p.text(0, 60, "Installing... %d%%" % int(100 * q), 26, (110, 116, 136), face=REG)
+    p.rr(-170, 92, 170, 146, 16, (54, 110, 226), ow=6)
+    p.text(0, 119, "OPEN", 32, WHITE)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 190, w=200)
+    return im
+
+
 def passbook_sprite(head, text, t):
     """A PF passbook that opens to show its balance (spec "opener": "passbook")."""
     p = Pen(560, 480, 280, 240)
@@ -614,6 +636,15 @@ def render_phone(s, lt, dur):
             rot = lerp(-22, -6, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, login_sprite(s.get("login_label", "VIEW YOUR OFFER"), sq, s.get("login_stamp", "FAKE PAGE")), x + 10, 240, 0.72 * (1 - out_q), rot)
+    # opener: an app-install card slides in, fills, and gets stamped at the verdict (spec "opener": "app")
+    elif s.get("opener") == "app":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, app_sprite(s.get("app_label", "Interview App"), lt - 0.5, sq, s.get("app_stamp", "SPYWARE")), x + 10, 240, 0.72 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -780,6 +811,9 @@ def render_offer(s, lt, dur):
         dq = clamp01(lt / 0.5)
         yoff = -1500 * (1 - dq) ** 2 if dq < 1 else -40 * math.sin(math.pi * clamp01((lt - 0.5) / 0.25))
         paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop + yoff, 1.0, rot * 0.3 + (4 if dq < 1 else 0))
+    elif s.get("opener") == "spin":
+        sq_ = ease_back(clamp01(lt / 0.6), 1.2)
+        paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop, max(0.05, sq_), rot + 360 * (1 - ease(clamp01(lt / 0.6))))
     elif s.get("opener") == "envelope":
         rq = ease(clamp01((lt - 0.05) / 0.55))
         paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop + 260 * (1 - rq), 1.0, rot * rq)
@@ -1462,7 +1496,7 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
-                elif s.get("opener") in ("box", "id", "login"):
+                elif s.get("opener") in ("box", "id", "login", "app"):
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)
@@ -1485,6 +1519,8 @@ def make_sfx(path, total, slides, sr=48000):
                 add(t0 + 0.05, swish(), 0.6); add(t0 + 0.6, swish(), 0.4)
             elif s.get("opener") == "drop":
                 add(t0 + 0.05, sweep(1600, 500, 0.4, 2), 0.35); add(t0 + 0.5, clank(), 0.55)
+            elif s.get("opener") == "spin":
+                add(t0 + 0.02, sweep(400, 1800, 0.55, 3), 0.4); add(t0 + 0.6, ding(), 0.45)
             add(t0 + 0.45, sweep(800, 1600, 0.25, 4), 0.25)
             add(t0 + 0.5, ding(), 0.3)
             add(t0 + tg, sweep(600, 1200, 0.4, 2), 0.2)
