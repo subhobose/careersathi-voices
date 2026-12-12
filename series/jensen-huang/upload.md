@@ -241,3 +241,9 @@ Told from the public record: Nvidia's release and reporting by TheAIInsider, Tec
 Should a company say why its CEO left? Comment below.
 Send this to a friend who follows tech news.
 #nvidia #jensenhuang #technews #aichips #bigtech
+
+### Part 6 Buffer drafts
+| Platform | Post id | dueAt |
+|---|---|---|
+| Instagram | 6b1ccf536424bceeb2f90789 | 2026-12-14T19:45:00+05:30 |
+| YouTube | 6b1ccf54eb81417f37ec71fe | 2026-12-15T19:45:00+05:30 |

@@ -58,3 +58,15 @@ Some graduate programs pay everyone the same, so check first. Otherwise ask once
 Did you negotiate your first offer? Comment YES or NO.
 Send this to a friend who just got their first offer.
 #salarynegotiation #joboffer #firstjob #careeradvice #jobsearch
+
+## Buffer drafts (status draft, nothing scheduled)
+| Video | Platform | Post id | dueAt |
+|---|---|---|---|
+| 1 | Instagram | 6b1ccf50bc9ba00e324802de | 2026-12-13T11:00:00+05:30 |
+| 1 | YouTube | 6b1ccf50e4127730e13f3b75 | 2026-12-16T11:00:00+05:30 |
+| 2 | Instagram | 6b1ccf51e4127730e13f3b76 | 2026-12-13T16:00:00+05:30 |
+| 2 | YouTube | 6b1ccf516424bceeb2f90786 | 2026-12-15T11:00:00+05:30 |
+| 3 | Instagram | 6b1ccf52e4127730e13f3b77 | 2026-12-13T20:30:00+05:30 |
+| 3 | YouTube | 6b1ccf53eb81417f37ec71fc | 2026-12-17T11:00:00+05:30 |
+| Nvidia Part 6 | Instagram | 6b1ccf536424bceeb2f90789 | 2026-12-14T19:45:00+05:30 |
+| Nvidia Part 6 | YouTube | 6b1ccf54eb81417f37ec71fe | 2026-12-15T19:45:00+05:30 |
