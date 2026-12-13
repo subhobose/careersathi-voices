@@ -77,3 +77,15 @@ Told from the public record: Nvidia's release and reporting by AP, SCMP and CBS.
 Was bringing him back the right call? Comment below.
 Send this to a friend who follows tech news.
 #nvidia #jensenhuang #technews #aichips #bigtech
+
+## Buffer drafts (status draft, nothing scheduled)
+| Video | Platform | Post id | dueAt |
+|---|---|---|---|
+| 1 | Instagram | 6b1e22282efac0defcf732e9 | 2026-12-15T21:00:00+05:30 |
+| 1 | YouTube | 6b1e22484e5641fbcc9f030c | 2026-12-21T21:30:00+05:30 |
+| 2 | Instagram | 6b1e224874fb133409302119 | 2026-12-15T18:30:00+05:30 |
+| 2 | YouTube | 6b1e2249cc218f1d97839dc5 | 2026-12-20T11:00:00+05:30 |
+| 3 | Instagram | 6b1e22494e5641fbcc9f030d | 2026-12-16T13:00:00+05:30 |
+| 3 | YouTube | 6b1e224a74fb13340930211b | 2026-12-21T11:00:00+05:30 |
+| Nvidia Part 7 | Instagram | 6b1e224a2efac0defcf7354b | 2026-12-16T19:45:00+05:30 |
+| Nvidia Part 7 | YouTube | 6b1e224bbee0e9daaebcc790 | 2026-12-20T21:30:00+05:30 |
