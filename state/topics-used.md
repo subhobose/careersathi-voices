@@ -26,3 +26,7 @@
 - 2026-12-12: What your CTC really pays, Part 5: 50 LPA, about ₹2,34,056 in hand (India), cartoon
 - 2026-12-12: Is it true? #4 You can't negotiate your first salary (false; CareerBuilder 73% of employers expect it, Fidelity 85% got some; via CNBC), cartoon
 - 2026-12-12: Nvidia hearings Part 6, the day he stepped down (series)
+- 2026-12-13: Real or scam? #5 A remote "payment processing" job that moves money through your account (money mule; FDIC OIG, FBI, Michigan AG), cartoon
+- 2026-12-13: What your CTC really pays, Part 6: 15 LPA, about ₹87,808 in hand, ₹12,400 more than 12 LPA (India), cartoon
+- 2026-12-13: Is it true? #5 You must share your current salary (false; many US states ban asking, you may decline; FindLaw, Wikipedia), cartoon
+- 2026-12-13: Nvidia hearings Part 7, back in 11 days (series)

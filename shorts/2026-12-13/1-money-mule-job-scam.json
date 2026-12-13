@@ -1,0 +1,101 @@
+{
+ "title": "Real or scam? A job that moves money through your account",
+ "series": "REAL OR SCAM? #5",
+ "series_color": "teal",
+ "currency": "$",
+ "room": "bus",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "transfer",
+   "transfer": "$1,800",
+   "transfer_stamp": "STOLEN",
+   "contact": "Remote Hiring",
+   "status": "online",
+   "messages": [
+    "Hi! Remote job: Payment Processing Agent.",
+    "Clients pay into your own bank account.",
+    "Send it on to our partners. Keep $180 for you!",
+    "Move it within the hour, please!"
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "Your own account",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Keep a cut",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Move money fast",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#6 tomorrow: the gift card job"
+   },
+   "lines": [
+    [
+     1.0,
+     "Real or scam? A job moving money through you."
+    ],
+    [
+     1.0,
+     "Scam. You'd be a money mule, moving stolen money.",
+     0.2
+    ],
+    [
+     1.0,
+     "Real companies don't move their money through your account.",
+     0.15
+    ],
+    [
+     1.0,
+     "Keeping a cut is the bait.",
+     0.15
+    ],
+    [
+     1.0,
+     "The rush is the trap. Mules can face criminal charges.",
+     0.15
+    ],
+    [
+     1.0,
+     "Tomorrow, scam number six. Follow so you catch it.",
+     0.1
+    ],
+    [
+     1.0,
+     "Already doing it? Stop, and tell your bank.",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Stop. Tell your bank.",
+    "line": 6
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever offered a job that *moves money*?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Real or scam #6",
+   "follow_sub": "Follow so you don't miss it",
+   "lines": [
+    [
+     1.0,
+     "Ever offered one? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

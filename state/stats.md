@@ -123,3 +123,22 @@ date, title, format, YT views, IG views, IG avg watch (s), saves, shares
 Held viewers longest: Nvidia Part 1 repost (13.3 s), then 20 LPA (9.9 s) and the reshipping scam (10.1 s). The Nvidia run is fading on Instagram: Part 2 at 7.3 s and 118 views, Part 3 at 8.4 s and 84 views. On YouTube the work-rights myths and 12 LPA lead (205-348). Reach: 20 LPA (1,603) is still the only Reel past 200 since Dec 9.
 YouTube: the Dec 11 7:45 PM post failed with "daily posting limit" although it was only the second try that calendar day: with posts at 1:00, 7:45 and 9:00 PM every day, any 24 hours holds 4 YouTube posts. YouTube can carry about 2 a day at 8 hours apart, against 4 videos made a day.
 2026-12-12 tried: a new phone opener (an "Interview App" install card stamped SPYWARE) to lift the scam hold, and CTC Part 5 at 50 LPA (the biggest tax cut yet, ₹80,724 a month), because the WhatsApp scam held only 5.2 s and the CTC Reels with big tax cuts (12 and 20 LPA) out-reached the small-tax 6 LPA (124 views); result of yesterday's try: not judged, the Dec 11 batch was never posted.
+
+## 2026-12-13 snapshot (Buffer, sent posts from the last 7 days; IG metrics updated Dec 12 late evening, YT Dec 12 afternoon)
+date, title, format, YouTube views, Instagram views, IG average watch time (s), saves, shares
+- 2026-12-12, Nvidia hearings Part 4 (7:45 PM), cartoon series, -, 38 (reach 33), 6.92, 1, 0 (too early, about 14 hours)
+- 2026-12-12, Real or Scam? #2 WhatsApp interview, YouTube copy (11 AM), cartoon Real or Scam?, 139, -, -, -, -
+- 2026-12-11, 20 LPA, YouTube copy (9 PM), cartoon Is it true?, 381, -, -, -, -
+- 2026-12-11, Nvidia hearings Part 3, cartoon series, -, 116, 8.24, -, -
+- 2026-12-10, Is it true? #2 six-second resume, cartoon Is it true?, -, 116, 6.29, 0, 0
+- 2026-12-10, Nvidia hearings Part 2, cartoon series, 137, 118, 7.32, 0, 0
+- 2026-12-10, What your CTC really pays Part 3, 6 LPA (₹), cartoon Is it true?, -, 124, 7.71, 0, 0
+- 2026-12-10, Real or Scam? #2 WhatsApp interview, cartoon Real or Scam?, -, 112, 5.17, 0, 1
+- 2026-12-09, Is it true? #1 bad references ($), cartoon Is it true?, -, 195, 8.74, 0, 0
+- 2026-12-09, Nvidia hearings Part 1 repost, cartoon series, -, 592, 13.33, 0, 0
+- 2026-12-09, What your CTC really pays Part 2, 20 LPA (₹), cartoon Is it true?, -, 1604, 9.84, 3, 1
+- 2026-12-09, Real or Scam? #1 reshipping, cartoon Real or Scam?, -, 178, 10.05, 0, 0
+- YouTube copies: 12 LPA 355, two weeks' notice 223, overtime 206.
+Held viewers longest: Nvidia Part 1 repost (13.3 s), then the reshipping scam (10.1 s) and 20 LPA (9.8 s). Shortest: WhatsApp interview (5.2 s). The Nvidia run keeps fading on Instagram: 13.3 s, then 7.3, 8.2 and 6.9 s. On YouTube the CTC copies lead (20 LPA 381, 12 LPA 355). Only one new Reel went out on Dec 12 (Nvidia Part 4), so yesterday's best and worst rest on it alone.
+YouTube still carries about 2 posts a day against 4 videos made a day; its queue now runs to Sat 19 Dec.
+2026-12-13 tried: a comparison hook in CTC Part 6 (15 LPA against 12 LPA: ₹25,000 more CTC a month, only about ₹12,400 more in hand) and a new bank "money received" opener for Real or Scam? #5, because the CTC Reels and YouTube copies lead (20 LPA 1,604 IG views, 381 and 355 on YouTube) and the WhatsApp scam held only 5.2 s; result of yesterday's try: too early, the Dec 12 batch posts Dec 13-15.

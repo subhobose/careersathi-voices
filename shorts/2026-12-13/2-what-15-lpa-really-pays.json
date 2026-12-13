@@ -1,0 +1,141 @@
+{
+ "title": "What 15 LPA really pays each month",
+ "series": "WHAT YOUR CTC REALLY PAYS: PART 6",
+ "series_color": "navy",
+ "currency": "₹",
+ "room": "home",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "slide",
+   "company": "Your Company Pvt Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Senior Developer"
+    ],
+    [
+     "Location",
+     "Bengaluru"
+    ]
+   ],
+   "ctc": "₹15,00,000",
+   "guess": "₹1,25,000 a month?",
+   "guess_at": 0.9,
+   "start": 125000,
+   "real": 87808,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.92,
+     "Fifteen L P A. One lakh twenty-five thousand a month?",
+     0,
+     "15 LPA. ₹1.25 lakh a month?"
+    ],
+    [
+     0.95,
+     "No. About eighty-seven thousand eight hundred in hand.",
+     0,
+     "No. About ₹87,800 in hand."
+    ],
+    [
+     0.95,
+     "Just twelve thousand more than twelve L P A.",
+     0,
+     "Just ₹12,400 more than 12 LPA."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "₹1.25 lakh a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 125000,
+   "end_label": "Your real in-hand",
+   "rows": [
+    {
+     "label": "Variable pay",
+     "note": "10%, paid only if targets are met",
+     "amount": -12500,
+     "icon": "target"
+    },
+    {
+     "label": "PF, both sides",
+     "note": "12% of basic: yours + company's",
+     "amount": -15000,
+     "icon": "piggy"
+    },
+    {
+     "label": "Income tax",
+     "note": "New regime: rebate ends above ₹12 lakh",
+     "amount": -6486,
+     "icon": "shield"
+    },
+    {
+     "label": "Gratuity",
+     "note": "Only if you stay 5 years",
+     "amount": -3006,
+     "icon": "hourglass",
+     "line": 4
+    },
+    {
+     "label": "Professional tax",
+     "note": "₹200 a month in Karnataka",
+     "amount": -200,
+     "icon": "coin",
+     "line": 4,
+     "delay": 1.3
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 7 tomorrow: 10 LPA"
+   },
+   "lines": [
+    [
+     0.93,
+     "Twelve and a half thousand is variable pay.",
+     0,
+     "₹12,500 is variable pay."
+    ],
+    [
+     0.93,
+     "Fifteen thousand goes to P F, both sides.",
+     0,
+     "₹15,000 goes to PF, both sides."
+    ],
+    [
+     0.93,
+     "Tax takes six and a half thousand. At twelve L P A, zero.",
+     0,
+     "Tax takes ₹6,500. At 12 LPA, zero."
+    ],
+    [
+     0.93,
+     "Part seven tomorrow: ten L P A.",
+     0,
+     "Part 7 tomorrow: 10 LPA."
+    ],
+    [
+     0.93,
+     "Gratuity needs five years. Plus two hundred tax."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What's *your* CTC?",
+   "sub": "Comment it below",
+   "follow": "Tomorrow: what 10 LPA pays",
+   "follow_sub": "Follow for Part 7",
+   "lines": [
+    [
+     0.95,
+     "Your CTC? Comment it below."
+    ]
+   ]
+  }
+ ]
+}

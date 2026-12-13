@@ -1,0 +1,132 @@
+{
+ "title": "The Nvidia hearings, Part 7: back in 11 days",
+ "series": "THE NVIDIA HEARINGS · PART 7",
+ "series_color": "green",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "file",
+     "line": 0,
+     "word": 0,
+     "tab": "NOV 23, 2026",
+     "icon": "building",
+     "icon_color": [
+      118,
+      185,
+      0
+     ],
+     "name": "Nvidia's board",
+     "role": "Votes unanimously to bring Huang back as CEO"
+    },
+    {
+     "type": "quote",
+     "line": 1,
+     "word": 0,
+     "quote_from_word": 4,
+     "header": "THE BOARD",
+     "size": 44,
+     "text": "satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA",
+     "source": "Nvidia's release; SCMP"
+    },
+    {
+     "type": "file",
+     "line": 2,
+     "word": 0,
+     "tab": "ALSO CITED",
+     "icon": "building",
+     "icon_color": [
+      54,
+      110,
+      226
+     ],
+     "name": "U.S. officials",
+     "role": "Board says it got input from senior levels"
+    },
+    {
+     "type": "quote",
+     "line": 3,
+     "word": 0,
+     "quote_from_word": 5,
+     "header": "PRESIDENT TRUMP",
+     "size": 52,
+     "text": "correct and proper decision",
+     "source": "AP; SCMP"
+    },
+    {
+     "type": "file",
+     "line": 4,
+     "word": 0,
+     "tab": "SIX DAYS EARLIER",
+     "icon": "building",
+     "icon_color": [
+      200,
+      60,
+      70
+     ],
+     "name": "Nov 17",
+     "role": "Board said it did not intend to reinstate him"
+    },
+    {
+     "type": "question",
+     "line": 5,
+     "word": 0,
+     "text": "But the inquiry goes on..."
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "November twenty-third. Nvidia's board voted Jensen Huang back.",
+     0.0,
+     "Nov 23: Nvidia's board voted Jensen Huang back."
+    ],
+    [
+     0.93,
+     "The board said it was satisfied with his candor and ability to lead.",
+     0.1
+    ],
+    [
+     0.93,
+     "It said it got input from senior levels of the U.S. government.",
+     0.1
+    ],
+    [
+     0.93,
+     "President Trump called it the correct and proper decision.",
+     0.1,
+     "President Trump called it the “correct and proper decision.”"
+    ],
+    [
+     0.93,
+     "Six days earlier, the board had said it did not intend to reinstate him.",
+     0.1
+    ],
+    [
+     0.93,
+     "But the board's investigation goes on.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 7",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 8",
+   "follow_word": 2,
+   "next": "Next: the $13.3 billion records",
+   "lines": [
+    [
+     0.95,
+     "Part seven. Follow for part eight.",
+     0.0,
+     "Part 7. Follow for Part 8."
+    ]
+   ]
+  }
+ ]
+}

@@ -247,3 +247,22 @@ Send this to a friend who follows tech news.
 |---|---|---|
 | Instagram | 6b1ccf536424bceeb2f90789 | 2026-12-14T19:45:00+05:30 |
 | YouTube | 6b1ccf54eb81417f37ec71fe | 2026-12-15T19:45:00+05:30 |
+
+## Part 7: back in 11 days (part-7.mp4, made 2026-12-13)
+Proposed: Instagram Tue 16 Dec, 7:45 PM; YouTube Sun 20 Dec, 9:30 PM (YouTube's queue already runs to Sat 19 Dec, with Part 6 on Wed 16 Dec). Drafts only.
+File: part-7.mp4 (about 23 s). Spec: part-7.json. Green badge.
+Sources, two per beat: Nvidia's Nov 23 release (via HPCwire) and SCMP for the unanimous vote, the "candor" quote and input from senior U.S. officials; AP (via advisor.ca) and SCMP for Trump's "correct and proper decision"; AP and Let's Data Science (citing CBS) for the board saying on Nov 17 that it did not intend to reinstate him. The release also says the board's investigation "will proceed to conclusion". Left out: the share jump (outlets give 31% to 33%) and Trump's "my intervention" quote (AP only today).
+
+### YouTube
+**Title:** The Nvidia hearings, Part 7: back in 11 days
+**Description:**
+On Nov 23, 2026, Nvidia's board voted unanimously to reinstate Jensen Huang as CEO, 11 days after he resigned. The board said it was "satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA" and that it had received input from senior levels of the U.S. government (Nvidia's release; SCMP). President Trump called it the "correct and proper decision" (AP; SCMP). Six days earlier, the board had said it did not intend to reinstate him (AP; CBS via Let's Data Science). Nvidia says its investigation continues. Cartoon; based on public testimony and reporting. Part 8 next: the $13.3 billion records.
+#shorts #nvidia #jensenhuang #technews #aichips #semiconductors #bigtech #ceo #business #stockmarket
+
+### Instagram
+The Nvidia hearings, Part 7: back in 11 days. Part 8 next: the $13.3 billion records.
+On Nov 23, 2026, Nvidia's board voted unanimously to bring Jensen Huang back as CEO. It said it was "satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA" and had input from senior levels of the U.S. government. President Trump called it the "correct and proper decision". Six days earlier, the board had said it did not intend to reinstate him.
+Told from the public record: Nvidia's release and reporting by AP, SCMP and CBS.
+Was bringing him back the right call? Comment below.
+Send this to a friend who follows tech news.
+#nvidia #jensenhuang #technews #aichips #bigtech

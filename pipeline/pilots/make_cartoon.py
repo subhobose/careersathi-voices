@@ -267,6 +267,24 @@ def app_sprite(label, t, stamp_q=0.0, stamp="SPYWARE"):
     return im
 
 
+def transfer_sprite(amount, t, stamp_q=0.0, stamp="STOLEN"):
+    """A bank 'money received' card for the phone opener (spec "opener": "transfer"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 380, 230, 190)
+    p.rr(-200, -160, 200, 170, 24, (236, 248, 246), ow=9)
+    p.rr(-170, -136, -70, -36, 22, (20, 150, 160), ow=6)
+    p.text(-120, -86, "$", 56, WHITE)
+    p.text(-50, -104, "Money received", 30, INK, anchor="lm")
+    p.text(-50, -64, "Into YOUR account", 24, (110, 130, 140), face=REG, anchor="lm")
+    q = clamp01(t / 0.8)
+    p.text(0, 24, "+ " + amount, 78, (20, 130, 90))
+    p.rr(-170, 92, 170, 146, 16, (20, 150, 160), ow=6)
+    p.text(0, 119, "SEND IT ON" if q >= 1 else "Arriving...", 30, WHITE)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 190, w=200)
+    return im
+
+
 def passbook_sprite(head, text, t):
     """A PF passbook that opens to show its balance (spec "opener": "passbook")."""
     p = Pen(560, 480, 280, 240)
@@ -645,6 +663,15 @@ def render_phone(s, lt, dur):
             rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, app_sprite(s.get("app_label", "Interview App"), lt - 0.5, sq, s.get("app_stamp", "SPYWARE")), x + 10, 240, 0.72 * (1 - out_q), rot)
+    # opener: a 'money received' card slides in and gets stamped at the verdict (spec "opener": "transfer")
+    elif s.get("opener") == "transfer":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, transfer_sprite(s.get("transfer", "$1,800"), lt - 0.5, sq, s.get("transfer_stamp", "STOLEN")), x + 10, 240, 0.72 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -814,6 +841,9 @@ def render_offer(s, lt, dur):
     elif s.get("opener") == "spin":
         sq_ = ease_back(clamp01(lt / 0.6), 1.2)
         paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop, max(0.05, sq_), rot + 360 * (1 - ease(clamp01(lt / 0.6))))
+    elif s.get("opener") == "slide":
+        sq_ = ease_back(clamp01(lt / 0.55), 1.1)
+        paste_c(img, paper, LX + LW / 2 + 1200 * (1 - sq_), LY + LH / 2 + 28 * droop, 1.0, rot + 14 * (1 - ease(clamp01(lt / 0.55))))
     elif s.get("opener") == "envelope":
         rq = ease(clamp01((lt - 0.05) / 0.55))
         paste_c(img, paper, LX + LW / 2, LY + LH / 2 + 28 * droop + 260 * (1 - rq), 1.0, rot * rq)
@@ -1496,7 +1526,7 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
-                elif s.get("opener") in ("box", "id", "login", "app"):
+                elif s.get("opener") in ("box", "id", "login", "app", "transfer"):
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)
@@ -1521,6 +1551,8 @@ def make_sfx(path, total, slides, sr=48000):
                 add(t0 + 0.05, sweep(1600, 500, 0.4, 2), 0.35); add(t0 + 0.5, clank(), 0.55)
             elif s.get("opener") == "spin":
                 add(t0 + 0.02, sweep(400, 1800, 0.55, 3), 0.4); add(t0 + 0.6, ding(), 0.45)
+            elif s.get("opener") == "slide":
+                add(t0 + 0.02, swish(), 0.7); add(t0 + 0.55, clank(), 0.45)
             add(t0 + 0.45, sweep(800, 1600, 0.25, 4), 0.25)
             add(t0 + 0.5, ding(), 0.3)
             add(t0 + tg, sweep(600, 1200, 0.4, 2), 0.2)
