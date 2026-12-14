@@ -162,3 +162,8 @@ Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic,
 Would you take 2 crore in a high-tax job? Comment YES or NO.
 Send this to a friend who dreams of a crore package.
 #salary #ctc #incometax #personalfinance #salaryindia
+
+### Posted and scheduled (2026-12-14, later)
+- 8-what-35-lpa-really-pays: 6b1fc501d2cc188515698fdb, sent 4:00 PM
+- 10-what-2-crore-really-pays: 6b1fcfc4276a44646a621e21, sent 4:45 PM
+- 9-what-1-5-crore-really-pays: 6b1fc51de7bab4aa59793ad3, scheduled 8:30 PM (moved into the queue at 5:32 PM after the 5:30 PM post went out)
