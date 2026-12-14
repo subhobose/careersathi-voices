@@ -1,0 +1,12 @@
+{"title":"Quick quiz: you resign. How soon are your due wages paid?","series":"QUICK QUIZ #1","series_color":"purple","room":"office",
+"slides":[{"kind":"quiz","question":"You resign. Wages due are paid within...","options":["2 working days","30 days","45 days"],"answer":0,"reveal_line":1,
+"points":[{"text":"Law since Nov 21, 2025","line":2},{"text":"Counts from your last day","line":3},{"text":"Gratuity: 30 days","line":4}],
+"follow_banner":{"line":5,"text":"Quiz #2 next"},
+"lines":[[0.95,"You resign. How soon are your due wages paid?"],
+[0.95,"Two working days, under India's new wage code.",0.1],
+[0.95,"The Code on Wages took effect on November 21, 2025.",0.1],
+[0.95,"Section 17 covers resigning. The clock starts on your last working day.",0.1,"Section 17(2) covers resigning. The clock starts on your last working day."],
+[0.95,"That's wages. Gratuity has its own thirty day deadline.",0.1],
+[0.95,"Next, quick quiz number two. Follow."]]},
+{"kind":"cta","question":"Got paid *on time* when you quit?","sub":"Comment YES or NO","follow":"Next: Quick quiz #2","follow_sub":"Follow so you catch it",
+"lines":[[0.95,"Did you? Comment yes or no."]]}]}

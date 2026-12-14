@@ -1353,8 +1353,206 @@ def render_cta(s, lt, dur):
     return img
 
 
+# ------------------------------------------------------------------ quiz
+OPT_COLS = ((54, 110, 226), (240, 130, 40), (128, 92, 214))
+
+
+def q_card(text):
+    rows = wrap_words(plain(text), 24)
+    h = 70 + 74 * len(rows)
+    p = Pen(940, h + 24, 10, 10)
+    p.rr(8, 14, 928, h + 8, 40, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 920, h, 40, WHITE, ow=9)
+    for i, r in enumerate(rows):
+        p.text(460, 35 + 37 + 74 * i, r, 60, INK)
+    return p.get()
+
+
+def opt_chip(letter, text, col, state=0):
+    """state 0 plain, 1 right (green, tick), 2 wrong (grey, cross)."""
+    p = Pen(900, 150, 10, 10)
+    fill = WHITE if state == 0 else ((30, 160, 96) if state == 1 else (206, 206, 214))
+    fg = INK if state == 0 else (WHITE if state == 1 else (120, 120, 132))
+    p.rr(6, 12, 886, 136, 40, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 880, 124, 40, fill, ow=8)
+    p.ell(72, 62, 44, 44, col if state != 2 else (160, 160, 172), ow=6)
+    p.text(72, 64, letter, 52, WHITE)
+    size = 54 if p.tlen(text, 54) < 680 else 44
+    p.text(138, 64, plain(text), size, fg, anchor="lm")
+    if state == 1:
+        p.ell(812, 62, 40, 40, WHITE, ow=6)
+        p.line([(790, 64), (806, 80), (834, 44)], (30, 160, 96), 11)
+    elif state == 2:
+        p.line([(140, 62), (720, 62)], RED, 10)
+    return p.get()
+
+
+def quiz_keys(s):
+    if "_keys" in s:
+        return s["_keys"]
+    tv = beat_at(s, s["reveal_line"])
+    tb = tv + 1.3
+    sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="wide", mouth="flat", pose="think", hop=True, brow=0.5),
+          dict(t=0.9, eyes="normal", mouth="wobble", pose="think", looky=-0.9, lookx=0.3, brow=0.6),
+          dict(t=tv, eyes="star", mouth="grin", pose="cheer", hop=True, brow=0, looky=0, lookx=0),
+          dict(t=tb, eyes="happy", mouth="smile", pose="point", looky=-0.9)]
+    s["_keys"] = (sk, tv, tb)
+    return s["_keys"]
+
+
+def render_quiz(s, lt, dur):
+    sk, tv, tb = quiz_keys(s)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
+    if "_qc" not in s:
+        s["_qc"] = q_card(s["question"])
+    qy = 250 + s["_qc"].height / 2
+    q = lt / 0.4
+    paste_c(img, s["_qc"], 540, lerp(-300, qy, ease_back(clamp01(q), 1.4)), 1.0, lerp(-8, 0, ease(clamp01(q))))
+    top = 250 + s["_qc"].height + 30
+    ans = s["answer"]
+    for i, o in enumerate(s["options"]):
+        t = 0.25 + i * 0.15
+        if lt < t:
+            continue
+        st = 0 if lt < tv else (1 if i == ans else 2)
+        k = "_o%d_%d" % (i, st)
+        if k not in s:
+            s[k] = opt_chip("ABC"[i], o, OPT_COLS[i % 3], st)
+        y = top + 75 + i * 160
+        x = 540 + (1 - ease(clamp01((lt - t) / 0.35))) * (900 if i % 2 else -900)
+        sc, al = 1.0, 1.0
+        if lt >= tv:
+            pq = (lt - tv) / 0.35
+            if i == ans:
+                sc = 1.0 + 0.12 * math.sin(math.pi * clamp01(pq))
+            if lt >= tb:
+                mq = ease((lt - tb) / 0.4)
+                if i == ans:
+                    y = lerp(y, top + 75, mq)
+                else:
+                    al = 1 - mq
+                    y += 260 * mq
+        if al > 0.02:
+            paste_c(img, s[k], x, y, sc, 0, al)
+    if 0 <= lt - tv < 0.45:
+        speed_lines(img, 540, top + 75 + ans * 160, (lt - tv) / 0.45)
+    # 3-2-1 countdown until the reveal
+    c0 = 0.7
+    if c0 <= lt < tv:
+        n = 3 - int(3 * (lt - c0) / max(0.3, tv - c0))
+        paste_c(img, alarm_clock(max(1, n), lt), 170, 1300, 0.9 * popscale((lt - c0) / 0.3, 1.8))
+    # point cards under the answer
+    for i, pt in enumerate(s.get("points") or []):
+        t = beat_at(s, pt["line"])
+        if lt >= max(t, tb + 0.4):
+            k = "_pt%d" % i
+            if k not in s:
+                s[k] = point_card(pt["text"])
+            q = (lt - max(t, tb + 0.4)) / 0.35
+            paste_c(img, s[k], 540 + (1 - ease(clamp01(q))) * 600, top + 195 + i * 128, 0.6 + 0.4 * popscale(q, 2.0))
+    place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
+    if 0 <= lt - tv < 0.3:
+        img = shake(img, 0.6 * (1 - (lt - tv) / 0.3), lt)
+    return img
+
+
+# ------------------------------------------------------------------ versus
+def vs_head(text, col):
+    p = Pen(470, 130, 10, 10)
+    p.rr(6, 12, 456, 122, 34, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 450, 110, 34, col, ow=9)
+    p.text(225, 57, text, 56 if p.tlen(text, 56) < 400 else 46, WHITE, stroke=6)
+    return p.get()
+
+
+def vs_card(text, good):
+    rows = wrap_words(plain(text), 15)
+    h = max(128, 40 + 56 * len(rows))
+    tint = (226, 248, 234) if good else (253, 228, 230)
+    p = Pen(470, h + 24, 10, 10)
+    p.rr(6, 12, 456, h + 8, 30, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 450, h, 30, tint, ow=7)
+    p.ell(46, 46, 26, 26, (30, 160, 96) if good else RED, ow=5)
+    if good:
+        p.line([(33, 47), (43, 58), (60, 35)], WHITE, 8)
+    else:
+        p.line([(36, 36), (56, 56)], WHITE, 8); p.line([(56, 36), (36, 56)], WHITE, 8)
+    y0 = h / 2 - 56 * (len(rows) - 1) / 2
+    for i, r in enumerate(rows):
+        p.text(250, y0 + 56 * i, r, 44, INK)
+    return p.get()
+
+
+def vs_disc(t):
+    p = Pen(190, 190, 95, 95)
+    p.ell(0, 0, 80, 80, YEL, ow=10)
+    p.text(0, 6, "VS", 74, INK)
+    return p.get()
+
+
+def versus_keys(s):
+    if "_keys" in s:
+        return s["_keys"]
+    sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="wide", mouth="open_o", pose="cheeks", hop=True, brow=0.4)]
+    for i, r in enumerate(s["rows"]):
+        t = beat_at(s, r["line"])
+        sk.append(dict(t=t, eyes="normal", mouth="smile", pose="pointl", lookx=-0.8, looky=-0.6, brow=0))
+        sk.append(dict(t=t + 0.6, eyes="flat", mouth="wobble", pose="point", lookx=0.8, looky=-0.6, brow=0.5))
+    w = s.get("winner")
+    if w:
+        sk.append(dict(t=beat_at(s, w["line"]), eyes="happy", mouth="grin", pose="thumbs", lookx=0, looky=0, hop=True, brow=0))
+    s["_keys"] = sk
+    return sk
+
+
+def render_versus(s, lt, dur):
+    sk = versus_keys(s)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
+    L, R = s["left"], s["right"]
+    if "_hl" not in s:
+        s["_hl"] = vs_head(L["head"], BADGE_COLS.get(L.get("col", "green"), (30, 160, 96)))
+        s["_hr"] = vs_head(R["head"], BADGE_COLS.get(R.get("col", "red"), RED))
+    hq = clamp01(lt / 0.4)
+    paste_c(img, s["_hl"], lerp(-300, 285, ease_back(hq, 1.3)), 350, 1.0, lerp(-10, -3, hq))
+    paste_c(img, s["_hr"], lerp(1380, 795, ease_back(hq, 1.3)), 350, 1.0, lerp(10, 3, hq))
+    # divider
+    d = ImageDraw.Draw(img)
+    dq = ease(clamp01((lt - 0.2) / 0.5))
+    if dq > 0:
+        d.line([(540, 440), (540, 440 + 520 * dq)], fill=OUT, width=10)
+    vq = (lt - 0.3) / 0.35
+    if vq > 0:
+        paste_c(img, vs_disc(lt), 540, 350, popscale(vq, 2.0), lerp(-180, 0, ease(clamp01(vq))))
+    y = 455
+    for i, r in enumerate(s["rows"]):
+        t = beat_at(s, r["line"])
+        if i:
+            y += 18
+        kl, kr = "_vl%d" % i, "_vr%d" % i
+        if kl not in s:
+            s[kl] = vs_card(r["left"], True)
+            s[kr] = vs_card(r["right"], False)
+        h = max(s[kl].height, s[kr].height) - 24
+        cy = y + h / 2 + 12
+        if lt >= t:
+            q = (lt - t) / 0.35
+            paste_c(img, s[kl], 285 - (1 - ease(clamp01(q))) * 700, cy, 0.7 + 0.3 * popscale(q, 2.0))
+        if lt >= t + 0.45:
+            q = (lt - t - 0.45) / 0.35
+            paste_c(img, s[kr], 795 + (1 - ease(clamp01(q))) * 700, cy, 0.7 + 0.3 * popscale(q, 2.0))
+        y += h
+    w = s.get("winner")
+    if w and lt >= beat_at(s, w["line"]):
+        if "_win" not in s:
+            s["_win"] = sticker(w["text"], (30, 160, 96), 52, rot=-4)
+        q = (lt - beat_at(s, w["line"])) / 0.3
+        paste_c(img, s["_win"], 540, 350, 1.25 * popscale(q, 2.0), -4)
+    place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
+    return img
+
+
 RENDER = {"phone": render_phone, "offer": render_offer, "breakdown": render_breakdown, "cta": render_cta,
-          "myth": render_myth}
+          "myth": render_myth, "quiz": render_quiz, "versus": render_versus}
 if hearing:
     RENDER.update(hearing=hearing.render_hearing, series_end=hearing.render_series_end)
 
@@ -1611,6 +1809,27 @@ def make_sfx(path, total, slides, sr=48000):
                 add(t0 + tb + 0.5, pop(), 0.5)
                 add(t0 + tb + 0.75, pop(), 0.6)
                 add(t0 + tl + 0.2, pop(), 0.6)
+        elif k == "quiz":
+            sk, tv, tb = quiz_keys(s)
+            add(t0, pop(), 0.8); add(t0 + 0.05, swish(), 0.6)
+            for i in range(len(s["options"])):
+                add(t0 + 0.25 + i * 0.15, pop(), 0.5)
+            for j in range(int(max(0, tv - 0.7) / 0.25)):
+                add(t0 + 0.7 + j * 0.25, tick, 0.4)
+            add(t0 + tv, hit(), 0.9); add(t0 + tv + 0.05, sweep(400, 1600, 0.4, 2), 0.35); add(t0 + tv + 0.2, ding(), 0.45)
+            add(t0 + tb, swish(), 0.4)
+            for pt in s.get("points") or []:
+                tp = max(beat_at(s, pt["line"]), tb + 0.4)
+                add(t0 + tp, swish(), 0.4); add(t0 + tp + 0.25, ding(), 0.3)
+        elif k == "versus":
+            add(t0, swish(), 0.7); add(t0 + 0.35, clank(), 0.5); add(t0 + 0.4, pop(), 0.6)
+            for r in s["rows"]:
+                tr = beat_at(s, r["line"])
+                add(t0 + tr, swish(), 0.45); add(t0 + tr + 0.3, ding(), 0.3)
+                add(t0 + tr + 0.45, swish(), 0.45); add(t0 + tr + 0.75, sweep(700, 300, 0.25, 5), 0.25)
+            if s.get("winner"):
+                tw = beat_at(s, s["winner"]["line"])
+                add(t0 + tw, pop(), 0.7); add(t0 + tw + 0.1, ding(), 0.45)
         elif k == "breakdown":
             for i, r in enumerate(s["rows"]):
                 tb = t0 + row_at(s, i)
