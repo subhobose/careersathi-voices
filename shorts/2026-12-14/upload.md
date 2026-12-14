@@ -72,3 +72,7 @@ Instagram: Thu 17 Dec, 7:45 PM. YouTube: Mon 22 Dec, 9:30 PM. Magenta badge. Ful
 | 3 Is it true? #6 | YouTube | 6b1f71fd4e5641fbcc031076 | 2026-12-23T11:00:00+05:30 |
 | Nvidia Part 8 | Instagram | 6b1f71fc409ff95798af8a05 | 2026-12-17T19:45:00+05:30 |
 | Nvidia Part 8 | YouTube | 6b1f71fc4e5641fbcc031075 | 2026-12-22T21:30:00+05:30 |
+
+## Scheduling (2026-12-14, on the user's "Schedule all")
+Scheduled: Instagram 6b1e224874fb133409302119 (CTC 6, Dec 15 6:30 PM), 6b1e22282efac0defcf732e9 (RoS #5, Dec 15 9:00 PM), 6b1e22494e5641fbcc9f030d (IIT #5, Dec 16 1:00 PM), 6b1e224a2efac0defcf7354b (Nvidia 7, Dec 16 7:45 PM), 6b1f71facc218f1d97e82949 (CTC 7, Dec 16 6:30 PM); YouTube 6b1e2249cc218f1d97839dc5 (CTC 6, Dec 20 11:00 AM).
+Still drafts because Buffer allows 10 scheduled posts per channel and both channels are full: Instagram RoS #6, IIT #6, Nvidia 8; YouTube Nvidia 7, IIT #5, RoS #5, CTC 7, Nvidia 8, IIT #6, RoS #6. Schedule them at their planned times as slots free up.

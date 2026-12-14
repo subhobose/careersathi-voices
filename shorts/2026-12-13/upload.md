@@ -89,3 +89,7 @@ Send this to a friend who follows tech news.
 | 3 | YouTube | 6b1e224a74fb13340930211b | 2026-12-21T11:00:00+05:30 |
 | Nvidia Part 7 | Instagram | 6b1e224a2efac0defcf7354b | 2026-12-16T19:45:00+05:30 |
 | Nvidia Part 7 | YouTube | 6b1e224bbee0e9daaebcc790 | 2026-12-20T21:30:00+05:30 |
+
+## Scheduling (2026-12-14, on the user's "Schedule all")
+Scheduled: Instagram 6b1e224874fb133409302119 (CTC 6, Dec 15 6:30 PM), 6b1e22282efac0defcf732e9 (RoS #5, Dec 15 9:00 PM), 6b1e22494e5641fbcc9f030d (IIT #5, Dec 16 1:00 PM), 6b1e224a2efac0defcf7354b (Nvidia 7, Dec 16 7:45 PM), 6b1f71facc218f1d97e82949 (CTC 7, Dec 16 6:30 PM); YouTube 6b1e2249cc218f1d97839dc5 (CTC 6, Dec 20 11:00 AM).
+Still drafts because Buffer allows 10 scheduled posts per channel and both channels are full: Instagram RoS #6, IIT #6, Nvidia 8; YouTube Nvidia 7, IIT #5, RoS #5, CTC 7, Nvidia 8, IIT #6, RoS #6. Schedule them at their planned times as slots free up.
