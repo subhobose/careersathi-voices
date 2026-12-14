@@ -291,3 +291,9 @@ Told from the public record: reporting by Reuters via The Next Web, TweakTown an
 Should chip deals like these be public? Comment below.
 Send this to a friend who follows tech news.
 #nvidia #jensenhuang #technews #aichips #bigtech
+
+### Part 8 Buffer drafts
+| Platform | Post id | dueAt |
+|---|---|---|
+| Instagram | 6b1f71fc409ff95798af8a05 | 2026-12-17T19:45:00+05:30 |
+| YouTube | 6b1f71fc4e5641fbcc031075 | 2026-12-22T21:30:00+05:30 |

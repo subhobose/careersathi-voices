@@ -61,3 +61,14 @@ Send this to a friend who's job hunting after a break.
 
 ## Nvidia hearings, Part 8: the $13.3 billion records (series/jensen-huang/part-8.mp4)
 Instagram: Thu 17 Dec, 7:45 PM. YouTube: Mon 22 Dec, 9:30 PM. Magenta badge. Full captions in series/jensen-huang/upload.md.
+## Buffer drafts (all status draft, nothing scheduled)
+| Video | Platform | Post id | dueAt |
+|---|---|---|---|
+| 1 Real or Scam? #6 | Instagram | 6b1f71fabee0e9daae20b5d0 | 2026-12-16T21:00:00+05:30 |
+| 1 Real or Scam? #6 | YouTube | 6b1f71fe4e5641fbcc031078 | 2026-12-23T21:30:00+05:30 |
+| 2 CTC Part 7, 10 LPA | Instagram | 6b1f71facc218f1d97e82949 | 2026-12-16T18:30:00+05:30 |
+| 2 CTC Part 7, 10 LPA | YouTube | 6b1f71fc5764005428bc6095 | 2026-12-22T11:00:00+05:30 |
+| 3 Is it true? #6 | Instagram | 6b1f71fb5764005428bc6094 | 2026-12-17T13:00:00+05:30 |
+| 3 Is it true? #6 | YouTube | 6b1f71fd4e5641fbcc031076 | 2026-12-23T11:00:00+05:30 |
+| Nvidia Part 8 | Instagram | 6b1f71fc409ff95798af8a05 | 2026-12-17T19:45:00+05:30 |
+| Nvidia Part 8 | YouTube | 6b1f71fc4e5641fbcc031075 | 2026-12-22T21:30:00+05:30 |
