@@ -41,3 +41,6 @@
 2026-12-14 extra: CTC in-hand 35 LPA, guess hook (Instagram only)
 2026-12-14 extra: CTC in-hand 1.5 crore, 15% surcharge, guess hook (Instagram only)
 2026-12-14 extra: CTC in-hand 2 crore, 15% surcharge, contrarian hook (Instagram only)
+- 2026-12-14 Real vs Fake #1: real job offer vs scam job offer (interview vs chat hire, fee, fake check; US FTC job scams page)
+- 2026-12-14 Quick quiz #1: wages due within 2 working days of resigning (India, Code on Wages 2019 s17(2), in force 21 Nov 2025)
+- 2026-12-14 Quick quiz #2: which job message is the scam (registration fee; Delhi Police cyber cell, Andhra Pradesh police; 1930)

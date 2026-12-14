@@ -167,3 +167,11 @@ Send this to a friend who dreams of a crore package.
 - 8-what-35-lpa-really-pays: 6b1fc501d2cc188515698fdb, sent 4:00 PM
 - 10-what-2-crore-really-pays: 6b1fcfc4276a44646a621e21, sent 4:45 PM
 - 9-what-1-5-crore-really-pays: 6b1fc51de7bab4aa59793ad3, scheduled 8:30 PM (moved into the queue at 5:32 PM after the 5:30 PM post went out)
+
+## Format swap (2026-12-14, 6:30 PM IST, the user: "Try diff types of videos not just diff numbers on similar videos")
+Moved to draft (times kept, not deleted): 1.5 crore 6b1fc51de7bab4aa59793ad3 (was 8:30 PM), 18 LPA 6b1fc360b8ed895a4fffa473 (was 10:15 PM), 70 LPA 6b1fc3600ee05c6ff1d8630e (was 11:15 PM). Not added to the drafts routine.
+New Instagram Reels, scheduled:
+- 11-real-vs-scam-job-offer, Real vs Fake #1, 8:30 PM, 6b1fe8bd8e9324247c418b7f
+- 12-quiz-resign-wages-two-days, Quick quiz #1, 10:15 PM, 6b1fe8c0e708f23fdbd37014
+- 13-quiz-which-job-message-is-scam, Quick quiz #2, 11:15 PM, 6b1fe8c1e708f23fdbd3741b
+Sources: consumer.ftc.gov job scams page and FTC alerts (Nov 2023, Jul 2025); Code on Wages s17(2) bare act, PIB release on the labour codes taking effect 21 Nov 2025, LiveLaw (3 Oct 2026); Delhi Police cyber crime job fraud page, Eluru District Police (Andhra Pradesh), DoT Sanchar Saathi (1930, cybercrime.gov.in).
