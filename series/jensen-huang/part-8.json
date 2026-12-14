@@ -1,0 +1,131 @@
+{
+ "title": "The Nvidia hearings, Part 8: the $13.3 billion records",
+ "series": "THE NVIDIA HEARINGS · PART 8",
+ "series_color": "magenta",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "file",
+     "line": 0,
+     "word": 0,
+     "tab": "DEC 1, 2026",
+     "icon": "building",
+     "icon_color": [
+      230,
+      120,
+      40
+     ],
+     "name": "Megaspeed's records",
+     "role": "Reuters says they show $13.3bn in deals"
+    },
+    {
+     "type": "quote",
+     "line": 1,
+     "word": 0,
+     "quote_from_word": 7,
+     "header": "THE CATCH",
+     "size": 50,
+     "text": "not all completed sales or revenue",
+     "source": "TNW and TweakTown, citing Reuters"
+    },
+    {
+     "type": "file",
+     "line": 2,
+     "word": 0,
+     "tab": "BIGGEST CUSTOMER",
+     "icon": "building",
+     "icon_color": [
+      54,
+      110,
+      226
+     ],
+     "name": "An Alibaba unit",
+     "role": "Its Singapore subsidiary, per Reuters"
+    },
+    {
+     "type": "quote",
+     "line": 3,
+     "word": 0,
+     "quote_from_word": 4,
+     "header": "REUTERS",
+     "size": 50,
+     "text": "do not show hardware reaching China",
+     "source": "TNW; Techzine"
+    },
+    {
+     "type": "file",
+     "line": 4,
+     "word": 0,
+     "tab": "ITS ANSWER",
+     "icon": "building",
+     "icon_color": [
+      118,
+      185,
+      0
+     ],
+     "name": "Megaspeed",
+     "role": "Denies wrongdoing"
+    },
+    {
+     "type": "question",
+     "line": 5,
+     "word": 0,
+     "text": "Then, behind closed doors..."
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "Reuters saw Megaspeed's records: thirteen point three billion dollars.",
+     0.0,
+     "Reuters saw Megaspeed's records: $13.3 billion."
+    ],
+    [
+     0.93,
+     "Those deals involve Nvidia hardware, but they're not all completed sales.",
+     0.1
+    ],
+    [
+     0.93,
+     "The biggest customer was an Alibaba unit in Singapore.",
+     0.1
+    ],
+    [
+     0.93,
+     "Reuters said the records do not show hardware reaching China.",
+     0.1
+    ],
+    [
+     0.93,
+     "Megaspeed denies wrongdoing. Nvidia says it follows export rules.",
+     0.1
+    ],
+    [
+     0.93,
+     "And that same day, Huang faced Congress behind closed doors.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 8",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 9",
+   "follow_word": 2,
+   "next": "Next: behind closed doors",
+   "lines": [
+    [
+     0.95,
+     "Part eight. Follow for part nine.",
+     0.0,
+     "Part 8. Follow for Part 9."
+    ]
+   ]
+  }
+ ]
+}

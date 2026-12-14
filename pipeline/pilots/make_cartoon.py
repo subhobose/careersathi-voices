@@ -285,6 +285,22 @@ def transfer_sprite(amount, t, stamp_q=0.0, stamp="STOLEN"):
     return im
 
 
+def giftcard_sprite(amount, t, stamp_q=0.0, stamp="SCAM"):
+    """A store gift card with a scratch-off PIN strip for the phone opener (spec "opener": "giftcard"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 320, 230, 160)
+    p.rr(-210, -140, 210, 140, 26, (230, 70, 110), ow=9)
+    p.rr(-210, -140, 210, -60, 26, (250, 200, 70), ow=0)
+    p.text(0, -100, "GIFT CARD", 40, INK)
+    p.text(0, -12, amount, 80, WHITE)
+    q = clamp01(t / 0.8)
+    p.rr(-170, 56, 170, 112, 14, (190, 190, 196) if q < 1 else (250, 248, 236), ow=6)
+    p.text(0, 84, "Scratch for PIN" if q < 1 else "PIN  8F2K-77QX", 28, INK)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 160, w=200)
+    return im
+
+
 def passbook_sprite(head, text, t):
     """A PF passbook that opens to show its balance (spec "opener": "passbook")."""
     p = Pen(560, 480, 280, 240)
@@ -672,6 +688,14 @@ def render_phone(s, lt, dur):
             rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, transfer_sprite(s.get("transfer", "$1,800"), lt - 0.5, sq, s.get("transfer_stamp", "STOLEN")), x + 10, 240, 0.72 * (1 - out_q), rot)
+    elif s.get("opener") == "giftcard":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, giftcard_sprite(s.get("giftcard", "$500"), lt - 0.5, sq, s.get("giftcard_stamp", "SCAM")), x + 10, 240, 0.72 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -1526,7 +1550,7 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
-                elif s.get("opener") in ("box", "id", "login", "app", "transfer"):
+                elif s.get("opener") in ("box", "id", "login", "app", "transfer", "giftcard"):
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)

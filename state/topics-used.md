@@ -30,3 +30,7 @@
 - 2026-12-13: What your CTC really pays, Part 6: 15 LPA, about ₹87,808 in hand, ₹12,400 more than 12 LPA (India), cartoon
 - 2026-12-13: Is it true? #5 You must share your current salary (false; many US states ban asking, you may decline; FindLaw, Wikipedia), cartoon
 - 2026-12-13: Nvidia hearings Part 7, back in 11 days (series)
+- 2026-12-14: Real or scam? #6 Your new "CEO" texts asking you to buy gift cards and send the PINs (boss imposter; FTC, NY AG, Kaspersky), cartoon
+- 2026-12-14: What your CTC really pays, Part 7: 10 LPA, about ₹62,796 in hand with zero income tax (India), cartoon
+- 2026-12-14: Is it true? #6 A resume gap ruins your chances (mostly false if you explain it; LinkedIn 2022 survey via LinkedIn and Fast Company), cartoon
+- 2026-12-14: Nvidia hearings Part 8, the $13.3bn records (series)

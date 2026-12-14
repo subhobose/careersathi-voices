@@ -1,0 +1,101 @@
+{
+ "title": "Real or scam? Your new CEO texts asking for gift cards",
+ "series": "REAL OR SCAM? #6",
+ "series_color": "maroon",
+ "currency": "$",
+ "room": "lobby",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "giftcard",
+   "giftcard": "$500",
+   "giftcard_stamp": "SCAM",
+   "contact": "Your New CEO",
+   "status": "online",
+   "messages": [
+    "Hi, it's your CEO. Welcome aboard!",
+    "In a meeting, can't talk. Quick favor?",
+    "Buy 5 x $100 gift cards for a client.",
+    "Text me the PINs. I'll pay you back today."
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "Can't talk",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Gift cards",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Send the PINs",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#7 tomorrow: the dream job abroad"
+   },
+   "lines": [
+    [
+     1.0,
+     "Real or scam? Your new CEO texts you."
+    ],
+    [
+     1.0,
+     "Scam. Real bosses don't ask you to buy gift cards.",
+     0.2
+    ],
+    [
+     1.0,
+     "Can't talk means you can't check it's really them.",
+     0.15
+    ],
+    [
+     1.0,
+     "The FTC says only scammers ask for gift cards.",
+     0.15
+    ],
+    [
+     1.0,
+     "Once you send the PINs, the money's gone.",
+     0.15
+    ],
+    [
+     1.0,
+     "Tomorrow, scam number seven. Follow so you catch it.",
+     0.1
+    ],
+    [
+     1.0,
+     "Call your boss on a number you already know.",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Call your real boss.",
+    "line": 6
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever got a text from *the boss*?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Real or scam #7",
+   "follow_sub": "Follow so you don't miss it",
+   "lines": [
+    [
+     1.0,
+     "Ever got one? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

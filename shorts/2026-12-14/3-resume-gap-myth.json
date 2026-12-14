@@ -1,0 +1,86 @@
+{
+ "title": "Is it true? A resume gap ruins your chances",
+ "series": "IS IT TRUE? #6",
+ "series_color": "cyan",
+ "room": "library",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "clock",
+   "gift": "A RESUME GAP?",
+   "scare": "Is my career over?!",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "FALSE-ISH",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "51% like the context",
+     "line": 2
+    },
+    {
+     "text": "Half: restart any time",
+     "line": 3
+    },
+    {
+     "text": "Name the break",
+     "line": 6
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#7 tomorrow: are cover letters dead?"
+   },
+   "lines": [
+    [
+     0.95,
+     "Is it true? A resume gap ruins your chances?"
+    ],
+    [
+     0.95,
+     "Mostly false, if you explain it.",
+     0.15
+    ],
+    [
+     0.95,
+     "In a LinkedIn survey, 51% of hirers were likelier to contact you if you explain the break.",
+     0,
+     "In a LinkedIn survey, 51% of hirers were likelier to contact you if you explain the break."
+    ],
+    [
+     0.95,
+     "About half said people can restart their careers any time.",
+     0.1
+    ],
+    [
+     0.95,
+     "It's one job site's survey, from 2022.",
+     0.1
+    ],
+    [
+     0.95,
+     "Tomorrow: are cover letters dead? Follow."
+    ],
+    [
+     0.95,
+     "So name the break, and say what you did.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Ever had a *career break*?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: cover letters",
+   "follow_sub": "Follow for Is it true? #7",
+   "lines": [
+    [
+     0.95,
+     "Had one? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

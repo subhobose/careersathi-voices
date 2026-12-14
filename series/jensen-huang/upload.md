@@ -272,3 +272,22 @@ Send this to a friend who follows tech news.
 |---|---|---|
 | Instagram | 6b1e224a2efac0defcf7354b | 2026-12-16T19:45:00+05:30 |
 | YouTube | 6b1e224bbee0e9daaebcc790 | 2026-12-20T21:30:00+05:30 |
+
+## Part 8: the $13.3 billion records (part-8.mp4, made 2026-12-14)
+Proposed: Instagram Thu 17 Dec, 7:45 PM; YouTube Mon 22 Dec, 9:30 PM (YouTube's queue already runs to Mon 21 Dec). Drafts only.
+File: part-8.mp4. Spec: part-8.json. Magenta badge.
+Sources, two per beat: The Next Web (Dec 2) and TweakTown (Dec 1), both citing Reuters, for the $13.3bn in 110 contract approvals and "not all completed sales or revenue"; TNW and Techzine (Dec 1) for Apex, Alibaba's Singapore subsidiary, as the largest customer; TNW, Techzine and TweakTown for the records not showing hardware reaching China; TNW and TweakTown for Megaspeed's denial; TNW for Nvidia's "Our policy is to comply with export control restrictions". Left out: the New York Times' server tracing and TweakTown's "allegedly stopped authorizing sales" line.
+
+### YouTube
+**Title:** The Nvidia hearings, Part 8: the $13.3bn records
+**Description:**
+On Dec 1, 2026, Reuters reported that internal Megaspeed records show about $13.3 billion in contracts involving Nvidia hardware in 2024 and 2025. The totals count deposits, amendments and overlapping deals, so they are not all completed sales (The Next Web and TweakTown, citing Reuters). The biggest customer was Apex, Alibaba's Singapore unit (TNW; Techzine). Reuters said the documents do not show hardware reaching China. Megaspeed denies wrongdoing, and Nvidia says its policy is to comply with export controls (TNW). Cartoon; based on public testimony and reporting. Part 9 next: behind closed doors.
+#shorts #nvidia #jensenhuang #megaspeed #exportcontrols #aichips #semiconductors #technews #bigtech #reuters
+
+### Instagram
+The Nvidia hearings, Part 8: the $13.3 billion records. Part 9 next: behind closed doors.
+Reuters reported on Dec 1 that Megaspeed's internal records show about $13.3 billion in deals involving Nvidia hardware, though not all completed sales. The biggest customer was an Alibaba unit in Singapore. Reuters said the records do not show hardware reaching China. Megaspeed denies wrongdoing; Nvidia says it complies with export rules.
+Told from the public record: reporting by Reuters via The Next Web, TweakTown and Techzine.
+Should chip deals like these be public? Comment below.
+Send this to a friend who follows tech news.
+#nvidia #jensenhuang #technews #aichips #bigtech
