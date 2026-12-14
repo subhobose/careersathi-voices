@@ -149,3 +149,16 @@ Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic,
 What did you guess? Comment it below.
 Send this to a friend who dreams of a crore package.
 #salary #ctc #incometax #personalfinance #salaryindia
+
+## One more extra CTC Reel (2026-12-14, on the user's "Max it out")
+Contrarian-line hook. 15% surcharge above ₹1 crore taxable.
+
+### 10-what-2-crore-really-pays.mp4, Instagram about 4:45 PM India time, posted at once (queue full), Dec 14
+
+2 crore CTC: over ₹5 lakh a month goes to tax. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+2 crore is not ₹16.67 lakh a month. You take home about ₹7,56,081.
+Each month: income tax about ₹5,03,636 (30% slab plus a 15% surcharge, because taxable ₹1,82,44,000 is above ₹1 crore), PF on both sides ₹2,00,000, variable pay ₹1,66,667 (paid only if targets are met), gratuity ₹40,083 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess on tax plus surcharge; surcharge rates as published on the Income Tax Department's site). Your offer letter may split differently.
+Would you take 2 crore in a high-tax job? Comment YES or NO.
+Send this to a friend who dreams of a crore package.
+#salary #ctc #incometax #personalfinance #salaryindia
