@@ -1,0 +1,141 @@
+{
+ "title": "What 1 crore really pays each month",
+ "series": "WHAT YOUR CTC REALLY PAYS",
+ "series_color": "indigo",
+ "currency": "₹",
+ "room": "lobby",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Your Company Pvt Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Senior Engineer"
+    ],
+    [
+     "Location",
+     "Bengaluru"
+    ]
+   ],
+   "ctc": "₹1,00,00,000",
+   "guess": "₹8,33,333 a month?",
+   "guess_at": 0.9,
+   "start": 833333,
+   "real": 409981,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.92,
+     "One crore is not eight point three lakh a month.",
+     0,
+     "1 crore is not ₹8.33 lakh a month."
+    ],
+    [
+     0.95,
+     "It's about four lakh ten thousand in hand.",
+     0,
+     "About ₹4,10,000 in hand."
+    ],
+    [
+     0.95,
+     "Over two lakh a month goes to tax.",
+     0,
+     "Over ₹2 lakh a month goes to tax."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "₹8,33,333 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 833333,
+   "end_label": "Your real in-hand",
+   "rows": [
+    {
+     "label": "Variable pay",
+     "note": "10%, paid only if targets are met",
+     "amount": -83333,
+     "icon": "target"
+    },
+    {
+     "label": "PF, both sides",
+     "note": "12% of basic: yours + company's",
+     "amount": -100000,
+     "icon": "piggy"
+    },
+    {
+     "label": "Income tax",
+     "note": "30% slab + 10% surcharge above ₹50 lakh",
+     "amount": -219777,
+     "icon": "shield"
+    },
+    {
+     "label": "Gratuity",
+     "note": "Only if you stay 5 years",
+     "amount": -20042,
+     "icon": "hourglass",
+     "line": 4
+    },
+    {
+     "label": "Professional tax",
+     "note": "₹200 a month in Karnataka",
+     "amount": -200,
+     "icon": "coin",
+     "line": 4,
+     "delay": 1.3
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 6 tomorrow: 15 LPA"
+   },
+   "lines": [
+    [
+     0.93,
+     "Eighty-three thousand is variable pay.",
+     0,
+     "₹83,333 is variable pay."
+    ],
+    [
+     0.93,
+     "One lakh goes to P F, both sides.",
+     0,
+     "₹1,00,000 goes to PF, both sides."
+    ],
+    [
+     0.93,
+     "Two lakh twenty thousand is income tax.",
+     0,
+     "₹2,19,777 is income tax."
+    ],
+    [
+     0.93,
+     "Part six tomorrow: fifteen L P A.",
+     0,
+     "Part 6 tomorrow: 15 LPA."
+    ],
+    [
+     0.93,
+     "Gratuity needs five years. Plus two hundred tax."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What's *your* CTC?",
+   "sub": "Comment it below",
+   "follow": "Tomorrow: what 15 LPA pays",
+   "follow_sub": "Follow for Part 6",
+   "lines": [
+    [
+     0.95,
+     "Your CTC? Comment it below."
+    ]
+   ]
+  }
+ ]
+}

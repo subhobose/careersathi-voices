@@ -34,3 +34,7 @@
 - 2026-12-14: What your CTC really pays, Part 7: 10 LPA, about ₹62,796 in hand with zero income tax (India), cartoon
 - 2026-12-14: Is it true? #6 A resume gap ruins your chances (mostly false if you explain it; LinkedIn 2022 survey via LinkedIn and Fast Company), cartoon
 - 2026-12-14: Nvidia hearings Part 8, the $13.3bn records (series)
+2026-12-14 extra: CTC in-hand 40 LPA (Instagram only)
+2026-12-14 extra: CTC in-hand 1 crore, with 10% surcharge (Instagram only)
+2026-12-14 extra: CTC in-hand 18 LPA (Instagram only)
+2026-12-14 extra: CTC in-hand 70 LPA, with 10% surcharge (Instagram only)

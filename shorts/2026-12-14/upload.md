@@ -76,3 +76,46 @@ Instagram: Thu 17 Dec, 7:45 PM. YouTube: Mon 22 Dec, 9:30 PM. Magenta badge. Ful
 ## Scheduling (2026-12-14, on the user's "Schedule all")
 Scheduled: Instagram 6b1e224874fb133409302119 (CTC 6, Dec 15 6:30 PM), 6b1e22282efac0defcf732e9 (RoS #5, Dec 15 9:00 PM), 6b1e22494e5641fbcc9f030d (IIT #5, Dec 16 1:00 PM), 6b1e224a2efac0defcf7354b (Nvidia 7, Dec 16 7:45 PM), 6b1f71facc218f1d97e82949 (CTC 7, Dec 16 6:30 PM); YouTube 6b1e2249cc218f1d97839dc5 (CTC 6, Dec 20 11:00 AM).
 Still drafts because Buffer allows 10 scheduled posts per channel and both channels are full: Instagram RoS #6, IIT #6, Nvidia 8; YouTube Nvidia 7, IIT #5, RoS #5, CTC 7, Nvidia 8, IIT #6, RoS #6. Schedule them at their planned times as slots free up.
+
+## Extra CTC Reels, Instagram only (2026-12-14, on the user's "Max out rel posting limit via buffer for the day with new winner content")
+Why: CTC in-hand Reels at 12 LPA and up got 1,253 to 2,365 Instagram views; other formats mostly 100 to 200. Unnumbered, so the Part numbering stays as it is. Surcharge: 10% above ₹50 lakh taxable, 15% above ₹1 crore, marginal relief, 4% cess on tax plus surcharge (Income Tax Department rate page, AY 2026-27 table; ClearTax). YouTube: none today, its daily cap is already used.
+
+### 4-what-40-lpa-really-pays.mp4, Instagram 5:30 PM India time, Dec 14
+
+What your CTC really pays: 40 LPA in-hand salary. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+40 LPA is not ₹3.33 lakh a month. You take home about ₹1,94,874.
+Each month: income tax about ₹56,909 (30% above ₹24 lakh, on taxable ₹35,88,800), PF on both sides ₹40,000, variable pay ₹33,333 (paid only if targets are met), gratuity ₹8,017 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess). Your offer letter may split differently.
+What's your CTC? Comment it below.
+Send this to a friend who just got a 40 LPA offer.
+#salary #ctc #incometax #personalfinance #salaryindia
+
+### 5-what-1-crore-really-pays.mp4, Instagram 7:45 PM India time, Dec 14
+
+What your CTC really pays: 1 crore in-hand salary. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+1 crore is not ₹8.33 lakh a month. You take home about ₹4,09,981.
+Each month: income tax about ₹2,19,777 (30% slab plus a 10% surcharge, because taxable ₹90,84,500 is above ₹50 lakh), PF on both sides ₹1,00,000, variable pay ₹83,333 (paid only if targets are met), gratuity ₹20,042 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess on tax plus surcharge; surcharge rates as published on the Income Tax Department's site). Your offer letter may split differently.
+What's your CTC? Comment it below.
+Send this to a friend who dreams of a crore package.
+#salary #ctc #incometax #personalfinance #salaryindia
+
+### 6-what-18-lpa-really-pays.mp4, Instagram 10:15 PM India time, Dec 14
+
+What your CTC really pays: 18 LPA in-hand salary. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+18 LPA is not ₹1.5 lakh a month. You take home about ₹1,03,134, so almost a third never reaches you.
+Each month: PF on both sides ₹18,000, variable pay ₹15,000 (paid only if targets are met), income tax about ₹10,058 (taxable ₹15,73,710, above the ₹12 lakh rebate), gratuity ₹3,608 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess). Your offer letter may split differently.
+What's your CTC? Comment it below.
+Send this to a friend who just got an 18 LPA offer.
+#salary #ctc #incometax #personalfinance #salaryindia
+
+### 7-what-70-lpa-really-pays.mp4, Instagram 11:15 PM India time, Dec 14
+
+What your CTC really pays: 70 LPA in-hand salary. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+70 LPA is not ₹5.83 lakh a month. You take home about ₹2,99,583.
+Each month: income tax about ₹1,41,188 (30% slab plus a 10% surcharge, because taxable ₹63,36,650 is above ₹50 lakh), PF on both sides ₹70,000, variable pay ₹58,333 (paid only if targets are met), gratuity ₹14,029 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess on tax plus surcharge; surcharge rates as published on the Income Tax Department's site). Your offer letter may split differently.
+What's your CTC? Comment it below.
+Send this to a friend who just got a 70 LPA offer.
+#salary #ctc #incometax #personalfinance #salaryindia
