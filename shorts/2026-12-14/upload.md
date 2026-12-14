@@ -119,3 +119,10 @@ Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic,
 What's your CTC? Comment it below.
 Send this to a friend who just got a 70 LPA offer.
 #salary #ctc #incometax #personalfinance #salaryindia
+
+### Scheduled (2026-12-14, Instagram only)
+- 4-what-40-lpa-really-pays: 6b1fc35e5cadd9436a6ca92e, Dec 14 5:30 PM
+- 5-what-1-crore-really-pays: 6b1fc35f0ee05c6ff1d86305, Dec 14 7:45 PM
+- 6-what-18-lpa-really-pays: 6b1fc360b8ed895a4fffa473, Dec 14 10:15 PM
+- 7-what-70-lpa-really-pays: 6b1fc3600ee05c6ff1d8630e, Dec 14 11:15 PM
+To make room under Buffer's 10-post cap, three Dec 16 Instagram posts went back to draft with their times kept, for the slot routine to re-schedule: IIT #5 6b1e22494e5641fbcc9f030d (1 PM), CTC Part 7 6b1f71facc218f1d97e82949 (6:30 PM), Nvidia Part 7 6b1e224a2efac0defcf7354b (7:45 PM).
