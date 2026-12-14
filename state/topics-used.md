@@ -38,3 +38,5 @@
 2026-12-14 extra: CTC in-hand 1 crore, with 10% surcharge (Instagram only)
 2026-12-14 extra: CTC in-hand 18 LPA (Instagram only)
 2026-12-14 extra: CTC in-hand 70 LPA, with 10% surcharge (Instagram only)
+2026-12-14 extra: CTC in-hand 35 LPA, guess hook (Instagram only)
+2026-12-14 extra: CTC in-hand 1.5 crore, 15% surcharge, guess hook (Instagram only)

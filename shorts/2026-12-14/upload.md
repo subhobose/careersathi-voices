@@ -126,3 +126,26 @@ Send this to a friend who just got a 70 LPA offer.
 - 6-what-18-lpa-really-pays: 6b1fc360b8ed895a4fffa473, Dec 14 10:15 PM
 - 7-what-70-lpa-really-pays: 6b1fc3600ee05c6ff1d8630e, Dec 14 11:15 PM
 To make room under Buffer's 10-post cap, three Dec 16 Instagram posts went back to draft with their times kept, for the slot routine to re-schedule: IIT #5 6b1e22494e5641fbcc9f030d (1 PM), CTC Part 7 6b1f71facc218f1d97e82949 (6:30 PM), Nvidia Part 7 6b1e224a2efac0defcf7354b (7:45 PM).
+
+## More extra CTC Reels, Instagram only (2026-12-14, on the user's "Yes make sure we maxikmize number of reels and also content. Draw inspirations from already known viral reels")
+Both test the question-led "guess" hook (playbook rules 31-36). 1.5 crore uses the 15% surcharge above ₹1 crore taxable.
+
+### 8-what-35-lpa-really-pays.mp4, Instagram about 4:05 PM India time, posted at once (Buffer's 10-post queue was full), Dec 14
+
+35 LPA in-hand salary: guess before you watch. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+35 LPA is not ₹2.92 lakh a month. You take home about ₹1,75,284.
+Each month: income tax about ₹45,001 (30% above ₹24 lakh, on taxable ₹31,30,825), PF on both sides ₹35,000, variable pay ₹29,167 (paid only if targets are met), gratuity ₹7,015 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess). Your offer letter may split differently.
+What did you guess? Comment it below.
+Send this to a friend who just got a 35 LPA offer.
+#salary #ctc #incometax #personalfinance #salaryindia
+
+### 9-what-1-5-crore-really-pays.mp4, Instagram 8:30 PM India time, scheduled once a queue slot frees, Dec 14
+
+1.5 crore CTC: ₹3.67 lakh a month goes to tax. Part 6 tomorrow: what 15 LPA pays. Follow for it.
+1.5 crore is not ₹12.5 lakh a month. You take home about ₹5,78,037, less than half.
+Each month: income tax about ₹3,66,701 (30% slab plus a 15% surcharge, because taxable ₹1,36,64,250 is above ₹1 crore), PF on both sides ₹1,50,000, variable pay ₹1,25,000 (paid only if targets are met), gratuity ₹30,062 (only after 5 years), professional tax ₹200.
+Example assumptions: basic 50% of CTC, PF 12% of basic, gratuity 4.81% of basic, 10% variable, Karnataka, new-regime slabs (nil to ₹4L, then 5% steps to 30% above ₹24L; ₹75,000 standard deduction; 4% cess on tax plus surcharge; surcharge rates as published on the Income Tax Department's site). Your offer letter may split differently.
+What did you guess? Comment it below.
+Send this to a friend who dreams of a crore package.
+#salary #ctc #incometax #personalfinance #salaryindia
