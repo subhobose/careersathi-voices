@@ -44,3 +44,8 @@
 - 2026-12-14 Real vs Fake #1: real job offer vs scam job offer (interview vs chat hire, fee, fake check; US FTC job scams page)
 - 2026-12-14 Quick quiz #1: wages due within 2 working days of resigning (India, Code on Wages 2019 s17(2), in force 21 Nov 2025)
 - 2026-12-14 Quick quiz #2: which job message is the scam (registration fee; Delhi Police cyber cell, Andhra Pradesh police; 1930)
+- 2026-12-15 Quick quiz #3: boss docks pay for a broken laptop (US FLSA, DOL Fact Sheet #16; NY and CA ban)
+- 2026-12-15 Myth speed round #1: manager keeps tips (false), federal lunch break (false), short breaks paid (true) (US DOL)
+- 2026-12-15 Real vs Fake #2: real tax office vs tax scam (IRS mail first, US Treasury, no gift cards; India refunds to validated account, fake refund SMS)
+- 2026-12-15 Offer letter teardown #1: sign-on bonus clawback (withholding, repay within 12 months, gross repayment in a later tax year)
+- 2026-12-15 Nobody tells you #1: background check rights (written permission, copy before rejection, dispute; FTC, EEOC, CFPB)

@@ -161,3 +161,21 @@ YouTube still carries about 2 posts a day against 4 videos made a day; with Dec 
 2026-12-14 tried: a scam about the "boss" (a text from the new CEO asking for gift cards) instead of another fee or fake-job pattern, and CTC Part 7 at 10 LPA where tax is nil, because scam Reels keep holding only 5.0-5.6 s while CTC Reels at 20 and 30 LPA broke out; result of yesterday's try: too early, the Dec 13 batch is still a draft and posts Dec 15-16 if approved.
 2026-12-14 extra tried: 4 unnumbered CTC Reels (40 LPA, 1 crore, 18 LPA, 70 LPA) at 5:30, 7:45, 10:15 and 11:15 PM because CTC Reels at 12 LPA+ get 1,253-2,365 views vs ~100-200 for everything else; result: judge on Dec 16.
 2026-12-14 tried (evening): on the user's feedback, swapped 3 salary Reels for new formats: Real vs Fake #1 (versus), Quick quiz #1 and #2 (quiz). Result: judge on Dec 16 by format.
+
+2026-12-15 step 0 (Instagram, read 2026-12-15 about 10 AM IST; date, title, format, YouTube views, IG views, IG avg watch s, saves, shares):
+- 2026-12-14, CTC extra 40 LPA (5:30 PM), CTC, -, 1,235, 10.15, 3, 1 (about 17 h)
+- 2026-12-14, CTC extra 35 LPA (4 PM), CTC, -, 520, 8.32, 4, 5 (about 18 h)
+- 2026-12-14, CTC extra 1 crore (7:45 PM), CTC, -, 166, 10.1, 0, 0 (about 14 h)
+- 2026-12-14, CTC Part 5 50 LPA (6:30 PM), CTC, -, 149, 5.89, 0, 0 (about 15 h)
+- 2026-12-14, Quick quiz #1 wages in 2 days (10:15 PM), quiz, -, 131, 4.9, 0, 1 (about 12 h)
+- 2026-12-14, Real vs Fake #1 job offer (8:30 PM), versus, -, 46, 4.8, 0, 0 (about 13 h)
+- 2026-12-14, Real or Scam? #4 install-app interview (9 PM), phone, -, 34, 2.71, 0, 0 (about 13 h)
+- 2026-12-14, Quick quiz #2 which message is the scam (11:15 PM), quiz, -, 12, 3.76, 0, 0 (about 11 h)
+- 2026-12-14, CTC extra 2 crore (4:45 PM), CTC, -, 0, 0, 0, 0 (Buffer shows sent but no views: check the post on Instagram)
+- 2026-12-14, Is it true? PF myth (1 PM), myth, -, 129, 5.58, 1, 0
+- 2026-12-13, CTC Part 4 30 LPA, CTC, -, 2,426, 9.55, 14, 2
+- 2026-12-13, Real or Scam? login link, phone, -, 145, 5.04, 0, 0
+- 2026-12-13, Nvidia Part 5, series, -, 140, 7.34, 0, 0
+- YouTube: 6 LPA 275, Nvidia Part 4 29, Part 3 80.
+Held viewers longest: 40 LPA and 1 crore (10.1 s). Shortest: the install-app scam (2.7 s). All Dec 14 Reels are under 24 h, so the format verdict waits for Dec 16 as planned.
+2026-12-15 tried: a new format, a "myth speed round" (3 myths, each stamped TRUE or FALSE in about 5 s, in one Reel), plus Quick quiz #3, Real vs Fake #2, a "rate this offer letter" teardown (joining-bonus payback) and a "things nobody tells you" list, so no non-CTC format repeats back to back; because the user asked for different formats, and phone scam Reels keep the shortest watch time (2.7-5.0 s); result of yesterday's try: too early (all under 24 h; early quiz #1 131 views vs versus 46).

@@ -768,7 +768,7 @@ def draw_letter(s, lt):
         p.text(214, y, v, 29, INK, face=REG, anchor="ls")
         y += 42
     p.line([(40, y - 12), (LW - 40, y - 12)], (220, 214, 200), 4, cap=False)
-    p.text(40, y + 40, "Annual CTC", 31, (130, 130, 146), face=REG, anchor="ls")
+    p.text(40, y + 40, s.get("ctc_label", "Annual CTC"), 31, (130, 130, 146), face=REG, anchor="ls")
     ctc = plain(s["ctc"])
     tw = p.tlen(ctc, 110)
     base = y + 158
@@ -911,7 +911,7 @@ def render_offer(s, lt, dur):
         if q >= 0.12:
             odometer(img, 540, by - 22, s["start"] + (s["real"] - s["start"]) * k, 116, YEL)
             d = ImageDraw.Draw(img)
-            d.text((540, by + 72), "a month, in hand", font=font(REG, 34), fill=(236, 232, 250), anchor="mm")
+            d.text((540, by + 72), s.get("board_label", "a month, in hand"), font=font(REG, 34), fill=(236, 232, 250), anchor="mm")
     place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
     if 0 <= lt - ta < 0.3:
         img = shake(img, 0.6 * (1 - (lt - ta) / 0.3), lt)
@@ -1550,9 +1550,149 @@ def render_versus(s, lt, dur):
     place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
     return img
 
+# ------------------------------------------------------------------ speedround
+def sr_card(n, text, col=(54, 110, 226)):
+    rows = wrap_words(plain(text), 19)
+    h = max(150, 44 + 64 * len(rows))
+    p = Pen(940, h + 24, 10, 10)
+    p.rr(6, 12, 926, h + 8, 36, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 920, h, 36, WHITE, ow=8)
+    p.ell(66, h / 2, 40, 40, col, ow=6)
+    p.text(66, h / 2 + 2, str(n), 50, WHITE)
+    y0 = h / 2 - 64 * (len(rows) - 1) / 2
+    for i, r in enumerate(rows):
+        p.text(128, y0 + 64 * i + 2, r, 52, INK, anchor="lm")
+    return p.get()
+
+
+def sr_keys(s):
+    if "_keys" in s:
+        return s["_keys"]
+    sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="wide", mouth="open_o", pose="cheeks", hop=True, brow=0.4)]
+    for it in s["items"]:
+        ta, ts = beat_at(s, it["line"]), beat_at(s, it["stamp"])
+        sk.append(dict(t=ta, eyes="normal", mouth="wobble", pose="think", looky=-0.9, lookx=0.2, brow=0.6))
+        if it["verdict"]:
+            sk.append(dict(t=ts, eyes="happy", mouth="grin", pose="thumbs", hop=True, looky=0, lookx=0, brow=0))
+        else:
+            sk.append(dict(t=ts, eyes="wide", mouth="open_o", pose="cheeks", hop=True, looky=0, lookx=0, brow=0.7))
+    s["_keys"] = sk
+    return sk
+
+
+def render_speedround(s, lt, dur):
+    sk = sr_keys(s)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
+    if "_hd" not in s:
+        s["_hd"] = sticker(s.get("head", "TRUE OR FALSE?"), YEL, 64 if len(s.get("head", "")) < 16 else 52, rot=-3, fg=INK)
+    hq = (lt - 0.05) / 0.35
+    fb = s.get("follow_banner")
+    ha = 1.0 if not fb else 1 - clamp01((lt - beat_at(s, fb["line"]) + 0.2) / 0.25)
+    if hq > 0 and ha > 0.02:
+        paste_c(img, s["_hd"], 540, 282, popscale(hq, 2.0), -3, ha)
+    y = 372
+    for i, it in enumerate(s["items"]):
+        k = "_c%d" % i
+        if k not in s:
+            s[k] = sr_card(i + 1, it["text"], BADGE_COLS.get(s.get("num_col", "blue"), (54, 110, 226)))
+        h = s[k].height - 24
+        cy = y + h / 2 + 12
+        ta, ts = beat_at(s, it["line"]), beat_at(s, it["stamp"])
+        if lt >= ta:
+            q = (lt - ta) / 0.35
+            paste_c(img, s[k], 540 + (1 - ease(clamp01(q))) * (900 if i % 2 else -900), cy, 0.7 + 0.3 * popscale(q, 2.0))
+            if s.get("timer", True) and ta + 0.4 <= lt < ts:
+                left = ts - lt
+                paste_c(img, alarm_clock(max(1, int(math.ceil(left))), lt), 960, cy - h / 2 + 10, 0.42)
+        if lt >= ts:
+            sk_ = "_s%d" % i
+            if sk_ not in s:
+                good = it["verdict"]
+                s[sk_] = sticker(it.get("tag", "TRUE" if good else "FALSE"), (30, 160, 96) if good else RED, 54 if "tag" not in it else 40, rot=-12)
+            q = (lt - ts) / 0.3
+            paste_c(img, s[sk_], 865, cy, lerp(2.2, 1.0, ease(clamp01(q))), -12, clamp01(q * 3))
+            if 0 <= lt - ts < 0.4:
+                speed_lines(img, 865, cy, (lt - ts) / 0.4)
+        y += h + 22
+    place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
+    for it in s["items"]:
+        d = lt - beat_at(s, it["stamp"])
+        if 0 <= d < 0.25:
+            img = shake(img, 0.5 * (1 - d / 0.25), lt)
+    return img
+
+
+# ------------------------------------------------------------------ teardown (offer letter, clause by clause)
+def td_paper(s, lt):
+    W = 940
+    cl = s["clauses"]
+    rows = [wrap_words(plain(c["v"]), 28) for c in cl]
+    H = 210 + sum(64 + 52 * len(r) for r in rows) + 30
+    p = Pen(W + 40, H + 40, 20, 20)
+    p.rr(8, 12, W + 8, H + 12, 24, (150, 190, 176), ow=0)
+    p.rr(0, 0, W, H, 24, PAPER, ow=9)
+    p.d.rounded_rectangle(p.B(5, 5, W - 5, 34), radius=20 * p.s, fill=(54, 98, 200))
+    p.d.rectangle(p.B(5, 22, W - 5, 34), fill=(54, 98, 200))
+    p.text(40, 110, plain(s.get("title", "OFFER LETTER")), 58, INK, anchor="ls")
+    p.text(40, 160, plain(s.get("company", "")), 32, (110, 110, 126), face=REG, anchor="ls")
+    p.line([(40, 182), (W - 40, 182)], (220, 214, 200), 4, cap=False)
+    y = 226
+    for c, r in zip(cl, rows):
+        t = beat_at(s, c["line"])
+        q = ease((lt - t) / 0.45)
+        p.text(40, y, plain(c["k"]).upper(), 28, (130, 130, 146), face=REG, anchor="ls")
+        y += 12
+        for j, row in enumerate(r):
+            yy = y + 52 * j + 40
+            if q > 0:
+                tw = p.tlen(row, 42)
+                qq = clamp01(q * len(r) - j)
+                if qq > 0:
+                    p.rr(32, yy - 40, 32 + (tw + 18) * qq, yy + 10, 10, (255, 226, 92), ow=0)
+            p.text(40, yy, row, 42, INK, anchor="ls")
+        y += 52 * len(r) + 52
+    return p.get(), H
+
+
+def td_keys(s):
+    if "_keys" in s:
+        return s["_keys"]
+    sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="star", mouth="grin", pose="cheer", hop=True)]
+    for c in s["clauses"]:
+        t = beat_at(s, c["line"])
+        sk.append(dict(t=t, eyes="squint", mouth="flat", pose="think", looky=-0.9, lookx=0.2, brow=0.6, hop=False))
+        if c.get("note"):
+            sk.append(dict(t=beat_at(s, c.get("note_line", c["line"])) + 0.5, **c.get("react", dict(eyes="shocked", mouth="open_o", pose="cheeks", brow=1, sweat=0.6, hop=True, looky=0))))
+    s["_keys"] = sk
+    return sk
+
+
+def render_teardown(s, lt, dur):
+    sk = td_keys(s)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
+    paper, H = td_paper(s, lt)
+    a = ease_back(clamp01(lt / 0.55), 1.1)
+    top = 225
+    paste_c(img, paper, 540 + 1200 * (1 - a), top + H / 2 + 20, 1.0, 10 * (1 - ease(clamp01(lt / 0.55))))
+    rows = [wrap_words(plain(c["v"]), 28) for c in s["clauses"]]
+    y = top + 20 + 226
+    for i, c in enumerate(s["clauses"]):
+        if c.get("note"):
+            tn = beat_at(s, c.get("note_line", c["line"])) + 0.5
+            if lt >= tn:
+                k = "_n%d" % i
+                if k not in s:
+                    s[k] = sticker(c["note"], BADGE_COLS.get(c.get("col", "red"), RED), 40, rot=-5)
+                q = (lt - tn) / 0.3
+                paste_c(img, s[k], 1040 - s[k].width / 2, y + 52 * len(rows[i]) + 30, popscale(q, 2.0), -5)
+        y += 12 + 52 * len(rows[i]) + 52
+    place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
+    return img
+
 
 RENDER = {"phone": render_phone, "offer": render_offer, "breakdown": render_breakdown, "cta": render_cta,
-          "myth": render_myth, "quiz": render_quiz, "versus": render_versus}
+          "myth": render_myth, "quiz": render_quiz, "versus": render_versus,
+          "speedround": render_speedround, "teardown": render_teardown}
 if hearing:
     RENDER.update(hearing=hearing.render_hearing, series_end=hearing.render_series_end)
 
@@ -1821,6 +1961,26 @@ def make_sfx(path, total, slides, sr=48000):
             for pt in s.get("points") or []:
                 tp = max(beat_at(s, pt["line"]), tb + 0.4)
                 add(t0 + tp, swish(), 0.4); add(t0 + tp + 0.25, ding(), 0.3)
+        elif k == "teardown":
+            add(t0, swish(), 0.7); add(t0 + 0.5, pop(), 0.5)
+            for c in s["clauses"]:
+                tc = beat_at(s, c["line"])
+                add(t0 + tc, sweep(1300, 1500, 0.4, 8), 0.2)
+                if c.get("note"):
+                    tn = beat_at(s, c.get("note_line", c["line"])) + 0.5
+                    add(t0 + tn, pop(), 0.6); add(t0 + tn + 0.05, hit(), 0.5)
+        elif k == "speedround":
+            add(t0, pop(), 0.8); add(t0 + 0.05, boing(), 0.4)
+            for it in s["items"]:
+                ta, ts = beat_at(s, it["line"]), beat_at(s, it["stamp"])
+                add(t0 + ta, swish(), 0.5); add(t0 + ta + 0.25, pop(), 0.4)
+                for j in range(int(max(0, ts - ta - 0.4) / 0.5)):
+                    add(t0 + ta + 0.4 + j * 0.5, tick, 0.3)
+                add(t0 + ts, hit(), 0.9)
+                if it["verdict"]:
+                    add(t0 + ts + 0.15, ding(), 0.5)
+                else:
+                    add(t0 + ts + 0.1, sweep(700, 250, 0.3, 4), 0.35)
         elif k == "versus":
             add(t0, swish(), 0.7); add(t0 + 0.35, clank(), 0.5); add(t0 + 0.4, pop(), 0.6)
             for r in s["rows"]:
