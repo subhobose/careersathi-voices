@@ -1,6 +1,6 @@
 # CareerSaathi Shorts, Tue 15 Dec 2026
 
-Status: Buffer drafts only (nothing scheduled). Times are India time and are proposals.
+Status: scheduled in Buffer on the user's "Schedule all" (Dec 15, 11:06 AM IST). Times are India time and are proposals.
 Instagram only. YouTube stays at 2 a day and its queue already runs to Wed 23 Dec, so none of these get YouTube copies today.
 Today's Instagram line-up with these: 1:00 PM Is it true? (myth, already scheduled), 3:00 PM Quick quiz #3, 5:30 PM Real vs Fake #2, 6:30 PM CTC 15 LPA (already scheduled), 7:45 PM Nvidia Part 6 (already scheduled), 9:00 PM Real or Scam? money mule (already scheduled), 10:15 PM Offer letter teardown #1, 11:30 PM Myth speed round #1. Nobody tells you #1 takes Wed 16 Dec, 9:00 AM. The 9:00 AM and 11:00 AM slots had passed before the batch was ready.
 New formats today: Myth speed round (3 true-or-false cards, stamped one by one), Offer letter teardown (a sample letter, highlighted clause by clause with callouts) and Nobody tells you (a 3-point rights list).
@@ -75,3 +75,7 @@ Ever had a background check? Comment YES or NO.
 - Nobody tells you No. 1: Wed 16 Dec 9:00 AM, draft 6b20c4f854d6a426ba9c38a5
 Video source: raw GitHub files at commit 67f3d55 (Buffer's media upload tool needs the Buffer connection reconnected with more permissions, so the video URLs were attached directly, as on earlier days).
 Branch note: the routine names a different branch; this batch is on claude/project-thread-lom8hx.
+
+## Scheduled (Dec 15, after the user's "Schedule all")
+All five Instagram posts above moved from draft to scheduled at the same times.
+YouTube: "Is it true? No. 2" (six-second resume, post 6b1a2daa563a660e279abb14) failed at 11:00 AM Dec 15 on YouTube's daily upload limit; moved to the next open YouTube slot, Thu 24 Dec 11:00 AM IST (the queue is full through Wed 23 Dec at 2 a day).
