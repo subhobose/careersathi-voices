@@ -67,3 +67,9 @@ Send this to the friend who's applying for jobs abroad.
 #jobscam #visascam #workabroad #scamalert #fakejoboffer
 
 YouTube: not drafted. The channel is at its 2-a-day limit through Dec 23.
+
+## Buffer drafts (Instagram, saved as drafts, nothing scheduled)
+- Real vs Fake No. 3: 6b22154411a78920f866da15, Dec 16 3:00 PM IST
+- Who keeps more? No. 1: 6b22155215fab30c3c56f3f0, Dec 16 5:30 PM IST
+- Speed round No. 2: 6b221553392630679040465d, Dec 16 10:15 PM IST
+- Real or Scam? No. 7: 6b2215535737ad8644672e79, Dec 17 9:00 PM IST
