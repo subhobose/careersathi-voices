@@ -301,6 +301,26 @@ def giftcard_sprite(amount, t, stamp_q=0.0, stamp="SCAM"):
     return im
 
 
+def visa_sprite(amount, t, stamp_q=0.0, stamp="SCAM"):
+    """A 'work visa fee' invoice with a PAY NOW button for the phone opener (spec "opener": "visa"); stamp_q 0..1 slams a red stamp on it."""
+    p = Pen(460, 320, 230, 160)
+    p.rr(-210, -140, 210, 140, 26, (244, 246, 252), ow=9)
+    p.rr(-210, -140, 210, -66, 26, (40, 60, 140), ow=0)
+    p.d.rectangle(p.B(-205, -90, 205, -66), fill=(40, 60, 140))
+    p.text(-30, -103, "WORK VISA", 38, WHITE)
+    p.ell(150, -103, 24, 24, (250, 200, 70), ow=4)
+    p.line([(130, -103), (170, -103)], OUT, 3, cap=False)
+    p.text(0, -36, "Processing fee", 28, (110, 116, 136), face=REG)
+    p.text(0, 20, amount, 74, INK)
+    q = clamp01(t / 0.8)
+    p.rr(-150, 66, 150, 120, 18, RED if q >= 1 else (220, 120, 120), ow=6)
+    p.text(0, 94, "PAY NOW", 30, WHITE)
+    im = p.get()
+    if stamp_q > 0:
+        _stamp(im, stamp_q, stamp, 230, 160, w=200)
+    return im
+
+
 def passbook_sprite(head, text, t):
     """A PF passbook that opens to show its balance (spec "opener": "passbook")."""
     p = Pen(560, 480, 280, 240)
@@ -696,6 +716,14 @@ def render_phone(s, lt, dur):
             rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
             sq = (lt - tv) / 0.3 if lt >= tv else 0.0
             paste_c(img, giftcard_sprite(s.get("giftcard", "$500"), lt - 0.5, sq, s.get("giftcard_stamp", "SCAM")), x + 10, 240, 0.72 * (1 - out_q), rot)
+    elif s.get("opener") == "visa":
+        q = (lt - 0.15) / 0.45
+        out_q = clamp01((lt - tv - 1.2) / 0.3)
+        if q > 0 and out_q < 1:
+            x = lerp(1300, 820, ease_back(min(q, 1.0), 1.3))
+            rot = lerp(-18, -5, ease(min(q, 1.0))) + 2 * math.sin(lt * 5)
+            sq = (lt - tv) / 0.3 if lt >= tv else 0.0
+            paste_c(img, visa_sprite(s.get("visa", "$850"), lt - 0.5, sq, s.get("visa_stamp", "SCAM")), x + 10, 240, 0.72 * (1 - out_q), rot)
     # alarm clock countdown over line 0
     elif s.get("verdict"):
         t0, step = 0.3, max(0.5, (tv - 0.3) / 3)
@@ -1689,10 +1717,96 @@ def render_teardown(s, lt, dur):
     place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
     return img
 
+# ------------------------------------------------------------------ barrace (share of pay kept, country by country)
+def br_row(r, fill_q):
+    """One country row: coloured code chip, amount, a track that fills to r["pct"]."""
+    p = Pen(960, 176, 10, 10)
+    p.rr(6, 12, 946, 162, 30, mix((236, 240, 246), OUT, 0.3), ow=0)
+    p.rr(0, 0, 940, 150, 30, WHITE, ow=7)
+    col = BADGE_COLS.get(r.get("col", "blue"), (54, 110, 226))
+    p.rr(22, 18, 172, 72, 20, col, ow=5)
+    p.text(97, 47, plain(r["code"]), 40 if len(r["code"]) < 4 else 30, WHITE)
+    p.text(194, 47, plain(r["amount"]), 44, INK, anchor="lm")
+    if r.get("sub"):
+        p.text(918, 47, plain(r["sub"]), 28, (120, 120, 136), face=REG, anchor="rm")
+    x0, x1, y0, y1 = 22, 918, 88, 134
+    p.rr(x0, y0, x1, y1, 23, (232, 234, 240), ow=4)
+    pct = r["pct"] * fill_q
+    if pct > 0.5:
+        xe = x0 + (x1 - x0) * pct / 100
+        p.rr(x0, y0, max(x0 + 46, xe), y1, 23, col, ow=4)
+        lab = "%d%%" % round(pct)
+        if xe - x0 > 170:
+            p.text(xe - 16, 112, lab, 38, WHITE, anchor="rm", stroke=4)
+        else:
+            p.text(xe + 14, 112, lab, 38, INK, anchor="lm")
+    return p.get()
+
+
+def br_keys(s):
+    if "_keys" in s:
+        return s["_keys"]
+    sk = [dict(t=0.0, y=1330, ease="back", dur=0.5, eyes="wide", mouth="open_o", pose="cheeks", hop=True, brow=0.4)]
+    for r in s["rows"]:
+        t = beat_at(s, r["line"])
+        sk.append(dict(t=t, eyes="normal", mouth="wobble", pose="think", looky=-0.9, lookx=0.2, brow=0.6))
+        sk.append(dict(t=t + 0.9, **r.get("react", dict(eyes="happy", mouth="smile", pose="pointl", looky=-0.6, lookx=-0.6, brow=0))))
+    w = s.get("winner")
+    if w:
+        sk.append(dict(t=beat_at(s, w["line"]), eyes="star", mouth="grin", pose="cheer", hop=True, lookx=0, looky=0, brow=0))
+    s["_keys"] = sk
+    return sk
+
+
+def render_barrace(s, lt, dur):
+    sk = br_keys(s)
+    img = room_frame(s.get("_room_override", "day"), s["_t0"] + lt)
+    if "_hd" not in s:
+        s["_hd"] = sticker(s.get("head", "WHO KEEPS MORE?"), YEL, 60, rot=-3, fg=INK)
+    hq = (lt - 0.05) / 0.35
+    fb = s.get("follow_banner")
+    ha = 1.0 if not fb else 1 - clamp01((lt - beat_at(s, fb["line"]) + 0.2) / 0.25)
+    if hq > 0 and ha > 0.02:
+        paste_c(img, s["_hd"], 540, 282, popscale(hq, 2.0), -3, ha)
+    y = 345
+    for i, r in enumerate(s["rows"]):
+        t = beat_at(s, r["line"])
+        if lt >= t:
+            q = (lt - t) / 0.35
+            fq = ease(clamp01((lt - t - 0.3) / 0.9))
+            im = br_row(r, fq)
+            paste_c(img, im, 540 + (1 - ease(clamp01(q))) * (900 if i % 2 else -900), y + 80, 0.7 + 0.3 * popscale(q, 2.0))
+            if r.get("note") and lt >= t + 1.3:
+                k = "_n%d" % i
+                if k not in s:
+                    s[k] = sticker(r["note"], BADGE_COLS.get(r.get("note_col", "red"), RED), 34, rot=-6)
+                nq = (lt - t - 1.3) / 0.3
+                paste_c(img, s[k], 900 - s[k].width / 2 + 40, y + 6, popscale(nq, 2.0), -6)
+        y += 154
+    w = s.get("winner")
+    if w and w.get("text") and lt >= beat_at(s, w["line"]):
+        if "_win" not in s:
+            s["_win"] = sticker(w["text"], (30, 160, 96), 46, rot=-4)
+        q = (lt - beat_at(s, w["line"])) / 0.3
+        paste_c(img, s["_win"], 540, 282, 1.15 * popscale(q, 2.0), -4)
+        if 0 <= lt - beat_at(s, w["line"]) < 0.4:
+            speed_lines(img, 540, 282, (lt - beat_at(s, w["line"])) / 0.4)
+    if s.get("foot"):
+        if "_ft" not in s:
+            tw = Pen(10, 10).tlen(plain(s["foot"]), 26, face=REG)
+            fp = Pen(tw + 60, 60, 5, 5)
+            fp.rr(0, 0, tw + 48, 46, 23, WHITE, ow=4)
+            fp.text(tw / 2 + 24, 24, plain(s["foot"]), 26, (60, 60, 76), face=REG)
+            s["_ft"] = fp.get()
+        paste_c(img, s["_ft"], 540, y + 30, 1.0, 0, clamp01(lt / 0.5))
+    place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
+    return img
+
 
 RENDER = {"phone": render_phone, "offer": render_offer, "breakdown": render_breakdown, "cta": render_cta,
           "myth": render_myth, "quiz": render_quiz, "versus": render_versus,
-          "speedround": render_speedround, "teardown": render_teardown}
+          "speedround": render_speedround, "teardown": render_teardown,
+          "barrace": render_barrace}
 if hearing:
     RENDER.update(hearing=hearing.render_hearing, series_end=hearing.render_series_end)
 
@@ -1888,7 +2002,7 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("verdict"):
                 if s.get("opener") == "check":
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.45, coins(), 0.5); add(t0 + 0.5, ding(), 0.3)
-                elif s.get("opener") in ("box", "id", "login", "app", "transfer", "giftcard"):
+                elif s.get("opener") in ("box", "id", "login", "app", "transfer", "giftcard", "visa"):
                     add(t0 + 0.15, swish(), 0.7); add(t0 + 0.55, clank(), 0.4); add(t0 + 0.6, pop(), 0.4)
                 else:
                     step = max(0.5, (tv - 0.3) / 3)
@@ -1990,6 +2104,16 @@ def make_sfx(path, total, slides, sr=48000):
             if s.get("winner"):
                 tw = beat_at(s, s["winner"]["line"])
                 add(t0 + tw, pop(), 0.7); add(t0 + tw + 0.1, ding(), 0.45)
+        elif k == "barrace":
+            add(t0, pop(), 0.8); add(t0 + 0.05, boing(), 0.4)
+            for r in s["rows"]:
+                tr = beat_at(s, r["line"])
+                add(t0 + tr, swish(), 0.5)
+                add(t0 + tr + 0.3, sweep(400, 1400, 0.9, 3), 0.25)
+                add(t0 + tr + 1.2, ding(), 0.4)
+            if s.get("winner"):
+                tw = beat_at(s, s["winner"]["line"])
+                add(t0 + tw, hit(), 0.9); add(t0 + tw + 0.1, coins(), 0.45)
         elif k == "breakdown":
             for i, r in enumerate(s["rows"]):
                 tb = t0 + row_at(s, i)

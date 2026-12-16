@@ -49,3 +49,7 @@
 - 2026-12-15 Real vs Fake #2: real tax office vs tax scam (IRS mail first, US Treasury, no gift cards; India refunds to validated account, fake refund SMS)
 - 2026-12-15 Offer letter teardown #1: sign-on bonus clawback (withholding, repay within 12 months, gross repayment in a later tax year)
 - 2026-12-15 Nobody tells you #1: background check rights (written permission, copy before rejection, dispute; FTC, EEOC, CFPB)
+- 2026-12-16 Real vs Fake No. 3: year-end bonus email phishing (bonus form attachment, QR code, fake work login)
+- 2026-12-16 Who keeps more? No. 1: % of pay kept, £50,000 England vs $80,000 Texas vs ₹28 lakh India, UAE no income tax
+- 2026-12-16 Myth speed round No. 2: is Christmas a paid day off (US FLSA, UK bank holidays, India central list)
+- 2026-12-16 Real or Scam? No. 7: dream job abroad with a visa fee and tourist-visa travel
