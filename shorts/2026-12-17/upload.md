@@ -55,3 +55,8 @@ Send this to the friend who keeps saying they'll move to Canada.
 YouTube: not drafted. Buffer takes one YouTube Short a day, and Dec 18-22 are taken except Dec 19, which goes to Part 8.
 
 ## Buffer drafts (saved as drafts, nothing scheduled)
+- Instagram, Part 8 25 LPA: 6b23673f9e2b71323a1592dc, Dec 17 6:30 PM IST
+- Instagram, This or That No. 1: 6b23673fdf101201b0d2a01f, Dec 17 11:30 PM IST
+- Instagram, Who keeps more No. 2: 6b2367404de1011d29f8a58b, Dec 18 5:30 PM IST
+- YouTube, Part 8 25 LPA: 6b236740df101201b0d2a022, Dec 19 6:30 PM IST
+- YouTube, This or That No. 1: 6b236741df101201b0d2a023, Dec 23 6:30 PM IST
