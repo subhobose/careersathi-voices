@@ -1496,12 +1496,14 @@ def vs_head(text, col):
 def vs_card(text, good):
     rows = wrap_words(plain(text), 15)
     h = max(128, 40 + 56 * len(rows))
-    tint = (226, 248, 234) if good else (253, 228, 230)
+    tint = (226, 248, 234) if good else ((240, 240, 246) if good is None else (253, 228, 230))
     p = Pen(470, h + 24, 10, 10)
     p.rr(6, 12, 456, h + 8, 30, mix((236, 240, 246), OUT, 0.3), ow=0)
     p.rr(0, 0, 450, h, 30, tint, ow=7)
-    p.ell(46, 46, 26, 26, (30, 160, 96) if good else RED, ow=5)
-    if good:
+    p.ell(46, 46, 26, 26, (30, 160, 96) if good else ((150, 150, 166) if good is None else RED), ow=5)
+    if good is None:
+        p.ell(46, 46, 7, 7, WHITE, ow=0)
+    elif good:
         p.line([(33, 47), (43, 58), (60, 35)], WHITE, 8)
     else:
         p.line([(36, 36), (56, 56)], WHITE, 8); p.line([(56, 36), (36, 56)], WHITE, 8)
@@ -1558,8 +1560,10 @@ def render_versus(s, lt, dur):
             y += 18
         kl, kr = "_vl%d" % i, "_vr%d" % i
         if kl not in s:
-            s[kl] = vs_card(r["left"], True)
-            s[kr] = vs_card(r["right"], False)
+            # optional "mark": "left"/"right" ticks that side and leaves the other neutral (polls)
+            mk = r.get("mark")
+            s[kl] = vs_card(r["left"], True if mk in (None, "left") else None)
+            s[kr] = vs_card(r["right"], False if mk is None else (True if mk == "right" else None))
         h = max(s[kl].height, s[kr].height) - 24
         cy = y + h / 2 + 12
         if lt >= t:
@@ -1725,7 +1729,7 @@ def br_row(r, fill_q):
     p.rr(0, 0, 940, 150, 30, WHITE, ow=7)
     col = BADGE_COLS.get(r.get("col", "blue"), (54, 110, 226))
     p.rr(22, 18, 172, 72, 20, col, ow=5)
-    p.text(97, 47, plain(r["code"]), 40 if len(r["code"]) < 4 else 30, WHITE)
+    p.text(97, 47, plain(r["code"]), 40 if len(r["code"]) < 4 else (30 if len(r["code"]) <= 6 else 23), WHITE)
     p.text(194, 47, plain(r["amount"]), 44, INK, anchor="lm")
     if r.get("sub"):
         p.text(918, 47, plain(r["sub"]), 28, (120, 120, 136), face=REG, anchor="rm")
@@ -1735,7 +1739,7 @@ def br_row(r, fill_q):
     if pct > 0.5:
         xe = x0 + (x1 - x0) * pct / 100
         p.rr(x0, y0, max(x0 + 46, xe), y1, 23, col, ow=4)
-        lab = "%d%%" % round(pct)
+        lab = ("%.1f%%" % pct) if r["pct"] % 1 else ("%d%%" % round(pct))
         if xe - x0 > 170:
             p.text(xe - 16, 112, lab, 38, WHITE, anchor="rm", stroke=4)
         else:
