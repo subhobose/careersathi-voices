@@ -62,3 +62,4 @@ Send this to the friend who says London pays more.
 - Instagram, Which pays more No. 1: 6b24b896c0c7ba1de178543e, Dec 18 9:00 PM IST
 - YouTube, Part 9 US nurse: 6b24b897fe56bf747cea8180, Dec 24 7:00 PM IST (the first YouTube slot 8 h clear of the queued Shorts)
 - Not on YouTube: How many days No. 1 and Which pays more No. 1 (YouTube queue full through Dec 24).
+- 2026-12-18 10:14 IST, on the user's "Schedule today's 4": the 3 Instagram posts are scheduled (3:00, 6:30 and 9:00 PM IST). Buffer refused the YouTube Part 9 for Dec 24 (1 YouTube post a day, and Dec 24 already has one scheduled), so it stays a draft.
