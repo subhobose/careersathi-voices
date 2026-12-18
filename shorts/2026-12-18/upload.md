@@ -57,3 +57,8 @@ Send this to the friend who says London pays more.
 #salary #takehomepay #london #costofliving #ukjobs
 
 ## Buffer drafts (saved as drafts, nothing scheduled)
+- Instagram, How many days No. 1: 6b24b8951944729d88abe041, Dec 18 3:00 PM IST
+- Instagram, Part 9 US nurse: 6b24b896fe56bf747cea8169, Dec 18 6:30 PM IST
+- Instagram, Which pays more No. 1: 6b24b896c0c7ba1de178543e, Dec 18 9:00 PM IST
+- YouTube, Part 9 US nurse: 6b24b897fe56bf747cea8180, Dec 24 7:00 PM IST (the first YouTube slot 8 h clear of the queued Shorts)
+- Not on YouTube: How many days No. 1 and Which pays more No. 1 (YouTube queue full through Dec 24).
