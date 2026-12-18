@@ -1,0 +1,125 @@
+{
+ "title": "What a US nurse really takes home",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 9",
+ "series_color": "blue",
+ "currency": "$",
+ "room": "office",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Sunshine Health Hospital",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Registered Nurse"
+    ],
+    [
+     "Location",
+     "Florida, USA"
+    ]
+   ],
+   "ctc": "$97,550",
+   "guess": "$8,129 a month?",
+   "guess_at": 0.9,
+   "start": 8129,
+   "real": 6455,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.95,
+     "Ninety-seven thousand. Eight thousand a month?",
+     0,
+     "$97,550. $8,129 a month?"
+    ],
+    [
+     0.95,
+     "No. About six thousand four hundred and fifty lands.",
+     0,
+     "No. About $6,455 lands."
+    ],
+    [
+     0.95,
+     "That's the median nurse pay, in Florida, with no state tax.",
+     0,
+     "Median US nurse pay. Florida: no state tax."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "$8,129 a month!",
+   "ctc_label": "Annual salary"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 8129,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Federal income tax",
+     "note": "2026 brackets, $16,100 standard deduction",
+     "amount": -1052,
+     "icon": "shield"
+    },
+    {
+     "label": "Social Security",
+     "note": "6.2% of every dollar",
+     "amount": -504,
+     "icon": "piggy"
+    },
+    {
+     "label": "Medicare",
+     "note": "1.45% of every dollar",
+     "amount": -118,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 10 tomorrow: the UK"
+   },
+   "lines": [
+    [
+     0.93,
+     "About a thousand fifty a month is federal income tax.",
+     0,
+     "$1,052 a month: federal tax."
+    ],
+    [
+     0.93,
+     "Five hundred four goes to Social Security.",
+     0,
+     "$504: Social Security."
+    ],
+    [
+     0.93,
+     "Part ten tomorrow: a UK salary. Follow.",
+     0,
+     "Part 10 tomorrow: the UK."
+    ],
+    [
+     0.93,
+     "And one eighteen to Medicare. You keep seventy-nine percent.",
+     0,
+     "$118: Medicare. Keeps 79%."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Is $6,455 a month *enough*?",
+   "sub": "Comment your country and salary",
+   "follow": "Tomorrow: a UK salary",
+   "follow_sub": "Follow for Part 10",
+   "lines": [
+    [
+     0.95,
+     "Enough? Comment your country and salary."
+    ]
+   ]
+  }
+ ]
+}

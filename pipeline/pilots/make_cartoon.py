@@ -1735,11 +1735,16 @@ def br_row(r, fill_q):
         p.text(918, 47, plain(r["sub"]), 28, (120, 120, 136), face=REG, anchor="rm")
     x0, x1, y0, y1 = 22, 918, 88, 134
     p.rr(x0, y0, x1, y1, 23, (232, 234, 240), ow=4)
+    mx = r.get("_max", 100.0)
+    unit = r.get("_unit")
     pct = r["pct"] * fill_q
-    if pct > 0.5:
-        xe = x0 + (x1 - x0) * pct / 100
+    if pct > 0.005 * mx:
+        xe = x0 + (x1 - x0) * min(1.0, pct / mx)
         p.rr(x0, y0, max(x0 + 46, xe), y1, 23, col, ow=4)
-        lab = ("%.1f%%" % pct) if r["pct"] % 1 else ("%d%%" % round(pct))
+        if unit:
+            lab = ("%.1f %s" % (pct, unit)) if r["pct"] % 1 else ("%d %s" % (round(pct), unit))
+        else:
+            lab = ("%.1f%%" % pct) if r["pct"] % 1 else ("%d%%" % round(pct))
         if xe - x0 > 170:
             p.text(xe - 16, 112, lab, 38, WHITE, anchor="rm", stroke=4)
         else:
@@ -1778,6 +1783,10 @@ def render_barrace(s, lt, dur):
         if lt >= t:
             q = (lt - t) / 0.35
             fq = ease(clamp01((lt - t - 0.3) / 0.9))
+            if s.get("max"):
+                r["_max"] = float(s["max"])
+            if s.get("unit"):
+                r["_unit"] = s["unit"]
             im = br_row(r, fq)
             paste_c(img, im, 540 + (1 - ease(clamp01(q))) * (900 if i % 2 else -900), y + 80, 0.7 + 0.3 * popscale(q, 2.0))
             if r.get("note") and lt >= t + 1.3:

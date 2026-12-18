@@ -1,0 +1,107 @@
+{
+ "title": "How many days of work for one iPhone?",
+ "series": "HOW MANY DAYS? No. 1",
+ "series_color": "orange",
+ "room": "kitchen",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "DAYS OF WORK: 1 iPHONE",
+   "max": 18,
+   "unit": "days",
+   "rows": [
+    {
+     "code": "US",
+     "col": "blue",
+     "amount": "$929",
+     "sub": "$7.25 an hour",
+     "pct": 16.0,
+     "line": 1
+    },
+    {
+     "code": "GERMANY",
+     "col": "gold",
+     "amount": "€1,099",
+     "sub": "€13.90 an hour",
+     "pct": 9.9,
+     "line": 2
+    },
+    {
+     "code": "UK",
+     "col": "red",
+     "amount": "£899",
+     "sub": "£12.71 an hour",
+     "pct": 8.8,
+     "line": 3
+    },
+    {
+     "code": "AUSTRALIA",
+     "col": "green",
+     "amount": "A$1,549",
+     "sub": "A$26.44 an hour",
+     "pct": 7.3,
+     "line": 4
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "AUSTRALIA: 7.3 DAYS"
+   },
+   "foot": "iPhone 17 256GB, Apple sites. 8-hour days at minimum wage, pre-tax.",
+   "follow_banner": {
+    "line": 5,
+    "text": "No. 2 Sunday"
+   },
+   "lines": [
+    [
+     0.95,
+     "Sixteen days of work for one iPhone. Where?",
+     0,
+     "16 days for one iPhone. Where?"
+    ],
+    [
+     1.0,
+     "The US. At the seven twenty-five federal minimum, sixteen days.",
+     0.05
+    ],
+    [
+     1.0,
+     "Germany. The priciest phone, almost ten days.",
+     0.05
+    ],
+    [
+     1.0,
+     "The UK. Under nine days.",
+     0.05
+    ],
+    [
+     1.0,
+     "Australia. The dearest price tag, but just over seven days.",
+     0.05
+    ],
+    [
+     1.0,
+     "How many days number two, Sunday. Follow."
+    ],
+    [
+     1.0,
+     "Many US states pay more than seven twenty-five. Check yours.",
+     0.05
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How many days in *your* country?",
+   "sub": "Comment your country",
+   "follow": "Sunday: How many days? No. 2",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "How many days where you live? Comment your country."
+    ]
+   ]
+  }
+ ]
+}

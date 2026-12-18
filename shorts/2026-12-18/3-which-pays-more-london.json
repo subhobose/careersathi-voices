@@ -1,0 +1,104 @@
+{
+ "title": "£55,000 in London or £38,000 in the North East?",
+ "series": "WHICH PAYS MORE? No. 1",
+ "series_color": "purple",
+ "room": "porch",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "LONDON",
+    "col": "navy"
+   },
+   "right": {
+    "head": "NORTH EAST",
+    "col": "teal"
+   },
+   "rows": [
+    {
+     "left": "£55,000 a year",
+     "right": "£38,000 a year",
+     "mark": "none",
+     "line": 1
+    },
+    {
+     "left": "Take-home £3,538",
+     "right": "Take-home £2,573",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Avg rent £2,351",
+     "right": "Avg rent £797",
+     "mark": "right",
+     "line": 3
+    },
+    {
+     "left": "Left: £1,187",
+     "right": "Left: £1,776",
+     "mark": "right",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "NORTH EAST: +£589 A MONTH"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 2 tomorrow"
+   },
+   "lines": [
+    [
+     0.95,
+     "Fifty-five thousand in London or thirty-eight in the North East?",
+     0,
+     "£55,000 London or £38,000 North East?"
+    ],
+    [
+     0.95,
+     "London takes home about a thousand more a month.",
+     0.05,
+     "London takes home ~£965 more."
+    ],
+    [
+     0.95,
+     "But average rent: London two thousand three fifty, North East under eight hundred.",
+     0.05
+    ],
+    [
+     0.95,
+     "Pause and guess.",
+     0.05
+    ],
+    [
+     0.95,
+     "Which pays more number two, tomorrow. Follow."
+    ],
+    [
+     0.95,
+     "After rent: North East seventeen seventy-six. London eleven eighty-seven.",
+     0.05
+    ],
+    [
+     0.95,
+     "The lower salary keeps five eighty-nine more a month.",
+     0.05
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Would *you* move for it?",
+   "sub": "Comment LONDON or NORTH",
+   "follow": "Tomorrow: Which pays more? No. 2",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "London or the North East? Comment one word."
+    ]
+   ]
+  }
+ ]
+}
