@@ -28,3 +28,12 @@
 - Being right slowly still lost: TSLA fell about 3.7% while the 325 put was held (from $358.27 to $345.19), yet the put lost a third of its value to time decay because the strike was still about 6% away.
 - Once-a-day checks miss the exits: MSFT was +49% at the Dec 11 check (held, just short of +50%) and +74% by the close. The Dec 15 run should apply the +50% rule to it first.
 - Change for week 3 (picking): don't open a trade in a stock and direction that is already open in the ledger; take the next name that meets the 2-day rule, or skip the day if none does.
+
+## 2026-12-19: week 3 score (Dec 14-18; 5 trades, one each trading day)
+- Score this week: $436.50 of paper money spent, worth $182.00 now: -$254.50 (-58.3%). Closed: NVDA 138 call -$76.50, NVDA 110 put -$83.00, MSFT 390 put -$67.50, NVDA 142 call -$26.50. Open: MSFT 470 call (Dec 23) marked at the Dec 18 close mid 0.875 (0.80/0.95, OptionCharts, read Dec 19), -$1.00. Week 2's MSFT 420 put closed Dec 15 at +$75.50 and TSLA 302.5 put Dec 14 at -$76.00.
+- Total since Dec 1: $1,093.50 spent, worth $693.50: -$400.00 (-36.6%). Win rate: 2 of 11 closed trades (18%). QQQ benchmark ($100 on each of the 12 trade days at the logged entry prices, marked at the Dec 18 close $677.90 per OptionCharts): +$52.37 (+4.4%) total, +$22.58 (+4.5%) for week 3. Week 3 is the worst week so far and the gap to QQQ grew.
+- Ledger check: every nightly report from Dec 14 to 18 has its row, and every close they reported is filled in. Nothing is missing.
+- The 2-day trend kept reversing the next day: the NVDA call (after 2 up days) and NVDA put (after 2 down days) were both stopped out by the opposite move, and the MSFT put lost to a +4.1% jump. In a choppy week, the trend rule picked the wrong side 4 times out of 4.
+- Stops fill far past -50%: the NVDA 110 put and MSFT 390 put closed about 93% down, because a once-a-day check sees a long-shot option only after it has collapsed. The stop doesn't limit the loss on these strikes.
+- The strikes $100 buys were 4% to 10% from the price (deltas 0.07 to 0.19): the same long shots the backtest warned about.
+- Change for week 4 (picking): skip the day if the strike that fits $100 is more than 5% from the stock's price (the candidate rule from the Dec 1 backtest, which halved drawdowns). Still log a skipped day with its QQQ price, so the benchmark stays comparable.
