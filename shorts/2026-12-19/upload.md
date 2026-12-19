@@ -33,3 +33,9 @@ Example: 2026-27 income tax and employee National Insurance (GOV.UK, Scottish ra
 Where would you live? Comment SCOTLAND or ENGLAND.
 Send this to the friend who says Scotland taxes too much.
 #salary #takehomepay #scotland #costofliving #ukjobs
+
+## Buffer drafts (all saved as drafts, nothing scheduled)
+- 2 Which pays more No. 2, Instagram, 6b260a17a35e6e409d9e2471, 2026-12-19 16:00 IST
+- 1 Part 10, Instagram, 6b260a1887352906befd96e6, 2026-12-19 18:30 IST
+- 1 Part 10, YouTube, 6b260a18a35e6e409d9e2479, 2026-12-26 20:00 IST (YouTube taken to Dec 24; Part 9 proposed Dec 25 7 PM)
+- 2 Which pays more No. 2, YouTube, 6b260a184d1fecd24a86f955, 2026-12-27 21:00 IST
