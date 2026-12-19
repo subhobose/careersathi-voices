@@ -126,3 +126,21 @@ Hooks (two per Reel, stronger first):
 Checked against past topics: no repeats. Closest ruled out: Who keeps more No. 1 (England £50,000 % kept; today's puzzle adds rent and two UK regions), a task-scam Real or Scam (an earlier India Short covered task-based job fraud), and Part 8 (India; Part 9 is the first US Part).
 Today's plan: How many days No. 1 (kitchen, orange, IG Dec 18 3:00 PM); Part 9 US nurse (office, blue, drop opener, IG Dec 18 6:30 PM, YouTube Dec 24 7:00 PM, the next YouTube slot 8 h clear of others); Which pays more No. 1 (porch, purple, IG Dec 18 9:00 PM). No skit or Real or Scam today: the skit needs its characters set first, and no fresh regulator money-lost case was checked in time.
 Promised next: Part 10, a UK salary (Dec 19); Which pays more No. 2 (Dec 19); How many days No. 2 (Sun Dec 20).
+
+
+## 2026-12-19 (Sat)
+Numbers (Buffer, read Dec 19; Dec 18 Reels under 24 h): Which pays more No. 1 813 views, 14.1 s avg watch (best watch time so far); Who keeps more No. 2 325, 10.5 s; Part 9 US nurse 198, 8.9 s; How many days No. 1 143, 12.5 s. Comments 0 everywhere.
+Niche this week:
+- Job scams keep rising worldwide: BBB says employment scam reports doubled in 2025, half arrive by text, task-scam median loss $2,300 (bbb.org, Employment scams 2026 update). Scamwatch (20 May 2026) warns of SMS "recruiters" posing as Amazon and YouTube, then WhatsApp, then a crypto top-up.
+- Australia's National Anti-Scam Centre: job scam reports by under-24s up 132% in 2025, $2.2 million lost (CommBank newsroom, 13 Feb 2026, citing nasc.gov.au).
+- Salary puzzles and "trap" angles (a tax cliff, a raise that keeps less) are a common hook shape in money Shorts this month. Inspiration only.
+Facts checked today (official sources):
+- GOV.UK income tax rates (2026-27, page updated Dec 7): allowance £12,570; 20% to £50,270; 40% to £125,140; 45% above; the allowance "goes down by £1 for every £2" of adjusted net income over £100,000, zero at £125,140. £100,000: tax £27,432, NI £4,011, take-home £68,557 (£5,713 a month). £110,000: tax £33,432, NI £4,211, £72,357 (£6,030 a month). The extra £10,000 keeps £3,800.
+- GOV.UK Scottish income tax 2026-27: starter 19% £12,571-£16,537; basic 20% to £29,526; intermediate 21% to £43,662; higher 42% to £75,000; advanced 45% to £125,140; top 48%. £45,000: tax £6,882 (England £6,486), NI £2,594 both; take-home Scotland £2,960, England £2,993 a month.
+- ONS, Private rent and house prices, UK: December 2026 (Nov 2026 data): Scotland £1,017, England £1,476 average monthly rent; ONS advises caution comparing Scotland (mostly advertised new lets).
+Hooks (two per Reel, stronger first):
+- Part 10: "£110,000. £9,167 a month?" then the £3,800 payoff, over "The UK's £100K tax trap". Share target: the friend about to cross £100K.
+- Which pays more No. 2: "Same £45,000: Scotland or England?" over "Scotland taxes more but leaves more?" Share target: the friend who says Scotland taxes too much.
+Checked against past topics: no repeats. Closest ruled out: "A raise can shrink your paycheck" (Dec 7, US myth, false; Part 10 is a real UK cliff where a raise keeps 38%), Which pays more No. 1 (London vs North East, different salaries; No. 2 is one salary, two tax systems), and a task-scam Real or Scam (BBB's video-booster task scam repeats the earlier task-job Short).
+Today's plan: Which pays more No. 2 (bus, green, IG Dec 19 4:00 PM); Part 10 UK (exec office, maroon, envelope opener, IG Dec 19 6:30 PM). Two Reels only: no Real or Scam with a fresh pattern (every money-lost case found today is a task, fee or mule scam already covered), and the office skit still needs its scene built. Australia and Canada pairs were tried for Which pays more but their official rent figures couldn't be read (spreadsheets, a blocked host), so No. 2 is UK too.
+Promised next: Part 11, UAE (Dec 20); How many days No. 2 (Sun Dec 20); Which pays more No. 3 (Mon Dec 21).

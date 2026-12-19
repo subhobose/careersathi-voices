@@ -28,3 +28,5 @@
 - 2026-12-18 How many days? No. 1: days of minimum-wage work for an iPhone 17 256GB in US, Germany, UK, Australia
 - 2026-12-18 What your salary really pays Part 9: US registered nurse $97,550 in Florida, about $6,455 a month (79%)
 - 2026-12-18 Which pays more? No. 1: £55,000 London vs £38,000 North East, take-home minus average rent
+- 2026-12-19 What your salary really pays Part 10: UK £110,000, the £100K personal allowance taper, about £6,030 a month; £100K to £110K keeps £3,800
+- 2026-12-19 Which pays more? No. 2: same £45,000, Scotland (higher tax, rent £1,017) vs England (rent £1,476), Scotland +£426 a month

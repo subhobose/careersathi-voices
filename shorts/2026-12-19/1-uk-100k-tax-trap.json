@@ -1,0 +1,126 @@
+{
+ "title": "The UK £100,000 tax trap",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 10",
+ "series_color": "maroon",
+ "currency": "£",
+ "room": "exec",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "envelope",
+   "company": "Thames Analytics Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Senior Engineer"
+    ],
+    [
+     "Location",
+     "England, UK"
+    ]
+   ],
+   "ctc": "£110,000",
+   "guess": "£9,167 a month?",
+   "guess_at": 0.9,
+   "start": 9167,
+   "real": 6030,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.95,
+     "A hundred and ten thousand pounds. Nine thousand a month?",
+     0,
+     "£110,000. £9,167 a month?"
+    ],
+    [
+     0.95,
+     "No. About six thousand and thirty lands.",
+     0,
+     "No. About £6,030 lands."
+    ],
+    [
+     0.95,
+     "Over a hundred thousand, the UK takes back your tax-free allowance.",
+     0,
+     "Over £100K, you lose your tax-free allowance."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "£9,167 a month!",
+   "ctc_label": "Annual salary",
+   "board_label": "a month, take-home"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 9167,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Income tax",
+     "note": "20% and 40% bands",
+     "amount": -2619,
+     "icon": "shield"
+    },
+    {
+     "label": "The £100K trap",
+     "note": "£5,000 of allowance gone",
+     "amount": -167,
+     "icon": "target"
+    },
+    {
+     "label": "National Insurance",
+     "note": "8%, then 2% over £50,270",
+     "amount": -351,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 11 tomorrow: the UAE"
+   },
+   "lines": [
+    [
+     0.93,
+     "Two thousand six nineteen a month: income tax.",
+     0,
+     "£2,619 a month: income tax."
+    ],
+    [
+     0.93,
+     "Plus one sixty-seven, because you lost five thousand of allowance.",
+     0,
+     "£167: the £100K trap."
+    ],
+    [
+     0.93,
+     "Part eleven tomorrow: the UAE. Follow.",
+     0,
+     "Part 11 tomorrow: the UAE."
+    ],
+    [
+     0.93,
+     "So a raise from a hundred K to a hundred ten K keeps just three thousand eight hundred.",
+     0,
+     "£100K to £110K: you keep £3,800."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Would *you* take that raise?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: a UAE salary",
+   "follow_sub": "Follow for Part 11",
+   "lines": [
+    [
+     0.95,
+     "Would you take the raise? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}
