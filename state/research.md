@@ -144,3 +144,22 @@ Hooks (two per Reel, stronger first):
 Checked against past topics: no repeats. Closest ruled out: "A raise can shrink your paycheck" (Dec 7, US myth, false; Part 10 is a real UK cliff where a raise keeps 38%), Which pays more No. 1 (London vs North East, different salaries; No. 2 is one salary, two tax systems), and a task-scam Real or Scam (BBB's video-booster task scam repeats the earlier task-job Short).
 Today's plan: Which pays more No. 2 (bus, green, IG Dec 19 4:00 PM); Part 10 UK (exec office, maroon, envelope opener, IG Dec 19 6:30 PM). Two Reels only: no Real or Scam with a fresh pattern (every money-lost case found today is a task, fee or mule scam already covered), and the office skit still needs its scene built. Australia and Canada pairs were tried for Which pays more but their official rent figures couldn't be read (spreadsheets, a blocked host), so No. 2 is UK too.
 Promised next: Part 11, UAE (Dec 20); How many days No. 2 (Sun Dec 20); Which pays more No. 3 (Mon Dec 21).
+
+
+## 2026-12-20 (Sun)
+Numbers (Buffer, read Dec 20): Which pays more No. 1 1,215 views, 13.5 s, 1 share; Who keeps more No. 2 483, 10.6 s; Part 9 US nurse 258, 9.2 s; How many days No. 1 143, 12.5 s. Dec 19 drafts (Which pays more No. 2, Part 10) still unsent, waiting on a yes. Comments 0.
+Niche this week:
+- Price rises on gadgets are a live topic: Nintendo raised Switch 2 prices worldwide from Sep 1, 2026 (Nintendo release, May 8, 2026).
+- Gulf "tax-free salary" content is common in money Shorts; the under-told part is end-of-service gratuity vs a pension. Inspiration only.
+Facts checked today (official sources):
+- Nintendo release May 8, 2026 (nintendo.co.jp): Switch 2 from Sep 1, 2026 US $499.99 and Canada C$679.99 (both exclude tax), Europe €499.99 incl. tax (My Nintendo Store); Japan ¥59,980 from May 25, 2026.
+- Minimum wages: US $7.25 (dol.gov, read Dec 18); Canada federal C$18.15 from Apr 1, 2026 (canada.ca news release; provinces set their own); France SMIC €12.31 gross an hour from Jun 1, 2026 (info.gouv.fr); Japan national weighted average ¥1,177 (MHLW, Sep 3, 2026, in force Oct 1 to Dec 2).
+- Days at 8 hours: US 8.6, Japan 6.4, France 5.1, Canada 4.7.
+- u.ae taxation page: "The UAE does not levy income tax on individuals."
+- UAE government portal, end of service benefits (private sector): 21 days' salary for each of the first five years, 30 days a year after; basic salary only, no allowances; nothing under 1 year; capped at 2 years' wage; Emiratis follow the pension law.
+Hooks (two per Reel, stronger first):
+- How many days No. 2: "The priciest Switch 2 costs the fewest days of work" over "8.6 days for a Switch 2. Where?" (the second was too close to No. 1's hook). Share target: the friend who wants a Switch 2.
+- Part 11: "AED 20,000 a month. How much lands?" then "All of it. But there's a catch", over "Dubai: tax-free and no pension". Share target: the friend with a Dubai offer.
+Checked against past topics: no repeats. Closest ruled out: How many days No. 1 (iPhone; No. 2 is a new product and three new countries, only the US repeats), Who keeps more No. 1 (UAE shown as 0% tax; Part 11's takeaway is the missing pension and gratuity rules).
+Today's plan: How many days No. 2 (hostel, lime, IG Dec 20 8:30 PM); Part 11 UAE (cafe, gold, IG Dec 21 6:30 PM). Proposed for yesterday's drafts: Which pays more No. 2 Dec 20 4:00 PM, Part 10 Dec 20 6:30 PM. No skit or Real or Scam: still no fresh money-lost case, and the skit scene isn't built.
+Promised next: Which pays more No. 3 (Mon Dec 21), Part 12 Germany, How many days No. 3 (said "next", no date).

@@ -30,3 +30,5 @@
 - 2026-12-18 Which pays more? No. 1: £55,000 London vs £38,000 North East, take-home minus average rent
 - 2026-12-19 What your salary really pays Part 10: UK £110,000, the £100K personal allowance taper, about £6,030 a month; £100K to £110K keeps £3,800
 - 2026-12-19 Which pays more? No. 2: same £45,000, Scotland (higher tax, rent £1,017) vs England (rent £1,476), Scotland +£426 a month
+- 2026-12-20 How many days? No. 2: Nintendo Switch 2 at minimum wage, US 8.6 / Japan 6.4 / France 5.1 / Canada 4.7 days
+- 2026-12-20 What your salary really pays Part 11: UAE AED 20,000 a month tax-free, the catch is no expat pension, gratuity 21 days' basic a year
