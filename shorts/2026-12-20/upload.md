@@ -35,3 +35,10 @@ Example: private-sector expat; UAE nationals follow the pension law instead. The
 Tax-free but no pension: worth it? Comment YES or NO.
 Send this to the friend with a Dubai offer.
 #dubaijobs #taxfree #salary #takehomepay #expatlife
+
+## Buffer drafts (all saved as drafts, nothing scheduled)
+- 1 How many days No. 2, Instagram, 6b275a58ba690c34a11d3d49, 2026-12-20 20:30 IST
+- 2 Part 11, Instagram, 6b275a59c7a6e541bd0d7c9c, 2026-12-21 18:30 IST
+- 2 Part 11, YouTube, 6b275a59ba690c34a11d3d4a, 2026-12-28 21:30 IST
+- 1 How many days No. 2, YouTube, 6b275a5a8853afb10b08bbcd, 2026-12-29 22:00 IST
+Proposed new times for the Dec 19 drafts (unchanged in Buffer until approved): Which pays more No. 2 Instagram Dec 20 4:00 PM, Part 10 Instagram Dec 20 6:30 PM.
