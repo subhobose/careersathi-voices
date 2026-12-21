@@ -1,0 +1,111 @@
+{
+ "title": "Rent costs London workers 15 days a month",
+ "series": "HOW MANY DAYS? No. 3",
+ "series_color": "red",
+ "currency": "£",
+ "room": "metro",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "15 DAYS FOR RENT. WHERE?",
+   "max": 16,
+   "unit": "days",
+   "rows": [
+    {
+     "code": "NORTH EAST",
+     "col": "teal",
+     "amount": "£797 rent",
+     "sub": "£36,460 pay",
+     "pct": 7.0,
+     "line": 1
+    },
+    {
+     "code": "WALES",
+     "col": "red",
+     "amount": "£849 rent",
+     "sub": "£37,330 pay",
+     "pct": 7.3,
+     "line": 2
+    },
+    {
+     "code": "N. IRELAND",
+     "col": "green",
+     "amount": "£874 rent",
+     "sub": "£38,203 pay",
+     "pct": 7.3,
+     "line": 3
+    },
+    {
+     "code": "LONDON",
+     "col": "navy",
+     "amount": "£2,351 rent",
+     "sub": "£53,132 pay",
+     "pct": 14.8,
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "LONDON: 14.8 DAYS"
+   },
+   "foot": "Local median pay after tax and NI (ONS). Avg rent, ONS.",
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 4 tomorrow",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Fifteen days of work a month, just for rent. Where?",
+     0,
+     "15 work days a month, just for rent. Where?"
+    ],
+    [
+     1.0,
+     "The North East. Seven days of work covers the rent.",
+     0.05
+    ],
+    [
+     1.0,
+     "Wales. Seven point three.",
+     0.05
+    ],
+    [
+     1.0,
+     "Northern Ireland. Also seven point three.",
+     0.05
+    ],
+    [
+     1.0,
+     "How many days number four, tomorrow. Follow."
+    ],
+    [
+     1.0,
+     "London pays the most. And still: almost fifteen days.",
+     0.05,
+     "London pays most. Still: 14.8 days."
+    ],
+    [
+     1.0,
+     "Two thirds of your working month. So where would yours land?",
+     0.05,
+     "2/3 of your month. Where's yours?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How many days is *your* rent?",
+   "sub": "Comment your city",
+   "follow": "Tomorrow: How many days? No. 4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "How many days is your rent? Comment your city."
+    ]
+   ]
+  }
+ ]
+}

@@ -163,3 +163,15 @@ Hooks (two per Reel, stronger first):
 Checked against past topics: no repeats. Closest ruled out: How many days No. 1 (iPhone; No. 2 is a new product and three new countries, only the US repeats), Who keeps more No. 1 (UAE shown as 0% tax; Part 11's takeaway is the missing pension and gratuity rules).
 Today's plan: How many days No. 2 (hostel, lime, IG Dec 20 8:30 PM); Part 11 UAE (cafe, gold, IG Dec 21 6:30 PM). Proposed for yesterday's drafts: Which pays more No. 2 Dec 20 4:00 PM, Part 10 Dec 20 6:30 PM. No skit or Real or Scam: still no fresh money-lost case, and the skit scene isn't built.
 Promised next: Which pays more No. 3 (Mon Dec 21), Part 12 Germany, How many days No. 3 (said "next", no date).
+
+## 2026-12-21 (first batch under "Five quality Reels a day")
+- ONS ASHE 2026 provisional (released 22 Oct 2026): full-time median gross annual pay by age, 22-29 £33,678; 30-39 £42,593; 40-49 £46,280; 50-59 £43,860; by work region London £53,132, North East £36,460, Wales £37,330, Northern Ireland £38,203. ONS's own table is a zip this session couldn't open; figures as quoted, matching, by uktax.tools and opentaxcalculator.com, both citing ASHE 2026 Tables 6 and 3.
+- ONS Private rent and house prices, Dec 2026 (Nov 2026 data; NI Sep 2026): London £2,351, North East £797, Wales £849, Northern Ireland £874.
+- GOV.UK 2026-27 (see Dec 19 entry): allowance £12,570, 20% to £50,270, 40% above; NI 8% then 2%. Student loans: Plan 2 £29,385, Plan 5 £25,000 a year, 9% above (gov.uk/repaying-your-student-loan). Plan 2 used, since Plan 5 graduates first repay from April 2027.
+- Rent days: take-home / 260 working days. London: tax £8,684.80, NI £3,073.24, take-home £41,373.96, £159.13 a day, 14.77 days. North East £29,770.80, 6.96. Wales £30,397.20, 7.26. Northern Ireland £31,025.76, 7.32.
+- Grad £35,000 monthly: tax £373.83, NI £149.53, Plan 2 £42.11, take-home £2,351.20.
+- Hike: in-hand figures from Part 2 (20 LPA ₹1,12,672, Dec 9) and Part 4 (30 LPA ₹1,55,693, Dec 11), same FY 2026-27 assumptions; difference ₹43,021 of ₹83,333 (51.6%).
+- Quality bar (routine "Five quality Reels a day" (4)): all four pass (a) number or question on frame 0, (b) hook 9 words or fewer at 0 s, (c) reveal in last 3 s with build-up, (d) loop line back to the opening, (e) 20.4-22.1 s, no renderer warnings, (f) figures above, (g) search words in caption line 1, one-word comment ask.
+- Checked against past topics: no repeats. Closest ruled out: Which pays more No. 1 (London vs North East rent, money left; No. 3 of How many days uses the same rents but as days of work, with Wales and NI), UK Part 10 (£110K tax trap; Part 13 is a graduate payslip), Parts 2 and 4 (same figures, new angle: the hike).
+- Renderer: barrace rows take "bar_text" (hide or replace the bar label); follow_banner takes "until" (hide it from that line, so the winner sticker isn't covered).
+Today's plan: 1 PM Paid well for your age No. 1 (UK), 3 PM How many days No. 3 (rent), 5:30 PM Part 12 (India hike), 6:30 PM Part 11 (UAE, already scheduled), 8:30 PM Part 13 (UK grad). Four new, not five: no un-repeated "which pays more after rent" pair had official rent figures today.

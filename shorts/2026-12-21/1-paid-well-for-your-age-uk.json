@@ -1,0 +1,116 @@
+{
+ "title": "Are you paid well for your age? UK",
+ "series": "PAID WELL FOR YOUR AGE? No. 1",
+ "series_color": "teal",
+ "currency": "£",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "UK PAY: WHERE ARE YOU?",
+   "max": 50,
+   "rows": [
+    {
+     "code": "22-29",
+     "col": "purple",
+     "amount": "£33,678",
+     "sub": "a year",
+     "pct": 33.7,
+     "bar_text": "",
+     "line": 1
+    },
+    {
+     "code": "30-39",
+     "col": "orange",
+     "amount": "£42,593",
+     "sub": "a year",
+     "pct": 42.6,
+     "bar_text": "",
+     "line": 2
+    },
+    {
+     "code": "40-49",
+     "col": "green",
+     "amount": "£46,280",
+     "sub": "the peak",
+     "pct": 46.3,
+     "bar_text": "",
+     "line": 3
+    },
+    {
+     "code": "50-59",
+     "col": "red",
+     "amount": "£43,860",
+     "sub": "a year",
+     "pct": 43.9,
+     "bar_text": "",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "PEAK: YOUR 40s"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 2 tomorrow: the US",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Are you paid well for your age? Find your row.",
+     0,
+     "Paid well for your age? Find your row."
+    ],
+    [
+     1.0,
+     "Your twenties: thirty-three thousand seven hundred a year.",
+     0.05,
+     "22-29: £33,678"
+    ],
+    [
+     1.0,
+     "Thirties: forty-two and a half thousand.",
+     0.05,
+     "30-39: £42,593"
+    ],
+    [
+     1.0,
+     "Forties: forty-six thousand two hundred.",
+     0.05,
+     "40-49: £46,280"
+    ],
+    [
+     1.0,
+     "Number two tomorrow: the US. Follow."
+    ],
+    [
+     1.0,
+     "Then your fifties. It drops.",
+     0.05,
+     "50-59: it drops."
+    ],
+    [
+     1.0,
+     "Pay peaks in your forties. So, are you paid well for your age?",
+     0.05,
+     "Peaks in your 40s. Are you paid well?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Are *you* above your row?",
+   "sub": "Comment your age",
+   "follow": "Tomorrow: the US by age",
+   "follow_sub": "Follow for No. 2",
+   "lines": [
+    [
+     1.0,
+     "Above or below your row? Comment your age."
+    ]
+   ]
+  }
+ ]
+}

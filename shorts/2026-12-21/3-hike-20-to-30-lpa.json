@@ -1,0 +1,105 @@
+{
+ "title": "20 LPA to 30 LPA: how much of the hike lands?",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 12",
+ "series_color": "gold",
+ "currency": "₹",
+ "room": "terrace",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "20 LPA",
+    "col": "navy"
+   },
+   "right": {
+    "head": "30 LPA",
+    "col": "green"
+   },
+   "rows": [
+    {
+     "left": "₹1,66,667 a month",
+     "right": "₹2,50,000 a month",
+     "mark": "right",
+     "line": 1
+    },
+    {
+     "left": "In hand ₹1,12,672",
+     "right": "In hand ₹1,55,693",
+     "mark": "right",
+     "line": 2
+    },
+    {
+     "left": "Paper hike +₹83,333",
+     "right": "Real hike +₹43,021",
+     "mark": "none",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "YOU KEEP 52% OF THE HIKE"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "Part 13 tonight: the UK",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Twenty to thirty L P A. Guess how much more lands.",
+     0,
+     "20 to 30 LPA. Guess what lands."
+    ],
+    [
+     1.0,
+     "On paper, eighty-three thousand more every month.",
+     0.05,
+     "On paper: ₹83,333 more a month."
+    ],
+    [
+     1.0,
+     "In hand: one twelve thousand, then one fifty-five.",
+     0.05,
+     "In hand: ₹1,12,672 vs ₹1,55,693."
+    ],
+    [
+     1.0,
+     "Pause and guess the real hike.",
+     0.05
+    ],
+    [
+     1.0,
+     "Part thirteen tonight: the UK. Follow.",
+     0,
+     "Part 13 tonight: the UK."
+    ],
+    [
+     1.0,
+     "Only forty-three thousand of it lands.",
+     0.05,
+     "Only ₹43,021 lands."
+    ],
+    [
+     1.0,
+     "Tax and P F take the rest. So how much of your hike lands?",
+     0.05,
+     "Tax and PF take the rest. Yours?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What was *your* last hike?",
+   "sub": "Comment it in %",
+   "follow": "Tonight: Part 13, the UK",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Your last hike? Comment it in percent."
+    ]
+   ]
+  }
+ ]
+}

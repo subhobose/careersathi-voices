@@ -1,0 +1,127 @@
+{
+ "title": "Your first £35,000 job: where the money goes",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 13",
+ "series_color": "indigo",
+ "currency": "£",
+ "room": "lobby",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Northbridge Analytics Ltd",
+   "title": "GRADUATE OFFER",
+   "rows": [
+    [
+     "Role",
+     "Graduate Analyst"
+    ],
+    [
+     "Location",
+     "England, UK"
+    ]
+   ],
+   "ctc": "£35,000",
+   "guess": "£2,917 a month?",
+   "guess_at": 0.9,
+   "start": 2917,
+   "real": 2351,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.95,
+     "Your first job: thirty-five thousand. Where does it go?",
+     0,
+     "£35,000 first job. Where does it go?"
+    ],
+    [
+     0.95,
+     "Five hundred sixty-six pounds a month never reaches you.",
+     0,
+     "£566 a month never reaches you."
+    ]
+   ],
+   "min": 4.0,
+   "dream": "£2,917 a month!",
+   "ctc_label": "Annual salary",
+   "board_label": "a month, take-home"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 2917,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Income tax",
+     "note": "20% above £12,570",
+     "amount": -374,
+     "icon": "shield",
+     "line": 0
+    },
+    {
+     "label": "National Insurance",
+     "note": "8% above £12,570",
+     "amount": -150,
+     "icon": "coin",
+     "line": 1
+    },
+    {
+     "label": "Student loan",
+     "note": "Plan 2: 9% above £29,385",
+     "amount": -42,
+     "icon": "target",
+     "line": 2
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 14 tomorrow"
+   },
+   "lines": [
+    [
+     0.93,
+     "Three seventy-four: income tax.",
+     0,
+     "£374: income tax."
+    ],
+    [
+     0.93,
+     "One fifty: National Insurance.",
+     0,
+     "£150: National Insurance."
+    ],
+    [
+     0.93,
+     "Forty-two: your student loan.",
+     0,
+     "£42: student loan."
+    ],
+    [
+     0.93,
+     "Part fourteen tomorrow. Follow.",
+     0,
+     "Part 14 tomorrow. Follow."
+    ],
+    [
+     0.93,
+     "Left: two thousand three fifty-one. Exactly London's average rent.",
+     0,
+     "£2,351 left = London's average rent."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Still want the *London* job?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Part 14",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Still want the London job? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1741,11 +1741,15 @@ def br_row(r, fill_q):
     if pct > 0.005 * mx:
         xe = x0 + (x1 - x0) * min(1.0, pct / mx)
         p.rr(x0, y0, max(x0 + 46, xe), y1, 23, col, ow=4)
-        if unit:
+        if r.get("bar_text") is not None:
+            lab = r["bar_text"]
+        elif unit:
             lab = ("%.1f %s" % (pct, unit)) if r["pct"] % 1 else ("%d %s" % (round(pct), unit))
         else:
             lab = ("%.1f%%" % pct) if r["pct"] % 1 else ("%d%%" % round(pct))
-        if xe - x0 > 170:
+        if not lab:
+            pass
+        elif xe - x0 > 170:
             p.text(xe - 16, 112, lab, 38, WHITE, anchor="rm", stroke=4)
         else:
             p.text(xe + 14, 112, lab, 38, INK, anchor="lm")
@@ -1859,6 +1863,8 @@ def follow_banner(img, spec, s, lt):
         return
     tb = beat_at(s, fb["line"])
     if lt < tb:
+        return
+    if fb.get("until") is not None and lt >= beat_at(s, fb["until"]):
         return
     if "_fban" not in s:
         col = BADGE_COLS.get(spec.get("series_color", "red"), YEL)
