@@ -55,3 +55,11 @@ Resumes usually run 1 to 2 pages. Leave out your birthdate and marital status. N
 How long is yours? Comment 1, 2 or 3.
 Send this to the friend applying for jobs this week.
 #resumetips #canadajobs #jobsearch #resume #careeradvice
+
+## Buffer drafts (Instagram, 2026-12-21, not scheduled)
+- 1:00 PM This or That No. 2 (AU): 6b287cbd544619e1604f55a4
+- 3:00 PM Top 4 no-degree jobs (US): 6b287cbe69ca630ae2637ac0
+- 5:30 PM Office chat No. 1 (India): 6b287cbf1ade8fa540d76a03
+- 6:30 PM Nobody tells you No. 2 (UK): 6b287cbfe5e3a1422b3d716f
+- 8:30 PM You're doing it wrong No. 1 (Canada): 6b287cc069ca630ae2637b32
+Old scheduled posts they would replace: 6b2877241ade8fa540d54daf, 6b287732f2c012c1b79236cd, 6b2877330a2e7b2b42ab97b8, 6b275a59c7a6e541bd0d7c9c (UAE Part 11), 6b2877331ade8fa540d5508d. On the swap, move the old ones to drafts (not delete), then schedule the new ones.
