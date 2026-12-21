@@ -1,0 +1,117 @@
+{
+ "title": "4 jobs with no degree that pay $78K to $110K",
+ "series": "TOP 4: NO DEGREE NEEDED",
+ "series_color": "blue",
+ "currency": "$",
+ "room": "office",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "NO DEGREE. THIS PAY?",
+   "max": 120,
+   "rows": [
+    {
+     "code": "RAIL",
+     "col": "red",
+     "amount": "$78,820",
+     "sub": "railroad workers",
+     "pct": 78.8,
+     "bar_text": "",
+     "line": 1
+    },
+    {
+     "code": "POWER LINE",
+     "col": "orange",
+     "amount": "$95,320",
+     "sub": "line installers",
+     "pct": 95.3,
+     "bar_text": "",
+     "line": 2
+    },
+    {
+     "code": "PLANT OPS",
+     "col": "teal",
+     "amount": "$105,080",
+     "sub": "power plant operators",
+     "pct": 105.1,
+     "bar_text": "",
+     "line": 3
+    },
+    {
+     "code": "ELEVATORS",
+     "col": "green",
+     "amount": "$109,910",
+     "sub": "elevator installers",
+     "pct": 109.9,
+     "bar_text": "",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "No. 1: ELEVATORS"
+   },
+   "foot": "US median pay, May 2025 (BLS). Entry: high school diploma.",
+   "follow_banner": {
+    "line": 4,
+    "text": "More tomorrow",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "No degree. A hundred and ten thousand dollars. Which job?",
+     0,
+     "No degree. $110K. Which job?"
+    ],
+    [
+     1.0,
+     "Number four: railroad workers. Seventy-eight thousand.",
+     0.05,
+     "No. 4: rail, $78,820"
+    ],
+    [
+     1.0,
+     "Number three: power-line installers. Ninety-five thousand.",
+     0.05,
+     "No. 3: power lines, $95,320"
+    ],
+    [
+     1.0,
+     "Number two: power plant operators. A hundred and five.",
+     0.05,
+     "No. 2: power plants, $105,080"
+    ],
+    [
+     1.0,
+     "More tomorrow. Follow."
+    ],
+    [
+     1.0,
+     "Number one: elevator installers. Almost a hundred and ten.",
+     0.05,
+     "No. 1: elevators, $109,910"
+    ],
+    [
+     1.0,
+     "All start with a high school diploma. So, which job?",
+     0.05,
+     "All start with high school. Which job?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which would *you* pick?",
+   "sub": "Comment the job",
+   "follow": "Tomorrow: more jobs like this",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Which one would you pick? Comment the job."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "title": "You're writing your resume wrong (Canada)",
+ "series": "YOU'RE DOING IT WRONG No. 1",
+ "series_color": "red",
+ "room": "library",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "resume",
+   "gift": "3-PAGE RESUME?",
+   "scare": "With my birthdate!",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "WRONG",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "1 to 2 pages",
+     "line": 2
+    },
+    {
+     "text": "No birthdate on it",
+     "line": 3
+    },
+    {
+     "text": "Tailor it to every job",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 2 tomorrow"
+   },
+   "lines": [
+    [
+     0.95,
+     "Three pages and your birthday? You're doing it wrong.",
+     0,
+     "3 pages + your birthday? Wrong."
+    ],
+    [
+     0.95,
+     "In Canada, resumes usually run one to two pages.",
+     0.15
+    ],
+    [
+     0.95,
+     "Leave out your birthdate and marital status.",
+     0.1
+    ],
+    [
+     0.95,
+     "No references either, unless they ask.",
+     0.1
+    ],
+    [
+     0.95,
+     "Doing it wrong, number two tomorrow. Follow."
+    ],
+    [
+     0.95,
+     "And tailor it to every job: that's what gets interviews. Source: WorkBC.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How long is *your* resume?",
+   "sub": "Comment 1, 2 or 3 pages",
+   "follow": "Tomorrow: Doing it wrong No. 2",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "How many pages is yours? Comment the number."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "title": "Off sick in the UK: 3 things nobody tells you",
+ "series": "NOBODY TELLS YOU #2",
+ "series_color": "green",
+ "room": "home",
+ "slides": [
+  {
+   "kind": "speedround",
+   "head": "OFF SICK? (UK)",
+   "timer": false,
+   "num_col": "green",
+   "items": [
+    {
+     "text": "Sick pay: up to £123.25 a week",
+     "verdict": true,
+     "tag": "YOUR RIGHT",
+     "line": 1,
+     "stamp": 1
+    },
+    {
+     "text": "7 days off in a row? Fit note",
+     "verdict": true,
+     "tag": "THE RULE",
+     "line": 2,
+     "stamp": 2
+    },
+    {
+     "text": "Paid for up to 28 weeks",
+     "verdict": true,
+     "tag": "YOUR RIGHT",
+     "line": 3,
+     "stamp": 3
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#3 tomorrow"
+   },
+   "lines": [
+    [
+     0.95,
+     "Off sick in the UK? Three things nobody tells you.",
+     0,
+     "Off sick in the UK? 3 things."
+    ],
+    [
+     0.95,
+     "One: statutory sick pay is up to one twenty-three twenty-five a week.",
+     0.1,
+     "Up to £123.25 a week."
+    ],
+    [
+     0.95,
+     "Two: off more than seven days in a row? You need a fit note.",
+     0.1,
+     "7+ days in a row: fit note."
+    ],
+    [
+     0.95,
+     "Three: sick pay can last up to twenty-eight weeks.",
+     0.1,
+     "Up to 28 weeks."
+    ],
+    [
+     0.95,
+     "It's eighty percent of your pay if that's lower. Your contract may pay more.",
+     0.1,
+     "Or 80% of pay if lower."
+    ],
+    [
+     0.95,
+     "Number three tomorrow. Follow. Source: GOV.UK.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Ever been off sick *unpaid*?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Nobody tells you #3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Ever lost pay being sick? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

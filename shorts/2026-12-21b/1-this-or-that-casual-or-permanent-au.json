@@ -1,0 +1,102 @@
+{
+ "title": "A$40 casual or A$32 permanent?",
+ "series": "THIS OR THAT? No. 2",
+ "series_color": "orange",
+ "currency": "A$",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "CASUAL",
+    "col": "orange"
+   },
+   "right": {
+    "head": "PERMANENT",
+    "col": "teal"
+   },
+   "rows": [
+    {
+     "left": "A$40 an hour",
+     "right": "A$32 an hour",
+     "mark": "left",
+     "line": 1
+    },
+    {
+     "left": "No paid leave or sick days",
+     "right": "4 wks leave + 10 sick days",
+     "mark": "right",
+     "line": 2
+    },
+    {
+     "left": "Year: A$72,960",
+     "right": "Year: A$63,232",
+     "mark": "left",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "CASH OR SECURITY?"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 3 tomorrow",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Forty dollars casual, or thirty-two permanent?",
+     0,
+     "A$40 casual or A$32 permanent?"
+    ],
+    [
+     1.0,
+     "Casuals often get a twenty-five percent loading.",
+     0.05,
+     "Casuals often get a 25% loading."
+    ],
+    [
+     1.0,
+     "But no paid leave. Permanent gets four weeks.",
+     0.05
+    ],
+    [
+     1.0,
+     "No paid sick days. Permanent gets ten.",
+     0.05
+    ],
+    [
+     1.0,
+     "Number three tomorrow. Follow."
+    ],
+    [
+     1.0,
+     "Even unpaid for four weeks, casual makes almost ten thousand more.",
+     0.05,
+     "Casual still makes ~A$9,700 more."
+    ],
+    [
+     1.0,
+     "So: cash, or paid sick days?",
+     0.05,
+     "Cash or security?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which would *you* take?",
+   "sub": "Comment CASUAL or PERM",
+   "follow": "Tomorrow: This or that No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Casual or permanent? Comment one word."
+    ]
+   ]
+  }
+ ]
+}

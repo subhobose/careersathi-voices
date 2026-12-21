@@ -522,7 +522,11 @@ def phone_base(s):
     p.d.rectangle(p.B(SX0 + 3, SY0 + 60, SX1 - 3, SY0 + HDR), fill=(104, 86, 210))
     p.line([(SX0 + 4, SY0 + HDR), (SX1 - 4, SY0 + HDR)], OUT, 6, cap=False)
     p.rr((PX0 + PX1) / 2 - 60, SY0 + 10, (PX0 + PX1) / 2 + 60, SY0 + 34, 12, OUT, ow=0)
-    mini_scammer(p, SX0 + 76, SY0 + 66, 36)
+    if s.get("no_villain"):
+        p.ell(SX0 + 76, SY0 + 66, 36, 36, (255, 196, 61), ow=5)
+        p.text(SX0 + 76, SY0 + 66, (s.get("contact", "?") or "?")[0], 34, OUT)
+    else:
+        mini_scammer(p, SX0 + 76, SY0 + 66, 36)
     p.text(SX0 + 128, SY0 + 54, s.get("contact", ""), 32, WHITE, anchor="lm")
     p.text(SX0 + 128, SY0 + 88, s.get("status", "online"), 24, (170, 255, 200), face=REG, anchor="lm")
     s["_pbase"] = p.get()
@@ -735,10 +739,10 @@ def render_phone(s, lt, dur):
             paste_c(img, alarm_clock(n, lt), 900, 232, cs)
     # characters
     place(img, SCAMMER, pose_state(sc, lt, {"x": 280, "y": 2400, "pose": "down", "mouth": "smirk", "brow": -0.6}), lt) \
-        if tf and lt >= tf[0] - 0.05 else None
+        if tf and lt >= tf[0] - 0.05 and not s.get("no_villain") else None
     place(img, SEEKER, pose_state(sk, lt, {"x": 540, "y": 1750, "pose": "down"}), lt)
     # cage drops on the scammer
-    if to is not None and lt >= to + 0.15:
+    if to is not None and lt >= to + 0.15 and not s.get("no_villain"):
         q = (lt - to - 0.15) / 0.4
         top = lerp(-300, 1120, ease_back(q, 1.4) if q < 1 else 1)
         cg = Pen(460, H, 0, 0)

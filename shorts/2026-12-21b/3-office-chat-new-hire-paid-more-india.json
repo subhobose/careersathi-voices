@@ -1,0 +1,102 @@
+{
+ "title": "The new hire earns ₹4 lakh more than me",
+ "series": "OFFICE CHAT No. 1",
+ "series_color": "purple",
+ "currency": "₹",
+ "room": "evening",
+ "slides": [
+  {
+   "kind": "phone",
+   "contact": "Team chat",
+   "status": "6 online",
+   "messages": [
+    "Leaked: the new joiner is on ₹14 LPA",
+    "Same role as me. I'm on ₹10 LPA after 3 years.",
+    "Ask for a raise. Bring market pay data.",
+    "Ask after a win, with a range, by email."
+   ],
+   "verdict": {
+    "text": "ASK",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "₹4 LPA gap",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Market data",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "A range",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 2 tomorrow",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.0,
+     "The new hire earns four lakh more than me.",
+     0,
+     "New hire earns ₹4 lakh more."
+    ],
+    [
+     1.0,
+     "Same role. Three years in. So: ask for a raise.",
+     0.15
+    ],
+    [
+     1.0,
+     "Bring proof: what the market pays for your role.",
+     0.15
+    ],
+    [
+     1.0,
+     "Negotiation experts say tie it to your results, not your bills.",
+     0.15
+    ],
+    [
+     1.0,
+     "Office chat number two, tomorrow. Follow.",
+     0.1
+    ],
+    [
+     1.0,
+     "Ask with a range, right after a win, and get it in writing.",
+     0.15
+    ],
+    [
+     1.0,
+     "So, what would you do if the new hire earned more?",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Ask with data.",
+    "line": 6
+   },
+   "no_villain": true
+  },
+  {
+   "kind": "cta",
+   "question": "Would *you* ask or quit?",
+   "sub": "Comment ASK or QUIT",
+   "follow": "Tomorrow: Office chat No. 2",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Ask or quit? Comment one word."
+    ]
+   ]
+  }
+ ]
+}

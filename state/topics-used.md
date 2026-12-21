@@ -36,3 +36,8 @@
 - 2026-12-21 How many days? No. 3: UK rent as days of work at local median take-home, North East 7.0, Wales 7.3, Northern Ireland 7.3, London 14.8
 - 2026-12-21 Which pays more? No. 3: India hike 20 to 30 LPA, ₹83,333 on paper, ₹43,021 in hand (52%)
 - 2026-12-21 Where your pay goes No. 1: UK £35,000 graduate, Plan 2 student loan, £2,351 take-home = London average rent
+- 2026-12-21b This or That No. 2: A$40 casual vs A$32 permanent, Australia (Fair Work)
+- 2026-12-21b Top 4 no-degree jobs, US BLS May 2025 (elevator installers $109,910 No. 1)
+- 2026-12-21b Office chat No. 1: new hire paid ₹4 LPA more, how to ask for a raise (India)
+- 2026-12-21b Nobody tells you #2: UK off sick, SSP £123.25, fit note after 7 days, 28 weeks
+- 2026-12-21b You're doing it wrong No. 1: resume, Canada (WorkBC)
