@@ -1,6 +1,6 @@
 {
  "title": "20 LPA to 30 LPA: how much of the hike lands?",
- "series": "WHAT YOUR SALARY REALLY PAYS: PART 12",
+ "series": "WHICH PAYS MORE? No. 3",
  "series_color": "gold",
  "currency": "₹",
  "room": "terrace",
@@ -41,7 +41,7 @@
    },
    "follow_banner": {
     "line": 4,
-    "text": "Part 13 tonight: the UK",
+    "text": "No. 4 tomorrow",
     "until": 6
    },
    "lines": [
@@ -70,9 +70,9 @@
     ],
     [
      1.0,
-     "Part thirteen tonight: the UK. Follow.",
+     "Which pays more number four, tomorrow. Follow.",
      0,
-     "Part 13 tonight: the UK."
+     "No. 4 tomorrow. Follow."
     ],
     [
      1.0,
@@ -92,7 +92,7 @@
    "kind": "cta",
    "question": "What was *your* last hike?",
    "sub": "Comment it in %",
-   "follow": "Tonight: Part 13, the UK",
+   "follow": "Tomorrow: Which pays more? No. 4",
    "follow_sub": "Follow so you catch it",
    "lines": [
     [

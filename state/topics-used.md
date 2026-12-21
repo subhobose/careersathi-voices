@@ -34,5 +34,5 @@
 - 2026-12-20 What your salary really pays Part 11: UAE AED 20,000 a month tax-free, the catch is no expat pension, gratuity 21 days' basic a year
 - 2026-12-21 Paid well for your age? No. 1: UK median full-time pay by age band, ASHE 2026 provisional (22-29 £33,678 to 40-49 £46,280 peak, 50-59 £43,860)
 - 2026-12-21 How many days? No. 3: UK rent as days of work at local median take-home, North East 7.0, Wales 7.3, Northern Ireland 7.3, London 14.8
-- 2026-12-21 What your salary really pays Part 12: India hike 20 to 30 LPA, ₹83,333 on paper, ₹43,021 in hand (52%)
-- 2026-12-21 What your salary really pays Part 13: UK £35,000 graduate, Plan 2 student loan, £2,351 take-home = London average rent
+- 2026-12-21 Which pays more? No. 3: India hike 20 to 30 LPA, ₹83,333 on paper, ₹43,021 in hand (52%)
+- 2026-12-21 Where your pay goes No. 1: UK £35,000 graduate, Plan 2 student loan, £2,351 take-home = London average rent

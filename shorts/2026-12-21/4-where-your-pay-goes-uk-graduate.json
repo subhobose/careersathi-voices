@@ -1,6 +1,6 @@
 {
  "title": "Your first £35,000 job: where the money goes",
- "series": "WHAT YOUR SALARY REALLY PAYS: PART 13",
+ "series": "WHERE YOUR PAY GOES No. 1",
  "series_color": "indigo",
  "currency": "£",
  "room": "lobby",
@@ -75,7 +75,7 @@
    ],
    "follow_banner": {
     "line": 3,
-    "text": "Part 14 tomorrow"
+    "text": "No. 2 tomorrow"
    },
    "lines": [
     [
@@ -98,9 +98,9 @@
     ],
     [
      0.93,
-     "Part fourteen tomorrow. Follow.",
+     "Where your pay goes number two, tomorrow. Follow.",
      0,
-     "Part 14 tomorrow. Follow."
+     "No. 2 tomorrow. Follow."
     ],
     [
      0.93,
@@ -114,7 +114,7 @@
    "kind": "cta",
    "question": "Still want the *London* job?",
    "sub": "Comment YES or NO",
-   "follow": "Tomorrow: Part 14",
+   "follow": "Tomorrow: Where your pay goes No. 2",
    "follow_sub": "Follow so you catch it",
    "lines": [
     [

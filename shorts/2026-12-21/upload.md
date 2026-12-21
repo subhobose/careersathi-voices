@@ -1,5 +1,7 @@
 # Shorts for 2026-12-21 (Mon)
 
+Note: these two left the numbered Part series because Part 11 (UAE, tonight 6:30 PM) promises Part 12 = Germany.
+
 First batch under "Five quality Reels a day" (the user, Dec 21). Slot 5 (6:30 PM) is Part 11, the UAE, already scheduled from Dec 20. YouTube: none drafted today; under the new rule YouTube gets the previous day's 2 best Instagram Reels.
 
 ## 1. Paid well for your age? No. 1: the UK
@@ -28,22 +30,22 @@ How many days is your rent? Comment your city.
 Send this to the friend paying London rent.
 #rent #costofliving #londonrent #ukjobs #salary
 
-## 3. What your salary really pays, Part 12: 20 LPA to 30 LPA
+## 3. Which pays more? No. 3: 20 LPA or 30 LPA, the real hike
 Model: the "wait for it" reveal (FutureCanoe, 8.1M, AIR Media-Tech). Kept: a guess, then the payoff held to the end. Changed: India hike, our versus scene.
 Posting time: Instagram Mon Dec 21 5:30 PM IST.
 Instagram caption:
-Salary hike: 20 LPA to 30 LPA, how much more lands in hand? What your salary really pays, Part 12. Part 13 tonight is the UK, follow for it.
+Salary hike: 20 LPA to 30 LPA, how much more lands in hand? Which pays more? No. 3. No. 4 tomorrow, follow for it.
 On paper the hike is ₹83,333 a month. In hand it's about ₹43,021: ₹1,12,672 at 20 LPA, ₹1,55,693 at 30 LPA. You keep about 52% of the hike; income tax, PF and variable pay take the rest.
 Example, new tax regime FY 2026-27: basic 50% of CTC, PF 12% of basic on both sides, gratuity 4.81% of basic, 10% variable paid yearly, Karnataka professional tax ₹200 (the same assumptions as Parts 2 and 4). Your offer letter may split differently.
 Your last hike? Comment it in %.
 Send this to the friend negotiating a switch.
 #salaryhike #ctc #inhandsalary #jobswitch #salaryindia
 
-## 4. What your salary really pays, Part 13: a £35,000 graduate job
+## 4. Where your pay goes No. 1: a £35,000 graduate job (new series: UK, US, India, Canada, Australia)
 Model: Zack D. Films, "How Stitches Work", about 253M views (Daniel Rusnok's Substack). Kept: the question in second 1, end on the answer. Changed: a UK payslip, offer and breakdown scenes, a twist ending.
 Posting time: Instagram Mon Dec 21 8:30 PM IST.
 Instagram caption:
-Graduate salary UK: where does £35,000 go each month? What your salary really pays, Part 13. Part 14 tomorrow, follow for it.
+Graduate salary UK: where does £35,000 go each month? Where your pay goes No. 1. No. 2 tomorrow, follow for it.
 £35,000 is £2,917 a month on paper. About £2,351 lands: income tax £374, National Insurance £150, student loan £42 (Plan 2, 9% above £29,385). £2,351 is also London's average monthly rent (ONS, Nov 2026).
 Example: England, 2026-27 rates, before any workplace pension. Company is made up. Sources: GOV.UK income tax and NI rates; GOV.UK student loan repayment.
 Still want the London job? Comment YES or NO.
