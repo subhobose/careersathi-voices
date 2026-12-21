@@ -51,3 +51,9 @@ Example: England, 2026-27 rates, before any workplace pension. Company is made u
 Still want the London job? Comment YES or NO.
 Send this to the friend starting a grad job.
 #graduatejobs #salary #takehomepay #studentloan #ukjobs
+
+## Buffer drafts (Instagram only, saved as drafts, nothing scheduled)
+- 1 Paid well for your age No. 1, 6b2877241ade8fa540d54daf, 2026-12-21 13:00 IST
+- 2 How many days No. 3, 6b287732f2c012c1b79236cd, 2026-12-21 15:00 IST
+- 3 Which pays more No. 3, 6b2877330a2e7b2b42ab97b8, 2026-12-21 17:30 IST
+- 4 Where your pay goes No. 1, 6b2877331ade8fa540d5508d, 2026-12-21 20:30 IST
