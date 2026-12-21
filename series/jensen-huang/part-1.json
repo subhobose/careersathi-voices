@@ -1,0 +1,173 @@
+{
+ "title": "The Nvidia hearings, Part 1: quit, back, then the Senate",
+ "series": "THE NVIDIA HEARINGS · PART 1",
+ "series_color": "yellow",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "dates",
+     "line": 0,
+     "dates": [
+      {
+       "date": [
+        "NOV",
+        "12",
+        "2026"
+       ]
+      },
+      {
+       "date": [
+        "NOV",
+        "23",
+        "2026"
+       ],
+       "word": 3
+      }
+     ],
+     "stamps": [
+      {
+       "text": "QUIT",
+       "word": 2,
+       "on": 0,
+       "color": [
+        226,
+        40,
+        56
+       ]
+      },
+      {
+       "text": "BACK",
+       "word": 8,
+       "on": 1,
+       "color": [
+        30,
+        160,
+        90
+       ],
+       "react": {
+        "eyes": "normal",
+        "mouth": "smile",
+        "sweat": 0,
+        "brow": 0
+       }
+      }
+     ],
+     "arrow": {
+      "text": "11 DAYS",
+      "word": 4
+     }
+    },
+    {
+     "type": "gavel",
+     "line": 1,
+     "word": 0,
+     "hit_word": 3,
+     "title": "U.S. SENATE",
+     "sub": "Banking Committee · Dec 3, 2026",
+     "sticker": "UNDER OATH"
+    },
+    {
+     "type": "quote",
+     "line": 2,
+     "word": 0,
+     "quote_from_word": 2,
+     "header": "HIS TESTIMONY",
+     "text": "I made serious mistakes in my personal life.",
+     "source": "Senate testimony, Dec 3, 2026"
+    },
+    {
+     "type": "file",
+     "line": 3,
+     "word": 5,
+     "tab": "WHO IS SHE?",
+     "name": "Alice Huang",
+     "role": "Former executive at Megaspeed, a Singapore data centre firm",
+     "claim": "SUSPECTED SPY",
+     "claim_line": 4,
+     "claim_word": 7,
+     "claim_source": "What U.S. officials suspect, per The New York Times"
+    },
+    {
+     "type": "quote",
+     "line": 5,
+     "word": 0,
+     "quote_from_word": 2,
+     "header": "HIS ANSWER",
+     "size": 50,
+     "text": "I did not believe she was a Chinese intelligence asset or a spy.",
+     "source": "Senate testimony, Dec 3, 2026"
+    },
+    {
+     "type": "question",
+     "line": 6,
+     "word": 0,
+     "text": "How did it come to this?"
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "N-vidia's C E O quit. Eleven days later, he was back.",
+     0.0,
+     "Nvidia's CEO quit. Eleven days later, he was back."
+    ],
+    [
+     0.93,
+     "Then the U.S. Senate called him in, under oath.",
+     0.2,
+     "Then the U.S. Senate called him in, under oath."
+    ],
+    [
+     0.93,
+     "His testimony: I made serious mistakes in my personal life.",
+     0.2,
+     "His testimony: “I made serious mistakes in my personal life.”"
+    ],
+    [
+     0.93,
+     "He admitted an affair with Alice Hwang, a former Megaspeed executive.",
+     0.2,
+     "He admitted an affair with Alice Huang, a former Megaspeed executive."
+    ],
+    [
+     0.93,
+     "The New York Times reports U.S. officials suspect she spied for China.",
+     0.2,
+     "The New York Times reports U.S. officials suspect she spied for China."
+    ],
+    [
+     0.93,
+     "He says: I did not believe she was a Chinese intelligence asset, or a spy.",
+     0.2,
+     "He says: “I did not believe she was a Chinese intelligence asset or a spy.”"
+    ],
+    [
+     0.93,
+     "So how did the chip boss end up here?",
+     0.2,
+     "So how did the chip boss end up here?"
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 1",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 2",
+   "follow_word": 2,
+   "next": "Next: where it all began",
+   "lines": [
+    [
+     0.93,
+     "Part one. Follow for part two.",
+     0.0,
+     "Part 1. Follow for Part 2."
+    ]
+   ]
+  }
+ ]
+}

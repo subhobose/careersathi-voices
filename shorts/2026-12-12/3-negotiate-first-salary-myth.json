@@ -1,0 +1,88 @@
+{
+ "title": "Is it true? You can't negotiate your first salary",
+ "series": "IS IT TRUE? #4",
+ "series_color": "blue",
+ "room": "office",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "memo",
+   "memo_head": "YOUR FIRST OFFER",
+   "gift": "TAKE IT OR LEAVE IT?",
+   "scare": "Can I even ask?!",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "FALSE",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "73% of employers expect it",
+     "line": 2
+    },
+    {
+     "text": "85% who asked got some",
+     "line": 3
+    },
+    {
+     "text": "Ask once, with a number",
+     "line": 6
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#5 tomorrow: share your old salary?"
+   },
+   "lines": [
+    [
+     0.95,
+     "Is it true? You can't negotiate your first salary?"
+    ],
+    [
+     0.95,
+     "False. Most employers expect you to ask.",
+     0.15
+    ],
+    [
+     0.95,
+     "In a CareerBuilder survey, seventy-three percent of employers expected it.",
+     0,
+     "In a CareerBuilder survey, 73% of employers expected it."
+    ],
+    [
+     0.95,
+     "In a Fidelity survey, eighty-five percent who countered got some of it.",
+     0,
+     "In a Fidelity survey, 85% who countered got some of it."
+    ],
+    [
+     0.95,
+     "Some graduate programs pay everyone the same, so check first.",
+     0.1
+    ],
+    [
+     0.95,
+     "Tomorrow: must you share your old salary? Follow."
+    ],
+    [
+     0.95,
+     "So ask once, with a number, and stay polite.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Did you negotiate *your* first offer?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: share your old salary?",
+   "follow_sub": "Follow for Is it true? #5",
+   "lines": [
+    [
+     0.95,
+     "Did you ask? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

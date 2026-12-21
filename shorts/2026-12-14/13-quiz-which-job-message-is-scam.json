@@ -1,0 +1,76 @@
+{
+ "title": "Quick quiz: which job message is the scam?",
+ "series": "QUICK QUIZ #2",
+ "series_color": "coral",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "quiz",
+   "question": "Which job message is the scam?",
+   "options": [
+    "Interview, then offer",
+    "Pay ₹1,999 to register",
+    "HR asks for references"
+   ],
+   "answer": 1,
+   "reveal_line": 1,
+   "points": [
+    {
+     "text": "No upfront fees",
+     "line": 2
+    },
+    {
+     "text": "Scammed? Call 1930",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "Quiz #3 tomorrow"
+   },
+   "lines": [
+    [
+     0.95,
+     "Quick quiz. Which job message is the scam?"
+    ],
+    [
+     0.95,
+     "B. Real recruiters don't charge you to register.",
+     0.1
+    ],
+    [
+     0.95,
+     "Police cyber cells in Delhi and Andhra Pradesh warn about these upfront fees.",
+     0.1
+    ],
+    [
+     0.95,
+     "Same for a paid training course before you're hired.",
+     0.1
+    ],
+    [
+     0.95,
+     "Already paid? Call 1930, or report it at cybercrime.gov.in.",
+     0.1
+    ],
+    [
+     0.95,
+     "Tomorrow, quick quiz number three. Follow."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Ever been asked *to pay* for a job?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Quick quiz #3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Have you? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

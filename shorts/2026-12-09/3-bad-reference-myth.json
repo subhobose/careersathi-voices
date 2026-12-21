@@ -1,0 +1,90 @@
+{
+ "title": "Is it true? Your old boss can't give a bad reference",
+ "series": "IS IT TRUE? #1",
+ "series_color": "teal",
+ "room": "lobby",
+ "seeker_lanyard": true,
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "call",
+   "memo_head": "REFERENCE CHECK",
+   "memo": "Calling your old boss now",
+   "gift": "NEW JOB CALLING",
+   "scare": "Can they trash you?",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "FALSE!",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "The truth is legal",
+     "line": 2
+    },
+    {
+     "text": "'Dates only' is policy",
+     "line": 3
+    },
+    {
+     "text": "Lies = defamation",
+     "line": 6
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#2 tomorrow: the 6-second resume"
+   },
+   "lines": [
+    [
+     0.95,
+     "Is it true? Your old boss can't trash you?"
+    ],
+    [
+     0.95,
+     "False. In the US, no federal law stops it.",
+     0.15
+    ],
+    [
+     0.95,
+     "An honest bad review of your work is legal."
+    ],
+    [
+     0.95,
+     "Dates only is a company policy, not the law.",
+     0,
+     "'Dates only' is a company policy, not the law."
+    ],
+    [
+     0.95,
+     "In the UK, a reference must be fair and accurate.",
+     0.1
+    ],
+    [
+     0.95,
+     "Tomorrow: the six-second resume myth. Follow.",
+     0,
+     "Tomorrow: the 6-second resume myth. Follow."
+    ],
+    [
+     0.95,
+     "But false claims about you can be defamation.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Would your old boss *praise* you?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: the 6-second resume",
+   "follow_sub": "Follow for Is it true? #2",
+   "lines": [
+    [
+     0.95,
+     "Would your boss praise you? Comment."
+    ]
+   ]
+  }
+ ]
+}

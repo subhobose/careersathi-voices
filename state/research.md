@@ -8,3 +8,158 @@
 - Length: no single ideal; test 15 to 35 seconds; keep the CTA to 1 to 2 seconds. (vidiq.com, opus.pro)
 - Our stats: only one video so far (5 AI interview prompts listicle, posted ~10:20 PM): 74 YouTube views at ~7 hours, 165 on Instagram. Too little to pick a slot or format; Instagram is ahead for now.
 Today's plan: copy question and contradiction hooks with the payoff inside the video, three different formats (dev alert checklist, India court explainer with both sides, 30-second news); avoid unverified rumours (the encryption-paper story) and naming replacement models where sources disagree. Next time aim nearer 30 seconds; today's ran 36 to 42.
+
+## 2026-12-02 (Wed, evening): switch to replicable tips
+- User: tech news underperforms; tips viewers can copy do better. New rules in playbook.md.
+- Buffer early snapshot of the first Short's Instagram Reel: 1.8 s average watch time. The opening loses people.
+- Research (vidiq.com, opus.pro, socialmediaexaminer.com, overseeros.com, 1of10.com, buffer.com, dev.to, fluxnote.io): hook in 1-2.5 s with 3-7 words on screen from frame 0; show the problem or payoff in the first frame; 20-30 s; captions burned in; close in 1-2 s with no subscribe ask; Instagram ranks on watch time, likes and sends.
+- Made a tips Short with the new pipeline (pipeline/tips/make_tips.py): resume bullet fixer prompt, 21.9 s.
+
+## 2026-12-05 (Sat)
+- Incognito: users sued Google in June 2020 saying it tracked them in Incognito; settlement terms filed Apr 1, 2024: delete or remediate billions of records, update disclosures, block third-party cookies in Incognito (5 years, per The Register); no money paid to the class; Google called the suit meritless and says it never links Incognito data to users. Chrome's Incognito screen says sites, employer or school and ISP can see activity. (npr.org, theregister.com, 9to5google.com)
+- "AI will take 300 million jobs": Goldman Sachs (Mar 2023) said AI could "expose the equivalent of 300 million full-time jobs to automation"; most jobs "more likely to be complemented rather than substituted"; new jobs have historically offset displaced ones; 7% global GDP lift over 10 years. "At risk" framing is the press's, not Goldman's. (goldmansachs.com, theregister.com)
+- Closing apps: Apple's Craig Federighi in 2016 answered "no and no" on force-quitting to save battery; iOS freezes idle apps and closes them as memory is needed; both iOS and Android suspend idle apps, reopening can use more power; close an app only if it freezes or keeps using location or data; check Settings > Battery. Apple's own support page was read only via Digital Trends. (macrumors.com, techradar.com, digitaltrends.com)
+- Numbers: personal-stake dramas hold longest on Instagram (13.6 s phone, 6.6 s TCS and Ergo); news and tips 1-4 s.
+Today's plan: three myths about the viewer's own phone, data and job; Instagram on today's slots, YouTube on the next free times under the 3-per-24-hours cap.
+Today's plan: copy question and contradiction hooks with the payoff inside the video, three different formats (dev alert checklist, India court explainer with both sides, 30-second news); avoid unverified rumours (the encryption-paper story) and naming replacement models where sources disagree. Next time aim nearer 30 seconds; today's ran 36 to 42.
+
+## 2026-12-07 (Mon, evening): one extra Short for a global audience
+- IRS 2026 brackets, single filers: 10% to $12,400, 12% over $12,400, 22% over $50,400, 24% over $105,700; standard deduction $16,100 (irs.gov newsroom, Rev. Proc. 2025-32).
+- Employee payroll tax: Social Security 6.2% + Medicare 1.45% = 7.65% (irs.gov Topic 751).
+- The higher rate applies only to income above the old bracket's limit (experian.com; marketplace.org and moneycrashers.com cover the same myth). UK bands work the same way (gov.uk income tax rates).
+Today's plan: one "IS IT TRUE?" cartoon in a new office room, green, dollars, gift-box and "FALSE!" opening, to look different from today's three.
+
+## 2026-12-08 (Tue)
+- Fake-check job scam: a new "employer" sends a check, has you deposit it and send part on (often to a "vendor" for equipment); the check bounces and the bank wants the full amount back while the scammer keeps what you sent. FTC: "No honest potential employer will ever send you a check to deposit and then tell you to send on part of the money." (consumer.ftc.gov job scams page and June 2025 alert; money.com, Dec 2026, on the equipment/vendor variant.)
+- US overtime: covered nonexempt workers get at least 1.5x their regular rate for hours over 40 in a workweek; no averaging over two weeks; the requirement "may not be waived by agreement" (dol.gov overtime page and Fact Sheet #23).
+- Salary threshold: on May 14, 2026 the Labor Department restored the 2019 levels: most exempt white-collar staff must be paid at least $684 a week ($35,568 a year, per SHRM); highly paid threshold $107,432. Above that, salary basis and duties tests still apply; California, New York and Washington set higher levels. (dol.gov news release, shrm.org)
+- Numbers: the cartoon 12 LPA Reel (Dec 7) reached 632 views at 9.7 s average watch, the best so far; the like-videos Real or Scam Reel 113 views at 5.7 s.
+Today's plan: two videos, one per series, since the brief now bars two of one series on a day and only two series exist: Real or Scam? (fake check, new café room, orange, check-and-stamp opening) and Is it true? (salaried overtime, new after-hours stockroom, purple, racing-clock opening), both in dollars.
+- Added later (user: the one-per-series rule is only for the Nvidia story series): pay talk. US: the NLRB says it is unlawful for an employer to punish, threaten or question covered employees for discussing wages, or to have a rule banning it, union or not (nlrb.gov "Your Rights to Discuss Wages"). UK: Equality Act 2010 s.77 makes terms that stop a "relevant pay disclosure" (to find out about pay discrimination) unenforceable (legislation.gov.uk). Australia: pay secrecy terms can't be enforced in most cases and can't go in contracts made from 7 Dec 2022 (fairwork.gov.au).
+- Nvidia Part 2 (who's who): Megaspeed is a Singapore data centre company and big Nvidia buyer; Alice Huang left her executive role Aug 30, 2025 per Megaspeed; Megaspeed calls reports "not supported by verifiable evidence" (Al Jazeera via Reuters/AP, Nov 16; CBS News, Nov 15, which also cites the NYT on nearly $5bn of chips and says the two Huangs are not related). Seen, not used yet: a DOJ foreign-agent probe of Alice Huang reported Dec 7 by smaller outlets only.
+
+## 2026-12-08 replacement (two weeks' notice)
+- nolo.com: "No state or federal law requires you to notify your boss two weeks before leaving your job"; a contract's notice term binds.
+- shrm.org (2018): at-will lets either side end it without notice; some states let employers tie unused-vacation payout to notice.
+- gov.uk/handing-in-your-notice: at least a week's notice after more than a month in the job; too little can breach the contract.
+- acas.org.uk: minimum 1 week after 1 month; a contract or policy can say more.
+- Checked against past topics: no repeats. Closest ruled out: the $2,950 check (repeat of the fee and task-job scams), talking about pay (same rights theme, different verdict).
+
+## 2026-12-09 (Wed)
+- Reshipping job scam: the "job" is to receive parcels at home, repack them and send them to new addresses, often under titles like "quality control manager"; the goods were bought with stolen card or bank details, the promised pay never comes and the worker's identity can be stolen. FTC: "Reshipping goods is never a real job." Report at ReportFraud.ftc.gov and to the US Postal Inspection Service (consumer.ftc.gov alert, Dec 3, 2025, and job scams page; uspis.gov says the paycheck may be counterfeit).
+- References: in the US no federal law limits what a former employer may say; a truthful bad reference is legal, "dates and title only" is company policy, and false statements risk a defamation claim; many states give employers qualified immunity for good-faith references (shrm.org, 2018; findlaw.com, updated Jun 2026). UK: no general duty to give one, but a reference must be fair, accurate and honest (slatergordon.co.uk, Sep 2025).
+- 20 LPA in hand (India, new regime FY 2026-27, unchanged by Budget 2026): slabs nil to ₹4L, 5% to 8L, 10% to 12L, 15% to 16L, 20% to 20L, 25% to 24L, 30% above; ₹75,000 standard deduction; 87A rebate makes tax nil up to ₹12L; 4% cess (businesstoday.in, Feb 1, 2026; cleartax.in). Same assumptions as Part 1 (basic 50%, PF 12% both sides, gratuity 4.81%, variable 10%, Karnataka PT ₹200): taxable ₹17,56,900, tax ₹1,57,435 a year with cess, in hand about ₹1,12,672 a month.
+- Nvidia Part 3 (the chip worry): U.S. rules bar sales of some advanced AI chips to China (wionews.com, Dec 4; gadgetreview.com citing Reuters); lawmakers are examining whether chips reached China through intermediaries such as Megaspeed (gadgetreview.com citing CNBC; WION); Huang testified Nvidia put Megaspeed on a no-sell list in June 2025 and that he did not believe it was diverting chips (unite.ai citing TechCrunch; WION; CNBC); Megaspeed denies wrongdoing (CBS, Al Jazeera). Left out, one source only: "sometime in 2024", inspection details, the $800M shipping records.
+- Numbers: 12 LPA now 1,233 views at 10.5 s; the US work-rights myths held 9.5-12.9 s but reached 20-185.
+- Checked against past topics: no repeats. Closest ruled out: the $2,950 fake check (another "job sends you stuff" scam, but a different verdict and takeaway), two weeks' notice (same leaving-a-job theme, different myth), 12 LPA (same series, different salary).
+Today's plan: Real or Scam? #1 reshipping (porch room, brown, parcel-and-stamp opening, global, no currency); Is it true? #1 bad references (reception lobby, teal, incoming-call opening, US with a UK note); What your CTC really pays Part 2, 20 LPA (India, ₹, living room, navy, 6:30 PM); Nvidia Part 3 (lime badge, question-board opening).
+Tomorrow's promised episodes: What your CTC really pays Part 3, "What 6 LPA really pays"; Real or Scam? #2, a fake chat-app "interview" that asks for ID or bank details (FTC identity-theft guidance); Is it true? #2, "Recruiters read your resume for only 6 seconds" (Ladders eye-tracking study); Nvidia Part 4, the report that lit the fuse.
+
+## 2026-12-10 (Thu)
+- Fake chat-app interview scam: a "recruiter" texts or emails, moves the "interview" to WhatsApp, Signal or a similar text-only app, makes an offer before any real interview, then asks for an ID number or bank details "for paperwork" or "direct deposit". FTC: "Real employers won't ask for that kind of information before they've actually interviewed and hired you." Report it, and if details were shared, follow identity-theft steps (consumer.ftc.gov, Jul 7, 2025 and Nov 13, 2023; idtheftcenter.org, Jun 16, 2026). On screen: "report it to your local cybercrime line".
+- 6-second resume: the Ladders 2012 eye-tracking study (30 recruiters, 10 weeks) found about 6 s on the first "fit/no fit" scan; its 2018 update found 7.4 s, and resumes that did best had simple layouts with clear sections and headings (bu.edu copy of the 2012 study; hrdive.com, Nov 8, 2018). Verdict: mostly true, for the first scan only, and it's one job site's small study.
+- 6 LPA in hand (India, new regime FY 2026-27, same assumptions as Parts 1-2): CTC ₹50,000 a month; minus variable ₹5,000, PF ₹6,000, gratuity ₹1,203, professional tax ₹200; taxable about ₹4,74,570 a year, under the ₹12L 87A rebate, so tax nil; in hand about ₹37,597 a month (businesstoday.in, Feb 1, 2026; cleartax.in).
+- Nvidia Part 4 (the report that lit the fuse): on Oct 29, 2026 the New York Times reported, citing unnamed people briefed on classified intelligence, that U.S. officials had concluded Alice Huang was a Chinese intelligence asset; it was unclear whether that view had since been updated (GV Wire reprint of the NYT; tweaktown.com, Oct 29; ibtimes.co.uk, Oct 30). Nvidia said the CEO's interactions with her were "not unusual" (both). Alice Huang did not respond; Megaspeed hired outside counsel; China's embassy called it smears. No charges in any source; TweakTown calls the claims unconfirmed.
+- Numbers: 20 LPA Reel 1,580 views at 9.8 s in under a day; Nvidia Part 1 repost 195 views at 12.3 s; the other Reels 130-215.
+- Checked against past topics: no repeats. Closest ruled out: reshipping and the $2,950 check (same "job scam" family, but this one steals identity, not money or goods), the ATS 75% myth (Dec 5, also about resumes, but a different claim and verdict), 12 and 20 LPA (same series, different salary).
+Today's plan: Real or Scam? #2 fake WhatsApp interview (new night kitchen, maroon, ID-card-and-stamp opening, no currency); What your CTC really pays Part 3, 6 LPA (₹, new hostel room, gold, envelope opening, 6:30 PM Instagram); Is it true? #2 the 6-second resume (new library, cyan, resume-and-stopwatch opening, global); Nvidia Part 4 (magenta badge, newspaper-quote opening).
+Tomorrow's promised episodes: What your CTC really pays Part 4, "What 30 LPA really pays"; Real or Scam? #3, the login-stealing job link; Is it true? #3, "Switch jobs and you lose your PF"; Nvidia Part 5, he later told the Senate he misled colleagues.
+
+## 2026-12-16 (Wed)
+Niche this week:
+- Year-end bonus phishing is the season's HR lure: HR-branded "complete your bonus form" mail with a PDF or Word attachment holding a QR code, scanned on a phone, leading to a fake Microsoft login; some sent from compromised real HR accounts (Mimecast, Nov 21, 2025; TechRadar, Nov 28, 2025; Cofense, Dec 20, 2024; ThreatDown, Feb 2025). Mimecast: verify HR and bonus lures "rather than scanning QR codes".
+- Overseas job and visa scams are drawing official warnings in several countries: India's embassy in the UAE warns against paying anyone promising overseas jobs or residency (The National, Oct 16, 2026); Dubai Police: offer letters come from MOHRE, "A visit or tourist entry permit/visa does not give you the right to work in the UAE" (The National, Aug 25, 2026); Philippines' 5 signs incl. high pay, free flights, "Being told to travel as a tourist" (Gulf News, Nov 6, 2026); SEEK: fake overseas offers ask for "processing fees" (au.seek.com); UP STF arrest over fake Russia jobs, check agents on eMigrate (Business Standard, Nov 26, 2026).
+- Seasonal: Christmas holiday pay questions in the US, UK and India; "worst career advice from influencers" round-ups (K-State and ACU career blogs, Apr 2026) show myth-busting still travels.
+- Salary take-home stays the only format past 1,000 views; country-vs-country comparisons are the growth plan's preferred second salary Reel.
+Facts checked today:
+- UK 2026/27 (GOV.UK rates and thresholds for employers 2026 to 2027; GOV.UK income tax rates): personal allowance £12,570; basic 20% £12,571-£50,270; employee Class 1 NI 8% from £12,570 to £50,270. £50,000 in England: tax £7,486, NI £2,994.40, take-home £39,519.60 (79.0%).
+- US 2026 (IRS newsroom, Working Families Tax Cuts; Pub 505): standard deduction single $16,100; 10% to $12,400, 12% over $12,400, 22% over $50,400, 24% over $105,700. $80,000 single in Texas (no state income tax): federal $8,770, Social Security 6.2% + Medicare 1.45% = $6,120, take-home $65,110 (81.4%).
+- India FY 2026-27 new regime (same slabs as the CTC Parts): ₹28 lakh, standard deduction ₹75,000, taxable ₹27.25 lakh, tax ₹3,97,500 + 4% cess = ₹4,13,400, keeps ₹23,86,600 (85.2%). EPF left out as savings and said on screen.
+- UAE: "The UAE does not levy income tax on individuals" (u.ae taxation page); PwC tax summaries (reviewed Sep 9, 2026) agree. Pension for expats not confirmed, so the Reel says only "no income tax on salary".
+- US holiday pay: "The FLSA does not require payment for time not worked, such as vacations or holidays" (dol.gov). UK: "You do not have a statutory right to paid leave on bank and public holidays"; they "can be included in your minimum entitlement" of 5.6 weeks / 28 days (nidirect). India: Christmas Dec 25 is on the 2026 central government gazetted list (DoPT circular via India Briefing); private employers must give only Republic Day, Independence Day and Gandhi Jayanti, the rest by state lists.
+Numbers (step 0, Instagram Dec 9-15): salary Reels 1,318-2,447 views (30 LPA 2,447, 15 LPA 1,881, 40 LPA 1,665, 20 LPA 1,643); every other format 115-220 (Real or Scam 140-209, Is it true 159-220, Nvidia 153-207, Real vs Fake 157-184, Quick quiz avg about 133 after 3, Teardown 115 and Speed round 121 under 24 h). Comments 0 everywhere.
+Hooks (two per Reel, stronger first):
+- Who keeps more No. 1: "UK, US or India: who keeps more pay?" over "India taxes less than the UK? Let's check." Share target: the friend who keeps talking about moving abroad.
+- Real vs Fake No. 3: "Real bonus email or a scam? Spot it." over "Your bonus email might be a trap." Share target: the friend waiting on a bonus.
+- Speed round No. 2: "Is Christmas a paid day off? Three countries." over "Working on Christmas? Check this." Share target: the friend working on the 25th.
+- Real or Scam No. 7: "Real or scam? A dream job abroad." over "$4,000 a month in Dubai? Read this first." Share target: the friend applying abroad.
+Checked against past topics: no repeats. Closest ruled out: the tax-office imposter (Dec 15, a fake government text; this is a fake HR bonus mail with a QR login), the offer-letter fee scam (Dec 7, pay to get hired at home; No. 7 is a visa fee plus tourist-visa travel abroad), the 30 LPA and 25 LPA salary Parts (a single India breakdown; this is a % kept comparison across 4 countries, and India at ₹28 lakh, avoiding 24-26 lakh because Part 8 is 25 LPA), and Speed round No. 1 (US break and tip rules, not holidays).
+Today's plan: Real vs Fake No. 3 the year-end bonus email (café, gold, 3 PM); Who keeps more? No. 1 UK vs US vs India with a new bar-race scene (lobby, indigo, 5:30 PM, never-tried format, 2nd salary Reel); Myth speed round No. 2 Christmas day off in US, UK, India (home, red, 10:15 PM, seasonal); Real or Scam? No. 7 the dream job abroad (evening room, teal, new visa-fee card opening, Dec 17 9 PM, promised by No. 6). Quick quiz drops to once a week (avg about 133 after 3 Reels, under half the 7-day average).
+Promised next: Who keeps more? No. 2 Canada vs Australia (Dec 17); Real vs Fake No. 4 and Real or Scam? No. 8 (Fri Dec 18); Speed round No. 3 (Sat Dec 19). Still owed from earlier Reels: salary Part 8, 25 LPA (Dec 17 6:30 PM); Is it true? No. 7, cover letters (Dec 18). Teardown No. 2 and Nobody tells you No. 2 wait for their first Reels' numbers.
+
+## 2026-12-17 (Thu)
+Niche this week:
+- The Dec 16 niche notes still hold this week: year-end bonus phishing, overseas job and visa scams, Christmas holiday pay questions, country-vs-country take-home comparisons.
+- Year-end is bonus and raise season, so a "bonus or raise" choice is current everywhere; no outside source used, the Reel uses only arithmetic.
+- Our own numbers: salary Reels 1,621-1,936 views (Parts 6-7), every other format 26-232, comments 0 everywhere, so today tests a two-word comment poll.
+Facts checked today:
+- Australia 2026-27 resident rates (ato.gov.au, Tax rates: Australian residents, updated Aug 13, 2026): nil to $18,200; 15c over $18,200; $4,020 + 30c over $45,000; $31,020 + 37c over $135,000; $51,370 + 45c over $190,000; Medicare levy 2% on top. A$100,000: tax $20,520, Medicare $2,000, keeps $77,480 (77.5%). Low income tax offset cuts out well below $100,000, so none.
+- Canada 2026 (canada.ca, Current year tax rates and income brackets 2026): federal 14% to $58,523, 20.5% to $117,045; Alberta 8% to $61,200, 10% to $154,259. T4127 122nd edition and T4032 (Jan 2026): federal BPA $16,452, credits at 14%; Canada employment amount $1,501; Alberta BPA $22,769, credits at 8% (K1P = 0.08); CPP 5.95% (base 4.95%) over $3,500 to YMPE $74,600, max $4,230.45, the 1% first additional part is a deduction; CPP2 4% from $74,600 to $85,000, max $416, a deduction; EI 1.63% to $68,900, max $1,123.07. C$100,000 in Alberta: taxable $98,873, federal $13,302, Alberta $6,470, CPP+CPP2 $4,646, EI $1,123, keeps $74,459 (74.5%). Income tax alone is lower than Australia's tax plus Medicare ($19,772 vs $22,520).
+- 25 LPA (India, new regime FY 2026-27, same assumptions as Parts 1-7, Telangana PT ₹200): taxable ₹22,14,875, tax ₹2,63,867.50 a year with cess (₹21,989 a month), in hand about ₹1,35,301 a month. 15 LPA tax was ₹6,486 a month (Part 6), so 67% more pay, 3.4x the tax.
+Hooks (two per Reel, stronger first):
+- Part 8: "25 LPA. ₹2,08,333 a month?" then "tax over 3x what 15 LPA pays", over "From 15 to 25 LPA, your tax triples." Share target: the friend who just got a 25 LPA offer.
+- This or That No. 1: "$3,000: bonus or raise?" over "Your boss offers $3,000. Which do you take?" Share target: the friend about to ask for more pay.
+- Who keeps more No. 2: "$100,000: Canada or Australia?" over "Canada taxes less but you keep less?" Share target: the friend who keeps saying they'll move to Canada.
+Checked against past topics: no repeats. Closest ruled out: the sign-on bonus teardown (Dec 15, a clawback clause; this is bonus vs raise value over time), Who keeps more No. 1 (UK/US/India/UAE; No. 2 is a new pair at one salary), and 20 and 30 LPA (Parts 2 and 4; 25 LPA is new and its angle is the tax jump from 15 LPA).
+Today's plan: Part 8 25 LPA (terrace, magenta, spin opener, Hyderabad, IG Dec 17 6:30 PM, YouTube Dec 19); This or That No. 1 bonus or raise (store, coral, never-tried poll, IG Dec 17 11:30 PM, YouTube Dec 23); Who keeps more No. 2 Canada vs Australia (metro, cyan, IG Dec 18 5:30 PM, no YouTube slot). Two salary Reels on Dec 17 (Who keeps more No. 1 at 5:30 PM and Part 8) and on Dec 18 (Who keeps more No. 2 and Part 9).
+Promised next: Part 9, a US salary (Dec 18 6:30 PM); This or That No. 2 (Sun Dec 20); Who keeps more No. 3 (Mon Dec 21). Still owed from earlier Reels: Real vs Fake No. 4 and Real or Scam No. 8 (Fri Dec 18), Is it true No. 7 cover letters (Dec 18), Speed round No. 3 (Sat Dec 19), Nvidia Part 9 (Dec 18 7:45 PM).
+
+
+## 2026-12-18 (Fri)
+Niche this week:
+- Our own numbers lead: salary reveals (1,940 views) and the % kept bar race (1,124 views, 13.4 s watch) beat everything else 5-10x, which is why the user approved the content mix switch today.
+- Common global shapes in the career and money niche this week: "what X job really takes home", city vs city after rent, and "how many hours of work to buy Y". Inspiration only; nothing copied.
+Facts checked today (official sources):
+- IRS 2026 tax year, single: standard deduction $16,100; 10% to $12,400, 12% to $50,400, 22% to $105,700 (irs.gov, 2026 inflation adjustments).
+- SSA 2026: Social Security 6.2% to $184,500; Medicare 1.45% (ssa.gov).
+- BLS Occupational Outlook: registered nurse median pay $97,550 (May 2025) (bls.gov/ooh).
+- Florida Department of Revenue FAQ 1466: "Florida does not impose a personal income tax" (floridarevenue.com/faq/Pages/FAQDetails.aspx?FAQID=1466, read Dec 18).
+- Nurse $97,550: taxable $81,450; federal tax $12,631; SS $6,048; Medicare $1,414; take-home $77,456 a year, $6,455 a month, 79.4%.
+- GOV.UK 2026-27: personal allowance £12,570; 20% to £50,270, 40% above; employee NI 8% £12,570-£50,270, 2% above. £55,000: tax £9,432, NI £3,111, £3,538 a month. £38,000: tax £5,086, NI £2,034, £2,573 a month.
+- ONS Price Index of Private Rents, December 2026 bulletin (November 2026 data): London £2,351, North East £797, England £1,476 average monthly rent (ons.gov.uk). No city figure for Manchester, so the North East region is used.
+- Minimum wages: US federal $7.25 (dol.gov); UK National Living Wage £12.71, 21 and over, from April 2026 (gov.uk); Germany €13.90 from Jan 2026 (federal government); Australia A$26.44 from 1 Jul 2026 (Fair Work Commission annual wage review media release; the Fair Work Ombudsman page did not load).
+- Apple iPhone 17 256GB: US $929 unlocked (apple.com/shop/buy-iphone/iphone-17, stored copy dated Dec 5), UK £899, Germany €1,099, Australia A$1,549 (apple.com/uk, /de, /au, stored copies dated Dec 17). Days at 8 hours: US 16.0, DE 9.9, UK 8.8, AU 7.3.
+Hooks (two per Reel, stronger first):
+- Part 9: "$97,550. $8,129 a month?" over "What a US nurse really takes home". Share target: the friend thinking about nursing.
+- How many days No. 1: "16 days of work for one iPhone. Where?" over "Which country buys an iPhone fastest?" Share target: the friend who wants the new iPhone.
+- Which pays more No. 1: "£55,000 London or £38,000 North East?" over "The smaller salary keeps more?" Share target: the friend who says London pays more.
+Checked against past topics: no repeats. Closest ruled out: Who keeps more No. 1 (England £50,000 % kept; today's puzzle adds rent and two UK regions), a task-scam Real or Scam (an earlier India Short covered task-based job fraud), and Part 8 (India; Part 9 is the first US Part).
+Today's plan: How many days No. 1 (kitchen, orange, IG Dec 18 3:00 PM); Part 9 US nurse (office, blue, drop opener, IG Dec 18 6:30 PM, YouTube Dec 24 7:00 PM, the next YouTube slot 8 h clear of others); Which pays more No. 1 (porch, purple, IG Dec 18 9:00 PM). No skit or Real or Scam today: the skit needs its characters set first, and no fresh regulator money-lost case was checked in time.
+Promised next: Part 10, a UK salary (Dec 19); Which pays more No. 2 (Dec 19); How many days No. 2 (Sun Dec 20).
+
+
+## 2026-12-19 (Sat)
+Numbers (Buffer, read Dec 19; Dec 18 Reels under 24 h): Which pays more No. 1 813 views, 14.1 s avg watch (best watch time so far); Who keeps more No. 2 325, 10.5 s; Part 9 US nurse 198, 8.9 s; How many days No. 1 143, 12.5 s. Comments 0 everywhere.
+Niche this week:
+- Job scams keep rising worldwide: BBB says employment scam reports doubled in 2025, half arrive by text, task-scam median loss $2,300 (bbb.org, Employment scams 2026 update). Scamwatch (20 May 2026) warns of SMS "recruiters" posing as Amazon and YouTube, then WhatsApp, then a crypto top-up.
+- Australia's National Anti-Scam Centre: job scam reports by under-24s up 132% in 2025, $2.2 million lost (CommBank newsroom, 13 Feb 2026, citing nasc.gov.au).
+- Salary puzzles and "trap" angles (a tax cliff, a raise that keeps less) are a common hook shape in money Shorts this month. Inspiration only.
+Facts checked today (official sources):
+- GOV.UK income tax rates (2026-27, page updated Dec 7): allowance £12,570; 20% to £50,270; 40% to £125,140; 45% above; the allowance "goes down by £1 for every £2" of adjusted net income over £100,000, zero at £125,140. £100,000: tax £27,432, NI £4,011, take-home £68,557 (£5,713 a month). £110,000: tax £33,432, NI £4,211, £72,357 (£6,030 a month). The extra £10,000 keeps £3,800.
+- GOV.UK Scottish income tax 2026-27: starter 19% £12,571-£16,537; basic 20% to £29,526; intermediate 21% to £43,662; higher 42% to £75,000; advanced 45% to £125,140; top 48%. £45,000: tax £6,882 (England £6,486), NI £2,594 both; take-home Scotland £2,960, England £2,993 a month.
+- ONS, Private rent and house prices, UK: December 2026 (Nov 2026 data): Scotland £1,017, England £1,476 average monthly rent; ONS advises caution comparing Scotland (mostly advertised new lets).
+Hooks (two per Reel, stronger first):
+- Part 10: "£110,000. £9,167 a month?" then the £3,800 payoff, over "The UK's £100K tax trap". Share target: the friend about to cross £100K.
+- Which pays more No. 2: "Same £45,000: Scotland or England?" over "Scotland taxes more but leaves more?" Share target: the friend who says Scotland taxes too much.
+Checked against past topics: no repeats. Closest ruled out: "A raise can shrink your paycheck" (Dec 7, US myth, false; Part 10 is a real UK cliff where a raise keeps 38%), Which pays more No. 1 (London vs North East, different salaries; No. 2 is one salary, two tax systems), and a task-scam Real or Scam (BBB's video-booster task scam repeats the earlier task-job Short).
+Today's plan: Which pays more No. 2 (bus, green, IG Dec 19 4:00 PM); Part 10 UK (exec office, maroon, envelope opener, IG Dec 19 6:30 PM). Two Reels only: no Real or Scam with a fresh pattern (every money-lost case found today is a task, fee or mule scam already covered), and the office skit still needs its scene built. Australia and Canada pairs were tried for Which pays more but their official rent figures couldn't be read (spreadsheets, a blocked host), so No. 2 is UK too.
+Promised next: Part 11, UAE (Dec 20); How many days No. 2 (Sun Dec 20); Which pays more No. 3 (Mon Dec 21).
+
+
+## 2026-12-20 (Sun)
+Numbers (Buffer, read Dec 20): Which pays more No. 1 1,215 views, 13.5 s, 1 share; Who keeps more No. 2 483, 10.6 s; Part 9 US nurse 258, 9.2 s; How many days No. 1 143, 12.5 s. Dec 19 drafts (Which pays more No. 2, Part 10) still unsent, waiting on a yes. Comments 0.
+Niche this week:
+- Price rises on gadgets are a live topic: Nintendo raised Switch 2 prices worldwide from Sep 1, 2026 (Nintendo release, May 8, 2026).
+- Gulf "tax-free salary" content is common in money Shorts; the under-told part is end-of-service gratuity vs a pension. Inspiration only.
+Facts checked today (official sources):
+- Nintendo release May 8, 2026 (nintendo.co.jp): Switch 2 from Sep 1, 2026 US $499.99 and Canada C$679.99 (both exclude tax), Europe €499.99 incl. tax (My Nintendo Store); Japan ¥59,980 from May 25, 2026.
+- Minimum wages: US $7.25 (dol.gov, read Dec 18); Canada federal C$18.15 from Apr 1, 2026 (canada.ca news release; provinces set their own); France SMIC €12.31 gross an hour from Jun 1, 2026 (info.gouv.fr); Japan national weighted average ¥1,177 (MHLW, Sep 3, 2026, in force Oct 1 to Dec 2).
+- Days at 8 hours: US 8.6, Japan 6.4, France 5.1, Canada 4.7.
+- u.ae taxation page: "The UAE does not levy income tax on individuals."
+- UAE government portal, end of service benefits (private sector): 21 days' salary for each of the first five years, 30 days a year after; basic salary only, no allowances; nothing under 1 year; capped at 2 years' wage; Emiratis follow the pension law.
+Hooks (two per Reel, stronger first):
+- How many days No. 2: "The priciest Switch 2 costs the fewest days of work" over "8.6 days for a Switch 2. Where?" (the second was too close to No. 1's hook). Share target: the friend who wants a Switch 2.
+- Part 11: "AED 20,000 a month. How much lands?" then "All of it. But there's a catch", over "Dubai: tax-free and no pension". Share target: the friend with a Dubai offer.
+Checked against past topics: no repeats. Closest ruled out: How many days No. 1 (iPhone; No. 2 is a new product and three new countries, only the US repeats), Who keeps more No. 1 (UAE shown as 0% tax; Part 11's takeaway is the missing pension and gratuity rules).
+Today's plan: How many days No. 2 (hostel, lime, IG Dec 20 8:30 PM); Part 11 UAE (cafe, gold, IG Dec 21 6:30 PM). Proposed for yesterday's drafts: Which pays more No. 2 Dec 20 4:00 PM, Part 10 Dec 20 6:30 PM. No skit or Real or Scam: still no fresh money-lost case, and the skit scene isn't built.
+Promised next: Which pays more No. 3 (Mon Dec 21), Part 12 Germany, How many days No. 3 (said "next", no date).

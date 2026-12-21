@@ -1,0 +1,40 @@
+{
+ "title": "How many days of work for a Switch 2?",
+ "series": "HOW MANY DAYS? No. 2",
+ "series_color": "lime",
+ "room": "hostel",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "DAYS OF WORK: 1 SWITCH 2",
+   "max": 10,
+   "unit": "days",
+   "rows": [
+    {"code": "US", "col": "blue", "amount": "$499.99", "sub": "$7.25 an hour", "pct": 8.6, "line": 1},
+    {"code": "JAPAN", "col": "red", "amount": "¥59,980", "sub": "¥1,177 an hour", "pct": 6.4, "line": 2},
+    {"code": "FRANCE", "col": "navy", "amount": "€499.99", "sub": "€12.31 an hour", "pct": 5.1, "line": 3},
+    {"code": "CANADA", "col": "maroon", "amount": "C$679.99", "sub": "C$18.15 an hour", "pct": 4.7, "line": 4}
+   ],
+   "winner": {"line": 6, "text": "CANADA: 4.7 DAYS"},
+   "foot": "Nintendo's Switch 2 prices. 8-hour days at minimum wage, pre-tax.",
+   "follow_banner": {"line": 5, "text": "No. 3 next"},
+   "lines": [
+    [0.95, "The priciest Switch 2 costs the fewest days of work.", 0, "Priciest Switch 2, fewest days of work?"],
+    [1.0, "US: about eight and a half days at the federal minimum.", 0.05, "US: 8.6 days at $7.25."],
+    [1.0, "Japan: six and a half days.", 0.05],
+    [1.0, "France: five days.", 0.05],
+    [1.0, "Canada: the highest price tag, under five days.", 0.05],
+    [1.0, "How many days number three, next. Follow."],
+    [1.0, "US and Canadian prices are before sales tax, so it's more at the till.", 0.05, "US and Canada: before sales tax."]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How many days *where you live*?",
+   "sub": "Comment your country",
+   "follow": "Next: How many days? No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [[1.0, "How many days where you live? Comment your country."]]
+  }
+ ]
+}

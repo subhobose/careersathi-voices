@@ -1,0 +1,131 @@
+{
+ "title": "What 6 LPA really pays each month",
+ "series": "WHAT YOUR CTC REALLY PAYS: PART 3",
+ "series_color": "gold",
+ "currency": "₹",
+ "room": "hostel",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "envelope",
+   "company": "Your Company Pvt Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Associate Engineer"
+    ],
+    [
+     "Location",
+     "Bengaluru"
+    ]
+   ],
+   "ctc": "₹6,00,000",
+   "guess": "₹50,000 a month?",
+   "guess_at": 0.9,
+   "start": 50000,
+   "real": 37597,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.92,
+     "Six L P A is not fifty thousand a month.",
+     0,
+     "6 LPA is not ₹50,000 a month."
+    ],
+    [
+     0.95,
+     "You take home about thirty-seven thousand six hundred.",
+     0,
+     "You take home about ₹37,600."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "₹50,000 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 50000,
+   "end_label": "Your real in-hand",
+   "rows": [
+    {
+     "label": "Variable pay",
+     "note": "10%, paid only if targets are met",
+     "amount": -5000,
+     "icon": "target"
+    },
+    {
+     "label": "PF, both sides",
+     "note": "12% of basic: yours + company's",
+     "amount": -6000,
+     "icon": "piggy"
+    },
+    {
+     "label": "Gratuity",
+     "note": "Only if you stay 5 years",
+     "amount": -1203,
+     "icon": "hourglass"
+    },
+    {
+     "label": "Income tax",
+     "note": "New regime: nil up to ₹12 lakh",
+     "amount": 0,
+     "icon": "shield",
+     "line": 4
+    },
+    {
+     "label": "Professional tax",
+     "note": "₹200 a month in Karnataka",
+     "amount": -200,
+     "icon": "coin",
+     "line": 4,
+     "delay": 1.3
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 4 tomorrow: 30 LPA"
+   },
+   "lines": [
+    [
+     0.93,
+     "Five thousand is variable pay, paid only on targets."
+    ],
+    [
+     0.93,
+     "Six thousand goes to P F, yours and the company's.",
+     0,
+     "Six thousand goes to PF, yours and the company's."
+    ],
+    [
+     0.93,
+     "Twelve hundred is gratuity, only if you stay five years."
+    ],
+    [
+     0.93,
+     "Part four tomorrow: thirty L P A. Follow.",
+     0,
+     "Part 4 tomorrow: 30 LPA. Follow."
+    ],
+    [
+     0.93,
+     "Income tax? Zero. Plus two hundred professional tax."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What's *your* CTC?",
+   "sub": "Comment it below",
+   "follow": "Tomorrow: what 30 LPA pays",
+   "follow_sub": "Follow for Part 4",
+   "lines": [
+    [
+     0.95,
+     "Your CTC? Comment it below."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Is it true? Salaried means no overtime",
+ "series": "IS IT TRUE?",
+ "series_color": "purple",
+ "currency": "$",
+ "room": "store",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "clock",
+   "gift": "50 HOURS THIS WEEK",
+   "scare": "Salaried = no overtime?",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "FALSE!",
+    "line": 1
+   },
+   "bars": {
+    "line_label": "40 hours",
+    "below": "1x",
+    "above": "1.5x",
+    "above_note": "Hours 41 and up",
+    "below_note": "First 40 hours",
+    "line": 2
+   },
+   "lines": [
+    [
+     0.95,
+     "Is it true? Salaried means no overtime?"
+    ],
+    [
+     0.95,
+     "False, in the US. Under $684 a week, most get overtime.",
+     0.2
+    ],
+    [
+     0.95,
+     "Every hour past forty pays one and a half times.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "breakdown",
+   "label": "Example: $640 salary, 50 hours",
+   "start": 640,
+   "jar_max": 880,
+   "end_label": "You're owed $880",
+   "rows": [
+    {
+     "label": "Your hourly rate",
+     "note": "$640 salary for 40 hours",
+     "amount": 0,
+     "hide_amount": true,
+     "icon": "tag",
+     "tag": "$16",
+     "tag_color": [
+      54,
+      110,
+      226
+     ]
+    },
+    {
+     "label": "10 extra hours",
+     "note": "1.5 x $16 = $24 an hour",
+     "amount": 240,
+     "icon": "tag",
+     "tag": "1.5x",
+     "tag_color": [
+      128,
+      92,
+      214
+     ],
+     "react": {
+      "eyes": "star",
+      "mouth": "grin",
+      "pose": "cheer",
+      "hop": true
+     }
+    },
+    {
+     "label": "Can't be waived",
+     "note": "Even if you agreed to it",
+     "amount": 0,
+     "hide_amount": true,
+     "icon": "shield"
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "Say it's six forty for forty hours. Sixteen an hour."
+    ],
+    [
+     0.93,
+     "Ten extra hours at twenty-four. Two forty more."
+    ],
+    [
+     0.93,
+     "No deal with your boss can waive it."
+    ],
+    [
+     0.93,
+     "You're owed eight eighty.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Do you work *unpaid* overtime?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Pay myths, busted fast",
+   "lines": [
+    [
+     0.95,
+     "Do you work unpaid overtime? Comment yes or no."
+    ],
+    [
+     0.95,
+     "Follow for more pay myths."
+    ]
+   ]
+  }
+ ]
+}

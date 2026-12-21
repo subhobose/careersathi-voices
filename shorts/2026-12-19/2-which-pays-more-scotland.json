@@ -1,0 +1,104 @@
+{
+ "title": "£45,000 in Scotland or England: which leaves more?",
+ "series": "WHICH PAYS MORE? No. 2",
+ "series_color": "green",
+ "room": "bus",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "SCOTLAND",
+    "col": "blue"
+   },
+   "right": {
+    "head": "ENGLAND",
+    "col": "red"
+   },
+   "rows": [
+    {
+     "left": "£45,000 a year",
+     "right": "£45,000 a year",
+     "mark": "none",
+     "line": 1
+    },
+    {
+     "left": "Take-home £2,960",
+     "right": "Take-home £2,993",
+     "mark": "right",
+     "line": 2
+    },
+    {
+     "left": "Avg rent £1,017",
+     "right": "Avg rent £1,476",
+     "mark": "left",
+     "line": 3
+    },
+    {
+     "left": "Left: £1,943",
+     "right": "Left: £1,517",
+     "mark": "left",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "SCOTLAND: +£426 A MONTH"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 3 Monday"
+   },
+   "lines": [
+    [
+     0.95,
+     "Same forty-five thousand: Scotland or England?",
+     0,
+     "£45,000: Scotland or England?"
+    ],
+    [
+     0.95,
+     "Scotland taxes more: thirty-three less a month.",
+     0.05,
+     "Scotland takes home £33 less."
+    ],
+    [
+     0.95,
+     "But rent: Scotland about a thousand, England nearly fifteen hundred.",
+     0.05
+    ],
+    [
+     0.95,
+     "Pause and guess.",
+     0.05
+    ],
+    [
+     0.95,
+     "Which pays more number three, Monday. Follow."
+    ],
+    [
+     0.95,
+     "After rent: Scotland nineteen forty-three. England fifteen seventeen.",
+     0.05
+    ],
+    [
+     0.95,
+     "Higher tax, and still four twenty-six more a month.",
+     0.05
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Where would *you* live?",
+   "sub": "Comment SCOTLAND or ENGLAND",
+   "follow": "Monday: Which pays more? No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Scotland or England? Comment one word."
+    ]
+   ]
+  }
+ ]
+}

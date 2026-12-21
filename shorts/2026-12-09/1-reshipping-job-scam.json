@@ -1,0 +1,102 @@
+{
+ "title": "Real or scam? A job that pays you to reship boxes",
+ "series": "REAL OR SCAM? #1",
+ "series_color": "brown",
+ "currency": "$",
+ "room": "porch",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "box",
+   "box": "YOUR HOME",
+   "box_stamp": "STOLEN",
+   "contact": "Parcel Hub Careers",
+   "status": "online",
+   "messages": [
+    "You're hired! Quality control manager, fully remote.",
+    "Boxes will arrive at your home.",
+    "Repack them and ship to the new labels.",
+    "Your first paycheck comes next month!"
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 2,
+     "label": "Just reship",
+     "line": 2
+    },
+    {
+     "msg": 1,
+     "label": "Stolen goods",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Pay later",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#2 tomorrow: fake chat interview"
+   },
+   "lines": [
+    [
+     1.0,
+     "Real or scam? A job to reship boxes."
+    ],
+    [
+     1.0,
+     "Scam. The US FTC says reshipping is never a real job.",
+     0.2,
+     "Scam. The FTC says reshipping is never a real job."
+    ],
+    [
+     1.0,
+     "You repack parcels and post them to new addresses.",
+     0.15
+    ],
+    [
+     1.0,
+     "They were bought with stolen cards. You're the drop.",
+     0.15
+    ],
+    [
+     1.0,
+     "And the paycheck? It never shows up.",
+     0.15
+    ],
+    [
+     1.0,
+     "Tomorrow, scam number two. Follow so you catch it.",
+     0.1
+    ],
+    [
+     1.0,
+     "Got this offer? Don't ship. Report it.",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Don't ship. Report it.",
+    "line": 6
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever been offered a *reship* job?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Real or scam #2",
+   "follow_sub": "Follow so you don't miss it",
+   "lines": [
+    [
+     1.0,
+     "Offered one? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

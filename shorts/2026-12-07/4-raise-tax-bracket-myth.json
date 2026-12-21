@@ -1,0 +1,53 @@
+{
+ "title": "Is it true? A raise can shrink your paycheck",
+ "series": "IS IT TRUE?",
+ "series_color": "green",
+ "currency": "$",
+ "room": "office",
+ "seeker_lanyard": true,
+ "slides": [
+  {
+   "kind": "myth",
+   "gift": "+$2,000 RAISE",
+   "scare": "Higher tax bracket!",
+   "scare_at": 1.1,
+   "verdict": {"text": "FALSE!", "line": 1},
+   "bars": {"line_label": "$50,400 line", "below": "12%", "above": "22%",
+            "above_note": "Only this part", "below_note": "Same as before", "line": 2},
+   "lines": [
+    [0.95, "Is it true? A raise can shrink your paycheck?"],
+    [0.95, "False. Only the dollars above the line pay more.", 0.2],
+    [0.95, "Everything below it is taxed just like before.", 0.1]
+   ]
+  },
+  {
+   "kind": "breakdown",
+   "label": "Your $2,000 raise",
+   "start": 2000,
+   "end_label": "You still keep $1,447",
+   "rows": [
+    {"label": "12% on $400", "note": "The part below the line", "amount": -48, "icon": "tag", "tag": "12%", "tag_color": [54, 110, 226]},
+    {"label": "22% on $1,600", "note": "Only the part above it", "amount": -352, "icon": "tag", "tag": "22%", "tag_color": [234, 56, 70],
+     "react": {"eyes": "shocked", "mouth": "open_o", "pose": "cheeks", "sweat": 0.6}},
+    {"label": "Payroll tax", "note": "Social Security + Medicare, 7.65%", "amount": -153, "icon": "coin"}
+   ],
+   "lines": [
+    [0.93, "The first four hundred? Twelve percent. Forty-eight dollars."],
+    [0.93, "The other sixteen hundred? Twenty-two percent. Three fifty-two."],
+    [0.93, "Payroll tax takes one fifty-three."],
+    [0.93, "You still keep fourteen forty-seven.", 0.1]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Did you *believe* this?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Money myths, busted fast",
+   "lines": [
+    [0.95, "Did you believe this one? Comment yes or no."],
+    [0.95, "Follow for more money myths."]
+   ]
+  }
+ ]
+}

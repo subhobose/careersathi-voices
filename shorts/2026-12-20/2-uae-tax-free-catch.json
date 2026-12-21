@@ -1,0 +1,127 @@
+{
+ "title": "AED 20,000 tax-free in Dubai: the catch",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 11",
+ "series_color": "gold",
+ "currency": "AED ",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "slide",
+   "company": "Palm Crescent Trading LLC",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Project Engineer"
+    ],
+    [
+     "Location",
+     "Dubai, UAE"
+    ]
+   ],
+   "ctc": "AED 20,000",
+   "ctc_label": "Monthly package",
+   "guess": "How much lands?",
+   "guess_at": 0.9,
+   "start": 20000,
+   "real": 20000,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     0.95,
+     "Twenty thousand dirhams a month in Dubai. How much lands?",
+     0,
+     "AED 20,000 a month. How much lands?"
+    ],
+    [
+     0.95,
+     "All of it. The UAE has no income tax on individuals.",
+     0,
+     "All of it. No income tax."
+    ],
+    [
+     0.95,
+     "But there's a catch nobody mentions.",
+     0,
+     "But there's a catch."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "All AED 20,000!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 20000,
+   "end_label": "Tax-free take-home",
+   "rows": [
+    {
+     "label": "Income tax",
+     "note": "UAE: none on individuals",
+     "amount": 0,
+     "icon": "shield"
+    },
+    {
+     "label": "Pension",
+     "note": "None for expats",
+     "amount": 0,
+     "icon": "piggy"
+    },
+    {
+     "label": "Gratuity instead",
+     "note": "21 days' basic pay a year",
+     "amount": 0,
+     "icon": "hourglass",
+     "line": 3,
+     "delay": 1.0,
+     "hide_amount": true
+    }
+   ],
+   "follow_banner": {
+    "line": 2,
+    "text": "Part 12 next: Germany"
+   },
+   "lines": [
+    [
+     0.93,
+     "Income tax: zero.",
+     0,
+     "Income tax: AED 0."
+    ],
+    [
+     0.93,
+     "The catch: as an expat, nothing goes into a pension.",
+     0,
+     "The catch: no pension."
+    ],
+    [
+     0.93,
+     "Part twelve next: Germany. Follow.",
+     0,
+     "Part 12 next: Germany."
+    ],
+    [
+     0.93,
+     "Your safety net is a gratuity: twenty-one days of basic pay a year, not allowances.",
+     0,
+     "Gratuity: 21 days' basic pay a year."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Tax-free, no pension: *worth it*?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: a German salary",
+   "follow_sub": "Follow for Part 12",
+   "lines": [
+    [
+     0.95,
+     "Tax-free but no pension. Worth it? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

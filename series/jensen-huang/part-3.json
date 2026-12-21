@@ -1,0 +1,139 @@
+{
+ "title": "The Nvidia hearings, Part 3: the chip worry",
+ "series": "THE NVIDIA HEARINGS · PART 3",
+ "series_color": "lime",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "question",
+     "line": 0,
+     "word": 0,
+     "text": "Why the chip worry?"
+    },
+    {
+     "type": "file",
+     "line": 1,
+     "word": 0,
+     "icon": "building",
+     "icon_color": [
+      200,
+      60,
+      70
+     ],
+     "tab": "THE RULE",
+     "name": "U.S. export rules",
+     "role": "Some of the most advanced AI chips can't be sold to China"
+    },
+    {
+     "type": "file",
+     "line": 2,
+     "word": 0,
+     "icon": "building",
+     "icon_color": [
+      90,
+      120,
+      200
+     ],
+     "tab": "THE QUESTION",
+     "name": "Megaspeed",
+     "role": "Lawmakers are examining whether chips reached China through middlemen",
+     "claim": "UNDER SCRUTINY",
+     "claim_line": 2,
+     "claim_word": 10,
+     "claim_source": "Per CNBC and WION reporting"
+    },
+    {
+     "type": "file",
+     "line": 3,
+     "word": 0,
+     "icon": "building",
+     "icon_color": [
+      70,
+      160,
+      90
+     ],
+     "tab": "NVIDIA'S MOVE",
+     "name": "No-sell list",
+     "role": "Nvidia says it added Megaspeed in June 2025",
+     "claim": "JUNE 2025",
+     "claim_line": 3,
+     "claim_word": 10,
+     "claim_source": "Per Huang's Senate testimony"
+    },
+    {
+     "type": "file",
+     "line": 4,
+     "word": 0,
+     "tab": "HIS TESTIMONY",
+     "name": "Jensen Huang",
+     "role": "Said he did not believe Megaspeed was diverting chips to China"
+    },
+    {
+     "type": "question",
+     "line": 6,
+     "word": 0,
+     "text": "So what lit the fuse?"
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "Why did these chips worry Washington?",
+     0.0
+    ],
+    [
+     0.93,
+     "U.S. rules bar selling some top A I chips to China.",
+     0.1,
+     "U.S. rules bar selling some top AI chips to China."
+    ],
+    [
+     0.93,
+     "Lawmakers are examining whether chips reached China through firms like Megaspeed.",
+     0.1
+    ],
+    [
+     0.93,
+     "Huang testified N-vidia put Megaspeed on a no-sell list in June twenty twenty-five.",
+     0.1,
+     "Huang testified Nvidia put Megaspeed on a no-sell list in June 2025."
+    ],
+    [
+     0.93,
+     "He said he did not believe Megaspeed was sending chips to China.",
+     0.1
+    ],
+    [
+     0.93,
+     "Megaspeed denies any wrongdoing.",
+     0.1
+    ],
+    [
+     0.93,
+     "So what lit the fuse?",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 3",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 4",
+   "follow_word": 2,
+   "next": "Next: the report that lit the fuse",
+   "lines": [
+    [
+     0.95,
+     "Part three. Follow for part four.",
+     0.0,
+     "Part 3. Follow for Part 4."
+    ]
+   ]
+  }
+ ]
+}

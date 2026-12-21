@@ -1,0 +1,91 @@
+{
+ "title": "Real or scam? The work-from-home 'like videos' job",
+ "series": "REAL OR SCAM?",
+ "series_color": "red",
+ "slides": [
+  {
+   "kind": "phone",
+   "contact": "+91 98XXX XX412",
+   "status": "online",
+   "messages": [
+    "Hi, I'm Riya from HR, Zentrova Media.",
+    "You're selected for a work-from-home job!",
+    "Just like YouTube videos and earn ₹5,000 a day.",
+    "Pay ₹1,999 registration fee to start."
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "No interview",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Too easy",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "A fee!",
+     "line": 4
+    }
+   ],
+   "lines": [
+    [
+     1.0,
+     "Real or scam? You've got three seconds."
+    ],
+    [
+     1.0,
+     "It's a scam. Here's how to tell.",
+     0.4
+    ],
+    [
+     1.0,
+     "No interview, but you're already selected.",
+     0.3
+    ],
+    [
+     1.0,
+     "Five thousand a day, just for liking videos.",
+     0.3
+    ],
+    [
+     1.0,
+     "And a fee to join. Real recruiters don't charge you.",
+     0.3
+    ],
+    [
+     1.0,
+     "Got one? Report it on one nine three zero.",
+     0.3
+    ]
+   ],
+   "outro": {
+    "text": "Report: call 1930",
+    "line": 5
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Got a message *like this*?",
+   "sub": "Comment YES or NO",
+   "follow": "Follow for more",
+   "follow_sub": "Spot job scams in seconds",
+   "lines": [
+    [
+     0.95,
+     "Ever got a message like this? Comment yes or no."
+    ],
+    [
+     0.95,
+     "Follow for more scam checks."
+    ]
+   ]
+  }
+ ]
+}

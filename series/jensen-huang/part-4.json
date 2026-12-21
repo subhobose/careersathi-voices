@@ -1,0 +1,123 @@
+{
+ "title": "The Nvidia hearings, Part 4: the report that lit the fuse",
+ "series": "THE NVIDIA HEARINGS · PART 4",
+ "series_color": "magenta",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "quote",
+     "line": 0,
+     "word": 0,
+     "quote_from_word": 0,
+     "header": "THE REPORT · OCT 29, 2026",
+     "size": 46,
+     "text": "U.S. officials had concluded that she was a Chinese intelligence asset.",
+     "source": "The New York Times, citing unnamed sources",
+     "type_line": 1
+    },
+    {
+     "type": "file",
+     "line": 2,
+     "word": 0,
+     "tab": "SO FAR",
+     "icon": "building",
+     "icon_color": [
+      200,
+      60,
+      70
+     ],
+     "name": "No charges",
+     "role": "It's unclear what she passed on, if anything",
+     "claim": "UNPROVEN",
+     "claim_line": 2,
+     "claim_word": 4,
+     "claim_source": "Per the NYT and TweakTown"
+    },
+    {
+     "type": "quote",
+     "line": 3,
+     "word": 0,
+     "quote_from_word": 2,
+     "header": "NVIDIA SAYS",
+     "size": 48,
+     "text": "Jensen's interactions with Ms. Huang are not unusual or unexpected.",
+     "source": "Nvidia spokesman, to The New York Times"
+    },
+    {
+     "type": "file",
+     "line": 4,
+     "word": 0,
+     "icon": "building",
+     "icon_color": [
+      70,
+      160,
+      90
+     ],
+     "tab": "THE REPLIES",
+     "name": "China's embassy",
+     "role": "Called the report groundless smears. Alice Huang did not respond."
+    },
+    {
+     "type": "question",
+     "line": 5,
+     "word": 0,
+     "text": "What did he tell the Senate?"
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "October twenty-ninth: a New York Times report.",
+     0.0,
+     "Oct 29: a New York Times report."
+    ],
+    [
+     0.93,
+     "U.S. officials had concluded that she was a Chinese intelligence asset.",
+     0.1
+    ],
+    [
+     0.93,
+     "No one has been charged. What she passed on, if anything, is unclear.",
+     0.1
+    ],
+    [
+     0.93,
+     "N-vidia's spokesman: Jensen's interactions with Ms. Hwang are not unusual or unexpected.",
+     0.1,
+     "Nvidia's spokesman: “Jensen's interactions with Ms. Huang are not unusual or unexpected.”"
+    ],
+    [
+     0.93,
+     "China's embassy called it smears.",
+     0.1
+    ],
+    [
+     0.93,
+     "So what did he later tell the Senate?",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 4",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 5",
+   "follow_word": 2,
+   "next": "Next: what he told the Senate",
+   "lines": [
+    [
+     0.95,
+     "Part four. Follow for part five.",
+     0.0,
+     "Part 4. Follow for Part 5."
+    ]
+   ]
+  }
+ ]
+}

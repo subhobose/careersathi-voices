@@ -1,0 +1,131 @@
+{
+ "title": "What 50 LPA really pays each month",
+ "series": "WHAT YOUR CTC REALLY PAYS: PART 5",
+ "series_color": "purple",
+ "currency": "₹",
+ "room": "evening",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "spin",
+   "company": "Your Company Pvt Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Engineering Manager"
+    ],
+    [
+     "Location",
+     "Bengaluru"
+    ]
+   ],
+   "ctc": "₹50,00,000",
+   "guess": "₹4,16,667 a month?",
+   "guess_at": 0.9,
+   "start": 416667,
+   "real": 234056,
+   "answer_line": 1,
+   "lines": [
+    [
+     0.92,
+     "Fifty L P A is not four lakh sixteen thousand a month.",
+     0,
+     "50 LPA is not ₹4.17 lakh a month."
+    ],
+    [
+     0.95,
+     "You take home about two lakh thirty-four thousand.",
+     0,
+     "You take home about ₹2,34,100."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "₹4.17 lakh a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 416667,
+   "end_label": "Your real in-hand",
+   "rows": [
+    {
+     "label": "Variable pay",
+     "note": "10%, paid only if targets are met",
+     "amount": -41667,
+     "icon": "target"
+    },
+    {
+     "label": "PF, both sides",
+     "note": "12% of basic: yours + company's",
+     "amount": -50000,
+     "icon": "piggy"
+    },
+    {
+     "label": "Income tax",
+     "note": "New regime: 30% above ₹24 lakh",
+     "amount": -80724,
+     "icon": "shield"
+    },
+    {
+     "label": "Gratuity",
+     "note": "Only if you stay 5 years",
+     "amount": -10021,
+     "icon": "hourglass",
+     "line": 4
+    },
+    {
+     "label": "Professional tax",
+     "note": "₹200 a month in Karnataka",
+     "amount": -200,
+     "icon": "coin",
+     "line": 4,
+     "delay": 1.3
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "Part 6 tomorrow: 15 LPA"
+   },
+   "lines": [
+    [
+     0.93,
+     "About forty-two thousand is variable pay, paid only on targets."
+    ],
+    [
+     0.93,
+     "Fifty thousand goes to P F, yours and the company's.",
+     0,
+     "Fifty thousand goes to PF, yours and the company's."
+    ],
+    [
+     0.93,
+     "Income tax takes about eighty thousand a month."
+    ],
+    [
+     0.93,
+     "Part six tomorrow: fifteen L P A. Follow.",
+     0,
+     "Part 6 tomorrow: 15 LPA. Follow."
+    ],
+    [
+     0.93,
+     "Gratuity needs five years. Plus two hundred professional tax."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What's *your* CTC?",
+   "sub": "Comment it below",
+   "follow": "Tomorrow: what 15 LPA pays",
+   "follow_sub": "Follow for Part 6",
+   "lines": [
+    [
+     0.95,
+     "Your CTC? Comment it below."
+    ]
+   ]
+  }
+ ]
+}

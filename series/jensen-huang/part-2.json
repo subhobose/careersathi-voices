@@ -1,0 +1,142 @@
+{
+ "title": "The Nvidia hearings, Part 2: who's who",
+ "series": "THE NVIDIA HEARINGS · PART 2",
+ "series_color": "yellow",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "gavel",
+     "line": 0,
+     "word": 0,
+     "hit_word": 1,
+     "title": "WHO'S WHO",
+     "sub": "The Nvidia hearings · Part 2",
+     "sticker": "3 NAMES"
+    },
+    {
+     "type": "file",
+     "line": 0,
+     "word": 3,
+     "icon": "building",
+     "icon_color": [
+      70,
+      160,
+      90
+     ],
+     "tab": "THE COMPANY",
+     "name": "Nvidia",
+     "role": "U.S. maker of AI chips. Jensen Huang is its CEO."
+    },
+    {
+     "type": "file",
+     "line": 1,
+     "word": 1,
+     "icon": "building",
+     "icon_color": [
+      90,
+      120,
+      200
+     ],
+     "tab": "THE BUYER",
+     "name": "Megaspeed",
+     "role": "Data centre company based in Singapore",
+     "claim": "NEARLY $5BN IN NVIDIA CHIPS",
+     "claim_line": 2,
+     "claim_word": 5,
+     "claim_source": "NYT reporting, via CBS News"
+    },
+    {
+     "type": "file",
+     "line": 3,
+     "word": 1,
+     "tab": "WHO IS SHE?",
+     "name": "Alice Huang",
+     "role": "Former Megaspeed executive. Not related to Jensen Huang.",
+     "claim": "LEFT IN AUGUST 2025",
+     "claim_line": 4,
+     "claim_word": 3,
+     "claim_source": "Per Megaspeed"
+    },
+    {
+     "type": "quote",
+     "line": 5,
+     "word": 0,
+     "quote_from_word": 4,
+     "header": "MEGASPEED SAYS",
+     "text": "Not supported by verifiable evidence.",
+     "source": "Megaspeed statement, Nov 2026"
+    },
+    {
+     "type": "question",
+     "line": 6,
+     "word": 0,
+     "text": "Why the chip worry?"
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "Who's who? First, N-vidia, the A I chip maker.",
+     0.0,
+     "Who's who? First, Nvidia, the AI chip maker."
+    ],
+    [
+     0.93,
+     "Then Megaspeed, a Singapore data centre firm.",
+     0.1,
+     "Then Megaspeed, a Singapore data centre firm."
+    ],
+    [
+     0.93,
+     "The New York Times reports nearly five billion dollars in N-vidia chips.",
+     0.1,
+     "The New York Times reports nearly $5 billion in Nvidia chips."
+    ],
+    [
+     0.93,
+     "And Alice Hwang, no relation, an ex-Megaspeed executive.",
+     0.1,
+     "And Alice Huang, no relation, an ex-Megaspeed executive."
+    ],
+    [
+     0.93,
+     "Megaspeed says she left in August twenty twenty-five.",
+     0.1,
+     "Megaspeed says she left in August 2025."
+    ],
+    [
+     0.93,
+     "Megaspeed calls the reports not supported by verifiable evidence.",
+     0.1,
+     "Megaspeed calls the reports “not supported by verifiable evidence.”"
+    ],
+    [
+     0.93,
+     "So why did these chips worry Washington?",
+     0.1,
+     "So why did these chips worry Washington?"
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 2",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 3",
+   "follow_word": 2,
+   "next": "Next: the chip worry",
+   "lines": [
+    [
+     0.93,
+     "Part two. Follow for part three.",
+     0.0,
+     "Part 2. Follow for Part 3."
+    ]
+   ]
+  }
+ ]
+}

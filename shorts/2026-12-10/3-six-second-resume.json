@@ -1,0 +1,90 @@
+{
+ "title": "Is it true? Recruiters read your resume for 6 seconds",
+ "series": "IS IT TRUE? #2",
+ "series_color": "cyan",
+ "room": "library",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "resume",
+   "memo_head": "YOUR RESUME",
+   "gift": "6 SECONDS?",
+   "scare": "That's it?!",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "TRUE-ISH",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "First skim: 6 to 7 s",
+     "line": 2
+    },
+    {
+     "text": "Simple layouts did best",
+     "line": 3
+    },
+    {
+     "text": "Use clear headings",
+     "line": 6
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#3 tomorrow: switch jobs, lose your PF?"
+   },
+   "lines": [
+    [
+     0.95,
+     "Is it true? Recruiters skim resumes in six seconds?",
+     0,
+     "Is it true? Recruiters skim resumes in 6 seconds?"
+    ],
+    [
+     0.95,
+     "Mostly true, for the first skim.",
+     0.15
+    ],
+    [
+     0.95,
+     "A Ladders eye-tracking study found about six seconds, later seven.",
+     0,
+     "A Ladders eye-tracking study found about 6 seconds, later 7."
+    ],
+    [
+     0.95,
+     "Resumes with simple layouts and clear sections did best."
+    ],
+    [
+     0.95,
+     "It's one job site's small study, and only the first pass.",
+     0.1
+    ],
+    [
+     0.95,
+     "Tomorrow: switch jobs, lose your P F? Follow.",
+     0,
+     "Tomorrow: switch jobs, lose your PF? Follow."
+    ],
+    [
+     0.95,
+     "So keep it simple, with clear headings.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Is *your* resume one page?",
+   "sub": "Comment 1 or 2",
+   "follow": "Tomorrow: switch jobs, lose PF?",
+   "follow_sub": "Follow for Is it true? #3",
+   "lines": [
+    [
+     0.95,
+     "One page or two? Comment."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,3 +1,34 @@
 - 2026-12-02: OpenAI retiring GPT-5 and o3 models in its API on Dec 11 (dev alert)
 - 2026-12-02: OpenAI vs ANI in the Delhi High Court, Indian copyright and AI trained abroad (India x AI explainer)
 - 2026-12-02: Anthropic delays its next Claude model to January for safety (AI news in 30 seconds)
+- 2026-12-07: Real or scam? ₹5,000-a-day like-videos WFH job (cartoon)
+- 2026-12-07: What 12 LPA really pays, ₹75,395 in hand (cartoon)
+- 2026-12-07: Real or scam? Fake offer letter with a ₹2,500 document verification fee (cartoon)
+- 2026-12-07 extra: Is it true? A raise can shrink your paycheck (US tax brackets are marginal; IRS 2026), first dollar video
+- 2026-12-08: Real or scam? A job mails you a $2,950 check, then you pay its "vendor" (fake-check job scam, FTC), cartoon [REPLACED: repeat of earlier fee-scam Shorts; never posted]
+- 2026-12-08: Is it true? Salaried means no overtime (US: under $684 a week, 1.5x past 40 hours; DOL), cartoon
+- 2026-12-08: Is it true? Talking about pay can get you fired (US NLRB, UK Equality Act s.77, Australia Fair Work), cartoon
+- 2026-12-08: Nvidia hearings Part 2, who's who (series, per content/series/jensen-huang/outline.md)
+- 2026-12-08 replacement: Is it true? You legally owe two weeks' notice (US: no law requires it, contracts can; UK: one week minimum after a month; Nolo, GOV.UK, Acas), cartoon
+- 2026-12-09: Real or scam? #1 A job pays you to reship boxes (reshipping scam, FTC/USPIS), cartoon
+- 2026-12-09: Is it true? #1 Your old boss can't give you a bad reference (US: no federal law, defamation for lies; UK fair and accurate), cartoon
+- 2026-12-09: What your CTC really pays, Part 2: 20 LPA, about ₹1,12,672 in hand (India), cartoon
+- 2026-12-09: Nvidia hearings Part 3, the chip worry (series)
+- 2026-12-10: Real or scam? #2 A job interview held all on WhatsApp that asks for ID and bank details (identity theft; FTC, ITRC), cartoon
+- 2026-12-10: What your CTC really pays, Part 3: 6 LPA, about ₹37,597 in hand, tax nil (India), cartoon
+- 2026-12-10: Is it true? #2 Recruiters skim your resume in 6 seconds (mostly true for the first skim; Ladders 2012 and 2018), cartoon
+- 2026-12-10: Nvidia hearings Part 4, the report that lit the fuse (series)
+- 2026-12-16 Real vs Fake No. 3: year-end bonus email phishing (bonus form attachment, QR code, fake work login)
+- 2026-12-16 Who keeps more? No. 1: % of pay kept, £50,000 England vs $80,000 Texas vs ₹28 lakh India, UAE no income tax
+- 2026-12-16 Myth speed round No. 2: is Christmas a paid day off (US FLSA, UK bank holidays, India central list)
+- 2026-12-16 Real or Scam? No. 7: dream job abroad with a visa fee and tourist-visa travel
+- 2026-12-17 What your salary really pays Part 8: 25 LPA, about ₹1,35,300 in hand, tax 3.4x of 15 LPA (India)
+- 2026-12-17 This or That? No. 1: a $3,000 bonus or a $3,000 raise (global)
+- 2026-12-17 Who keeps more? No. 2: $100,000 Alberta, Canada (74.5%) vs Australia (77.5%)
+- 2026-12-18 How many days? No. 1: days of minimum-wage work for an iPhone 17 256GB in US, Germany, UK, Australia
+- 2026-12-18 What your salary really pays Part 9: US registered nurse $97,550 in Florida, about $6,455 a month (79%)
+- 2026-12-18 Which pays more? No. 1: £55,000 London vs £38,000 North East, take-home minus average rent
+- 2026-12-19 What your salary really pays Part 10: UK £110,000, the £100K personal allowance taper, about £6,030 a month; £100K to £110K keeps £3,800
+- 2026-12-19 Which pays more? No. 2: same £45,000, Scotland (higher tax, rent £1,017) vs England (rent £1,476), Scotland +£426 a month
+- 2026-12-20 How many days? No. 2: Nintendo Switch 2 at minimum wage, US 8.6 / Japan 6.4 / France 5.1 / Canada 4.7 days
+- 2026-12-20 What your salary really pays Part 11: UAE AED 20,000 a month tax-free, the catch is no expat pension, gratuity 21 days' basic a year

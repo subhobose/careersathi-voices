@@ -1,0 +1,101 @@
+{
+ "title": "Real or scam? A job offer you open with a login",
+ "series": "REAL OR SCAM? #3",
+ "series_color": "green",
+ "currency": "$",
+ "room": "metro",
+ "slides": [
+  {
+   "kind": "phone",
+   "opener": "login",
+   "login_label": "VIEW YOUR OFFER",
+   "login_stamp": "FAKE PAGE",
+   "contact": "Talent Team (Recruiter)",
+   "status": "online",
+   "messages": [
+    "Hi! We saw your profile. Great role for you.",
+    "No need to apply. Your offer is ready:",
+    "view-your-offer.link",
+    "Sign in with your email password. Link expires in 1 hour!"
+   ],
+   "verdict": {
+    "text": "SCAM",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "You never applied",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Not their site",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Wants your password",
+     "line": 4
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#4 tomorrow: the install-this-app interview"
+   },
+   "lines": [
+    [
+     1.0,
+     "Real or scam? A job offer behind a link."
+    ],
+    [
+     1.0,
+     "Scam. That sign-in page is fake. It steals your password.",
+     0.2
+    ],
+    [
+     1.0,
+     "You never applied. They found you.",
+     0.15
+    ],
+    [
+     1.0,
+     "The link isn't the company's own website.",
+     0.15
+    ],
+    [
+     1.0,
+     "Then it wants your email password, fast.",
+     0.15
+    ],
+    [
+     1.0,
+     "Tomorrow, scam number four. Follow so you catch it.",
+     0.1
+    ],
+    [
+     1.0,
+     "Go to the company's site yourself. Typed it in? Change your password.",
+     0.1
+    ]
+   ],
+   "outro": {
+    "text": "Change your password.",
+    "line": 6
+   }
+  },
+  {
+   "kind": "cta",
+   "question": "Ever got a *job link* you didn't ask for?",
+   "sub": "Comment YES or NO",
+   "follow": "Tomorrow: Real or scam #4",
+   "follow_sub": "Follow so you don't miss it",
+   "lines": [
+    [
+     1.0,
+     "Got one? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

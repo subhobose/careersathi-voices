@@ -1,0 +1,134 @@
+{
+ "title": "The Nvidia hearings, Part 5: what he told the Senate",
+ "series": "THE NVIDIA HEARINGS · PART 5",
+ "series_color": "indigo",
+ "slides": [
+  {
+   "kind": "hearing",
+   "note": "Based on public testimony and reporting",
+   "cards": [
+    {
+     "type": "file",
+     "line": 0,
+     "word": 0,
+     "tab": "UNDER OATH",
+     "icon": "building",
+     "icon_color": [
+      54,
+      110,
+      226
+     ],
+     "name": "Senate Banking Committee",
+     "role": "Dec 3, 2026: Jensen Huang testifies"
+    },
+    {
+     "type": "file",
+     "line": 1,
+     "word": 0,
+     "tab": "NOT REPORTED",
+     "icon": "building",
+     "icon_color": [
+      200,
+      60,
+      70
+     ],
+     "name": "U.S. government",
+     "role": "He said he never reported the relationship"
+    },
+    {
+     "type": "quote",
+     "line": 2,
+     "word": 0,
+     "quote_from_word": 2,
+     "header": "HUANG, UNDER OATH",
+     "size": 44,
+     "text": "My understanding is that I did not have to disclose Alice in the form.",
+     "source": "Reuters; his lawyers' advice, per NPR"
+    },
+    {
+     "type": "quote",
+     "line": 3,
+     "word": 0,
+     "quote_from_word": 5,
+     "header": "A RED FLAG?",
+     "size": 52,
+     "text": "It did not raise a red flag.",
+     "source": "Huang, per Defense One and SF Standard",
+     "type_line": 1
+    },
+    {
+     "type": "file",
+     "line": 4,
+     "word": 0,
+     "tab": "THE ROOM",
+     "icon": "building",
+     "icon_color": [
+      70,
+      160,
+      90
+     ],
+     "name": "Both parties",
+     "role": "Senators from both parties pushed back"
+    },
+    {
+     "type": "question",
+     "line": 5,
+     "word": 0,
+     "text": "But how had he lost the job?"
+    }
+   ],
+   "lines": [
+    [
+     0.93,
+     "December third. Under oath, before the Senate.",
+     0.0,
+     "Dec 3: under oath, before the Senate."
+    ],
+    [
+     0.93,
+     "He said he never reported the relationship to the U.S. government.",
+     0.1
+    ],
+    [
+     0.93,
+     "He said: my understanding is that I did not have to disclose Alice in the form.",
+     0.1,
+     "“My understanding is that I did not have to disclose Alice in the form.”"
+    ],
+    [
+     0.93,
+     "Was it a red flag? It did not raise a red flag.",
+     0.1,
+     "Was it a red flag? “It did not raise a red flag.”"
+    ],
+    [
+     0.93,
+     "Senators from both parties pushed back.",
+     0.1
+    ],
+    [
+     0.93,
+     "But how had he lost the job weeks before?",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "series_end",
+   "note": "Based on public testimony and reporting",
+   "part": "PART 5",
+   "series_name": "The Nvidia hearings",
+   "follow": "Follow for Part 6",
+   "follow_word": 2,
+   "next": "Next: the day he stepped down",
+   "lines": [
+    [
+     0.95,
+     "Part five. Follow for part six.",
+     0.0,
+     "Part 5. Follow for Part 6."
+    ]
+   ]
+  }
+ ]
+}
