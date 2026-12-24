@@ -5,7 +5,7 @@ Instagram slots (UTC, set 2026-12-23): 06:30 Dec 24, 14:00 Dec 24, 18:30 Dec 24,
 ## 1. 06:30 UTC (12 PM India, 5:30 PM Sydney), Nobody tells you #3 (Australia): right to disconnect
 Question group: rights at work. Question: "Do I have to answer my boss after hours?"
 **Instagram caption:**
-Right to disconnect Australia: your boss texts at 9 PM. Do you have to answer? Nobody tells you #3. #4 next, follow for it.
+Right to disconnect Australia: your boss texts at 9 PM. Do you have to answer? Nobody tells you No. 3. No. 4 next, follow for it.
 No. Since 26 Aug 2024 (large employers) and 26 Aug 2025 (small businesses, under 15 staff), Australian employees can refuse to monitor, read or reply to contact outside working hours, unless refusing is unreasonable. Your boss can still message you: the right is to not answer (Fair Work Ombudsman; Fair Work Commission).
 Do you reply to your boss after hours?
 Send this to a friend whose boss texts at night.
@@ -66,3 +66,11 @@ Comment PAY or TIME.
 **YouTube title:** C$65K or C$62K with 4 weeks off?
 **YouTube description:** Federal and Ontario minimum is 2 weeks off; per day worked, C$260 vs about C$258 (Government of Canada, Ontario.ca).
 #shorts #joboffer #vacation #canada #worklifebalance #salary #careeradvice #jobsearch #ontario
+
+## Buffer drafts (created 2026-12-24 04:44 UTC, all drafts, nothing scheduled)
+- 1 Instagram, Nobody tells you No. 3 (AU): 6b2ca31aa67e7d5caa6e96cb, 2026-12-24T06:30Z
+- 2 Instagram, Office chat No. 2 (India): 6b2ca3302880381f19344ccb, 2026-12-24T14:00Z
+- 3 Instagram, Part 12 Germany: 6b2ca330a67e7d5caa6e9993, 2026-12-24T18:30Z
+- 4 Instagram, Doing it wrong No. 2 (US): 6b2ca33119ced2050a915584, 2026-12-25T00:00Z
+- 5 Instagram, This or That No. 3 (Canada): 6b2ca331f3f624c49fba4331, 2026-12-25T02:30Z
+- YouTube, yesterday's 2 best Instagram Reels: This or That No. 2 (AU, 1,528 views) 6b2ca33db187c1e57c9acb3d, 2026-12-25T07:30Z; Office chat No. 1 (India, 143 views) 6b2ca33ea67e7d5caa6e9db4, 2026-12-25T15:30Z (3 per rolling 24 h, 8 h apart, with the Dec 24 13:30Z nurse draft and Dec 26 14:30Z draft).
