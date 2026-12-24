@@ -1,0 +1,132 @@
+{
+ "title": "€60,000 in Germany: what lands each month",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 12",
+ "series_color": "indigo",
+ "currency": "€",
+ "room": "lobby",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Rheinwerk Logistik GmbH",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Data Analyst"
+    ],
+    [
+     "Location",
+     "Germany"
+    ]
+   ],
+   "ctc": "€60,000",
+   "ctc_label": "Annual salary",
+   "guess": "€5,000 a month?",
+   "guess_at": 0.9,
+   "start": 5000,
+   "real": 3129,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     1.0,
+     "Sixty thousand euros in Germany. Five thousand a month?",
+     0,
+     "€60,000. €5,000 a month?"
+    ],
+    [
+     1.0,
+     "No. About three thousand one hundred twenty-nine lands.",
+     0,
+     "No. About €3,129 lands."
+    ],
+    [
+     1.0,
+     "Germany takes tax and four social insurances first.",
+     0,
+     "Tax + 4 social insurances first."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "€5,000 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 5000,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Income tax",
+     "note": "2026 rates, single",
+     "amount": -783,
+     "icon": "shield"
+    },
+    {
+     "label": "Pension",
+     "note": "9.3% of pay",
+     "amount": -465,
+     "icon": "piggy"
+    },
+    {
+     "label": "Health + care",
+     "note": "8.75% + 2.4%, no kids",
+     "amount": -558,
+     "icon": "target"
+    },
+    {
+     "label": "Unemployment",
+     "note": "1.3% of pay",
+     "amount": -65,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 2,
+    "text": "Part 13 next: Canada"
+   },
+   "lines": [
+    [
+     1.0,
+     "Income tax: seven eighty-three a month.",
+     0,
+     "€783 a month: income tax."
+    ],
+    [
+     1.0,
+     "Pension four sixty-five. Health and care five fifty-eight.",
+     0,
+     "€465 pension. €558 health + care."
+    ],
+    [
+     1.0,
+     "Part thirteen next: Canada. Follow.",
+     0,
+     "Part 13 next: Canada."
+    ],
+    [
+     1.0,
+     "Unemployment sixty-five. Nearly nineteen hundred gone.",
+     0,
+     "€65 more. €1,871 gone."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Keep 63%: *fair*?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: a Canadian salary",
+   "follow_sub": "Follow for Part 13",
+   "lines": [
+    [
+     1.0,
+     "You keep about sixty-three percent. Fair? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

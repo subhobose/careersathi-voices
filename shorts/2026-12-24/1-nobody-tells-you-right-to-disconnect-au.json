@@ -1,0 +1,91 @@
+{
+ "title": "Boss texts at 9 PM? 3 things nobody tells you (Australia)",
+ "series": "NOBODY TELLS YOU #3",
+ "series_color": "navy",
+ "room": "kitchen",
+ "slides": [
+  {
+   "kind": "speedround",
+   "head": "BOSS TEXTS 9 PM? (AU)",
+   "timer": false,
+   "num_col": "navy",
+   "items": [
+    {
+     "text": "You can ignore it after hours",
+     "verdict": true,
+     "tag": "YOUR RIGHT",
+     "line": 1,
+     "stamp": 1
+    },
+    {
+     "text": "Small businesses too, since Aug 2025",
+     "verdict": true,
+     "tag": "THE RULE",
+     "line": 2,
+     "stamp": 2
+    },
+    {
+     "text": "Boss can still message you",
+     "verdict": true,
+     "tag": "THE CATCH",
+     "line": 3,
+     "stamp": 3
+    }
+   ],
+   "follow_banner": {
+    "line": 5,
+    "text": "#4 next"
+   },
+   "lines": [
+    [
+     0.95,
+     "Boss texts at nine p.m.? In Australia, ignore it.",
+     0,
+     "Boss texts at 9 PM? In Australia, ignore it."
+    ],
+    [
+     0.95,
+     "One: you can refuse to read or reply outside work hours.",
+     0.1,
+     "Refuse to read or reply after hours."
+    ],
+    [
+     0.95,
+     "Two: since August twenty twenty-five, that covers small businesses too.",
+     0.1,
+     "Since Aug 2025: small businesses too."
+    ],
+    [
+     0.95,
+     "Three: your boss can still message you. You just don't have to answer.",
+     0.1,
+     "They can message. You needn't answer."
+    ],
+    [
+     0.95,
+     "Unless refusing would be unreasonable. Source: Fair Work.",
+     0.1,
+     "Unless refusing is unreasonable."
+    ],
+    [
+     0.95,
+     "Number four next. Follow.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Do *you* reply after hours?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Nobody tells you #4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Do you reply to your boss after nine? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

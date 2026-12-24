@@ -1,0 +1,106 @@
+{
+ "title": "1-year contract? You may be owed gratuity (India)",
+ "series": "OFFICE CHAT No. 2",
+ "series_color": "pink",
+ "currency": "₹",
+ "room": "metro",
+ "slides": [
+  {
+   "kind": "phone",
+   "contact": "Team chat",
+   "status": "5 online",
+   "messages": [
+    "My 1-year contract ends Friday. No gratuity, right?",
+    "Wrong. Since Nov 2025, fixed-term staff get it after 1 year.",
+    "15 days' wages per year. ₹40,000 basic = about ₹23,077.",
+    "Ask HR to add it to your final settlement, in writing."
+   ],
+   "verdict": {
+    "text": "ASK",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "1 year now",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "₹23,077",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "In writing",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 3 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.05,
+     "One-year contract ending? You may be owed gratuity.",
+     0,
+     "1-year contract? You may be owed gratuity."
+    ],
+    [
+     1.05,
+     "Since November twenty twenty-five: after one year, not five.",
+     0.1,
+     "Fixed-term: after 1 year, not 5."
+    ],
+    [
+     1.05,
+     "Fifteen days of wages per year worked.",
+     0.1,
+     "15 days' wages a year."
+    ],
+    [
+     1.05,
+     "Forty thousand basic? About twenty-three thousand rupees.",
+     0.1,
+     "₹40,000 basic: about ₹23,077."
+    ],
+    [
+     1.05,
+     "Office chat three next. Follow.",
+     0.05
+    ],
+    [
+     1.05,
+     "Ask HR for it in your final settlement, in writing.",
+     0.1,
+     "Ask HR, in writing."
+    ],
+    [
+     1.05,
+     "Is your contract just one year? Check.",
+     0.05
+    ]
+   ],
+   "outro": {
+    "text": "Ask in writing.",
+    "line": 6
+   },
+   "no_villain": true
+  },
+  {
+   "kind": "cta",
+   "question": "Did *your* HR mention gratuity?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Office chat No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.05,
+     "Did your HR mention gratuity? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

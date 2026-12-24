@@ -41,3 +41,8 @@
 - 2026-12-21b Office chat No. 1: new hire paid ₹4 LPA more, how to ask for a raise (India)
 - 2026-12-21b Nobody tells you #2: UK off sick, SSP £123.25, fit note after 7 days, 28 weeks
 - 2026-12-21b You're doing it wrong No. 1: resume, Canada (WorkBC)
+- 2026-12-24 Nobody tells you #3: Australia's right to disconnect (refuse after-hours contact; small businesses since 26 Aug 2025; boss can still message)
+- 2026-12-24 Office chat No. 2: India, fixed-term staff get gratuity after 1 year under the labour codes (21 Nov 2025), ₹40,000 example
+- 2026-12-24 What your salary really pays Part 12: Germany €60,000, about €3,129 a month (2026, single, no kids, no church tax)
+- 2026-12-24 You're doing it wrong No. 2: US, read the posted pay range before naming a number (NY 4+, CA 15+ and on request)
+- 2026-12-24 This or That? No. 3: Canada, C$65,000 + 2 weeks off or C$62,000 + 4 weeks (per day worked C$260 vs C$258)

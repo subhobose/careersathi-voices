@@ -1,0 +1,104 @@
+{
+ "title": "C$65K or C$62K with 4 weeks off?",
+ "series": "THIS OR THAT? No. 3",
+ "series_color": "cyan",
+ "currency": "C$",
+ "room": "porch",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "MORE PAY",
+    "col": "orange"
+   },
+   "right": {
+    "head": "MORE TIME OFF",
+    "col": "teal"
+   },
+   "rows": [
+    {
+     "left": "C$65,000 a year",
+     "right": "C$62,000 a year",
+     "mark": "left",
+     "line": 1
+    },
+    {
+     "left": "2 weeks off",
+     "right": "4 weeks off",
+     "mark": "right",
+     "line": 2
+    },
+    {
+     "left": "Per day worked: C$260",
+     "right": "Per day worked: C$258",
+     "mark": "left",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "C$3,000 OR 2 WEEKS?"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 4 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Sixty-five K, or sixty-two K and four weeks off?",
+     0,
+     "C$65K or C$62K + 4 weeks off?"
+    ],
+    [
+     1.0,
+     "Option A pays three thousand dollars more a year.",
+     0.05,
+     "A pays C$3,000 more."
+    ],
+    [
+     1.0,
+     "Under federal and Ontario rules, the minimum is two weeks off.",
+     0.05,
+     "Ontario + federal minimum: 2 weeks."
+    ],
+    [
+     1.0,
+     "So option B gives you two extra weeks.",
+     0.05,
+     "B: 2 extra weeks off."
+    ],
+    [
+     1.0,
+     "Number four next. Follow."
+    ],
+    [
+     1.0,
+     "Per day actually worked, it's two sixty versus two fifty-eight.",
+     0.05,
+     "Per day: C$260 vs C$258."
+    ],
+    [
+     1.0,
+     "So: three thousand dollars, or two weeks of your life?",
+     0.05,
+     "C$3,000 or 2 weeks?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which would *you* take?",
+   "sub": "Comment PAY or TIME",
+   "follow": "Next: This or that No. 4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Pay or time? Comment one word."
+    ]
+   ]
+  }
+ ]
+}

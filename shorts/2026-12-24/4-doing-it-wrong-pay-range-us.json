@@ -1,0 +1,88 @@
+{
+ "title": "Naming your salary first? You're doing it wrong (US)",
+ "series": "YOU'RE DOING IT WRONG No. 2",
+ "series_color": "coral",
+ "currency": "$",
+ "room": "bus",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "call",
+   "gift": "YOUR NUMBER? (US)",
+   "scare": "Uh, $60K?",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "WRONG",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "Read the posted pay range",
+     "line": 2
+    },
+    {
+     "text": "NY + CA: ads must show it",
+     "line": 3
+    },
+    {
+     "text": "No range? Ask for it",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 3 next"
+   },
+   "lines": [
+    [
+     0.95,
+     "Naming your salary first? You're doing it wrong.",
+     0,
+     "Naming your number first? Wrong."
+    ],
+    [
+     0.95,
+     "In New York and California, job ads must show the pay range.",
+     0.15,
+     "NY + CA ads must show pay."
+    ],
+    [
+     0.95,
+     "New York, if they have four or more staff. California, fifteen or more.",
+     0.1,
+     "NY: 4+ staff. CA: 15+."
+    ],
+    [
+     0.95,
+     "So read the range before you say a number.",
+     0.1,
+     "Read the range first."
+    ],
+    [
+     0.95,
+     "Doing it wrong, number three next. Follow.",
+     0.1
+    ],
+    [
+     0.95,
+     "No range listed? Ask. In California, they must tell you. Sources: state labor departments.",
+     0.1,
+     "No range? Ask for it."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Do you name *your* number first?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Doing it wrong No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Do you say your salary first? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}
