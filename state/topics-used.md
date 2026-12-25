@@ -46,3 +46,8 @@
 - 2026-12-24 What your salary really pays Part 12: Germany €60,000, about €3,129 a month (2026, single, no kids, no church tax)
 - 2026-12-24 You're doing it wrong No. 2: US, read the posted pay range before naming a number (NY 4+, CA 15+ and on request)
 - 2026-12-24 This or That? No. 3: Canada, C$65,000 + 2 weeks off or C$62,000 + 4 weeks (per day worked C$260 vs C$258)
+- 2026-12-25 Office chat No. 3: refusing a public holiday shift, base pay for the day off (Australia, Fair Work)
+- 2026-12-25 Which pays more No. 4: old vs new tax regime on ₹15 lakh with ₹2.25 lakh deductions (India)
+- 2026-12-25 Nobody tells you #4: leaving a job, unused holiday paid even if sacked, no docking extra leave, final pay date (UK)
+- 2026-12-25 This or That No. 4: $70K W-2 vs $80K 1099 after payroll tax (US, IRS)
+- 2026-12-25 You're doing it wrong No. 3: a 3.5% raise vs 2.8% inflation, real raises 2027 (US, UK, India; ECA)

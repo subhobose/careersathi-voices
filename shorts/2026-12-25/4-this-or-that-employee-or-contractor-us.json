@@ -1,0 +1,98 @@
+{
+ "title": "$70K on payroll or $80K as a contractor? (US)",
+ "series": "THIS OR THAT? No. 4",
+ "series_color": "green",
+ "currency": "$",
+ "room": "terrace",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "EMPLOYEE",
+    "col": "blue"
+   },
+   "right": {
+    "head": "CONTRACTOR",
+    "col": "orange"
+   },
+   "rows": [
+    {
+     "left": "$70,000 a year",
+     "right": "$80,000 a year",
+     "mark": "right",
+     "line": 1
+    },
+    {
+     "left": "Payroll tax: $5,355",
+     "right": "Payroll tax: $11,304",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Left: $64,645",
+     "right": "Left: $68,696",
+     "mark": "right",
+     "line": 4
+    }
+   ],
+   "winner": {
+    "line": 5,
+    "text": "+$4,051, NO BENEFITS?"
+   },
+   "follow_banner": {
+    "line": 3,
+    "text": "No. 5 next",
+    "until": 5
+   },
+   "lines": [
+    [
+     1.05,
+     "Seventy K employee, or eighty K contractor?",
+     0,
+     "$70K W-2 or $80K 1099?"
+    ],
+    [
+     1.05,
+     "The contract pays ten K more.",
+     0.05,
+     "1099 pays $10,000 more."
+    ],
+    [
+     1.05,
+     "But contractors pay both halves of payroll tax: fifteen point three percent, not seven point six five.",
+     0.05,
+     "1099: 15.3%, not 7.65%."
+    ],
+    [
+     1.05,
+     "Number five next. Follow."
+    ],
+    [
+     1.05,
+     "Left after it: sixty-four six, versus sixty-eight seven.",
+     0.05,
+     "Left: $64,645 vs $68,696."
+    ],
+    [
+     1.05,
+     "Four K more, but no employer health plan or paid leave. Worth it?",
+     0.05,
+     "+$4,051. No benefits. Worth it?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which would *you* take?",
+   "sub": "Comment W2 or 1099",
+   "follow": "Next: This or that No. 5",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.05,
+     "W-2 or 1099? Comment one."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "title": "Leaving a UK job? 3 things nobody tells you",
+ "series": "NOBODY TELLS YOU #4",
+ "series_color": "brown",
+ "currency": "£",
+ "room": "hostel",
+ "slides": [
+  {
+   "kind": "speedround",
+   "head": "LEAVING A JOB? (UK)",
+   "timer": false,
+   "num_col": "brown",
+   "items": [
+    {
+     "text": "Unused holiday is paid out",
+     "verdict": true,
+     "tag": "EVEN IF SACKED",
+     "line": 1,
+     "stamp": 1
+    },
+    {
+     "text": "Extra leave can't be docked",
+     "verdict": true,
+     "tag": "UNLESS AGREED",
+     "line": 2,
+     "stamp": 2
+    },
+    {
+     "text": "Final pay: your usual payday",
+     "verdict": true,
+     "tag": "WHEN",
+     "line": 4,
+     "stamp": 3
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "#5 next"
+   },
+   "lines": [
+    [
+     0.95,
+     "Leaving your job in the UK? Three things nobody tells you.",
+     0,
+     "Leaving a UK job? 3 things nobody says."
+    ],
+    [
+     0.95,
+     "One: unused holiday must be paid out. Even if you're sacked for gross misconduct.",
+     0.1,
+     "Unused holiday: paid out, even if sacked."
+    ],
+    [
+     0.95,
+     "Two: took more leave than you'd earned? It can't come off your final pay, unless you agreed in writing.",
+     0.1,
+     "Extra leave? Not docked without written OK."
+    ],
+    [
+     0.95,
+     "Number five next. Follow.",
+     0.05
+    ],
+    [
+     0.95,
+     "Three: your final pay should land on your normal payday.",
+     0.1,
+     "Final pay: your normal payday."
+    ],
+    [
+     0.95,
+     "Sources: GOV.UK and Acas.",
+     0.1
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Owed holiday when *you* left?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Nobody tells you #5",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Were you paid your holiday when you left? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

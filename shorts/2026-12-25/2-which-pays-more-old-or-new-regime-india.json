@@ -1,0 +1,105 @@
+{
+ "title": "₹15 lakh: old or new tax regime? (India)",
+ "series": "WHICH PAYS MORE? No. 4",
+ "series_color": "magenta",
+ "currency": "₹",
+ "room": "exec",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "OLD REGIME",
+    "col": "navy"
+   },
+   "right": {
+    "head": "NEW REGIME",
+    "col": "green"
+   },
+   "rows": [
+    {
+     "left": "Deducts ₹2.75 lakh",
+     "right": "Deducts ₹75,000",
+     "mark": "left",
+     "line": 1
+    },
+    {
+     "left": "Taxed on ₹12.25 lakh",
+     "right": "Taxed on ₹14.25 lakh",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Tax ₹1,87,200",
+     "right": "Tax ₹97,500",
+     "mark": "right",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "NEW KEEPS ₹89,700 MORE"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 5 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.05,
+     "Fifteen lakh salary. Old or new regime?",
+     0,
+     "₹15 lakh: old or new tax regime?"
+    ],
+    [
+     1.05,
+     "Old regime: two point seven five lakh in deductions.",
+     0.05,
+     "Old: ₹2.75 lakh deducted."
+    ],
+    [
+     1.05,
+     "New: just the seventy-five thousand standard deduction.",
+     0.05,
+     "New: just ₹75,000 off."
+    ],
+    [
+     1.05,
+     "Guess which pays less tax.",
+     0.05
+    ],
+    [
+     1.05,
+     "Number five next. Follow.",
+     0,
+     "No. 5 next. Follow."
+    ],
+    [
+     1.05,
+     "Tax: one lakh eighty-seven thousand, versus ninety-seven thousand.",
+     0.05,
+     "Tax: ₹1,87,200 vs ₹97,500."
+    ],
+    [
+     1.05,
+     "New keeps eighty-nine thousand more. Big H R A? Check yours.",
+     0.05,
+     "New keeps ₹89,700 more."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which regime are *you* on?",
+   "sub": "Comment OLD or NEW",
+   "follow": "Next: Which pays more? No. 5",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.05,
+     "Old or new? Comment one word."
+    ]
+   ]
+  }
+ ]
+}

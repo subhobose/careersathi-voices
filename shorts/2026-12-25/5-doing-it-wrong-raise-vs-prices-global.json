@@ -1,0 +1,88 @@
+{
+ "title": "3.5% raise? You're not 3.5% richer",
+ "series": "YOU'RE DOING IT WRONG No. 3",
+ "series_color": "purple",
+ "currency": "$",
+ "room": "evening",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "call",
+   "gift": "3.5% RAISE!",
+   "scare": "I'm 3.5% richer!",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "WRONG",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "Prices up 2.8% too",
+     "line": 2
+    },
+    {
+     "text": "Real gain: about 0.7%",
+     "line": 3
+    },
+    {
+     "text": "India tops: 4.6% real",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 4 next"
+   },
+   "lines": [
+    [
+     1.0,
+     "Got a three point five percent raise?",
+     0,
+     "Got a 3.5% raise?"
+    ],
+    [
+     1.0,
+     "You're not three point five percent richer.",
+     0.05,
+     "You're not 3.5% richer."
+    ],
+    [
+     1.0,
+     "US twenty twenty-seven forecast: raises three point five, prices two point eight.",
+     0.1,
+     "US 2027: raises 3.5%, prices 2.8%."
+    ],
+    [
+     1.0,
+     "So the real gain is about zero point seven percent. Same in the UK.",
+     0.1,
+     "Real gain: about 0.7%. UK too."
+    ],
+    [
+     1.0,
+     "Doing it wrong, number four next. Follow.",
+     0.1
+    ],
+    [
+     1.0,
+     "India's real gain is the world's highest: four point six percent. Source: E C A International.",
+     0.1,
+     "India tops: 4.6% real."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Did *your* raise beat prices?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Doing it wrong No. 4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Did your raise beat prices? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

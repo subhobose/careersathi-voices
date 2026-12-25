@@ -1,0 +1,106 @@
+{
+ "title": "Public holiday shift? You can say no (Australia)",
+ "series": "OFFICE CHAT No. 3",
+ "series_color": "maroon",
+ "currency": "A$",
+ "room": "store",
+ "slides": [
+  {
+   "kind": "phone",
+   "contact": "Store team",
+   "status": "6 online",
+   "messages": [
+    "Boss wants me in on the public holiday. Can I say no?",
+    "Yes, if you have reasonable grounds, or the ask isn't reasonable.",
+    "They must weigh things like notice and if you're casual.",
+    "Not casual and normally work that day? Off, and still paid."
+   ],
+   "verdict": {
+    "text": "YOU CAN",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "Can refuse",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Notice counts",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Still paid",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 4 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.0,
+     "Public holiday shift? In Australia, you can say no.",
+     0,
+     "Public holiday shift? You can say no."
+    ],
+    [
+     1.0,
+     "If you have reasonable grounds, or the request isn't reasonable.",
+     0.1,
+     "Reasonable grounds? You can refuse."
+    ],
+    [
+     1.0,
+     "Your boss has to weigh things like notice, and if you're casual.",
+     0.1,
+     "Notice and job type count."
+    ],
+    [
+     1.0,
+     "Office chat four next. Follow.",
+     0.05
+    ],
+    [
+     1.0,
+     "Not casual, and you normally work that day? Take it off, still get base pay.",
+     0.1,
+     "Not casual? Off, still paid."
+    ],
+    [
+     1.0,
+     "Working it anyway? Your award may pay penalty rates. Source: Fair Work.",
+     0.1,
+     "Working it? Check penalty rates."
+    ],
+    [
+     1.0,
+     "Would you take the shift?",
+     0.05
+    ]
+   ],
+   "outro": {
+    "text": "Check Fair Work.",
+    "line": 6
+   },
+   "no_villain": true
+  },
+  {
+   "kind": "cta",
+   "question": "Would *you* take the shift?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Office chat No. 4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Would you take the shift? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}
