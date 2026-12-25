@@ -66,3 +66,14 @@ Comment YES or NO.
 **YouTube title:** 3.5% raise? You're not 3.5% richer
 **YouTube description:** ECA forecasts 3.5% US raises and 2.8% inflation for 2027: a real gain of about 0.7% (UK 0.7%, India 4.6%, the world's highest).
 #shorts #salaryincrease #payraise #inflation #careeradvice #personalfinance #usa #uk #india
+
+## Buffer drafts (all drafts, nothing scheduled)
+| No. | Platform | Post id | dueAt (UTC) |
+|---|---|---|---|
+| 1 | Instagram | 6b2df3f92b0a871074ac620c | 2026-12-25 06:30 |
+| 2 | Instagram | 6b2df4141444d0e1aa262dd4 | 2026-12-25 14:00 |
+| 3 | Instagram | 6b2df4142b0a871074ac63ab | 2026-12-25 18:30 |
+| 4 | Instagram | 6b2df4142b0a871074ac63ac | 2026-12-26 00:00 |
+| 5 | Instagram | 6b2df4151190b2fe84723a1a | 2026-12-26 02:30 |
+| 2 | YouTube | 6b2df41520526577bb33098a | 2026-12-27 05:30 |
+| 4 | YouTube | 6b2df416b153ef714d05708c | 2026-12-27 13:30 |
