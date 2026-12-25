@@ -77,3 +77,8 @@ Comment YES or NO.
 | 5 | Instagram | 6b2df4151190b2fe84723a1a | 2026-12-26 02:30 |
 | 2 | YouTube | 6b2df41520526577bb33098a | 2026-12-27 05:30 |
 | 4 | YouTube | 6b2df416b153ef714d05708c | 2026-12-27 13:30 |
+
+## Scheduled 2026-12-25 14:27 UTC (user: "Schedule all"), Dec 24 batch first
+Instagram (UTC): Dec 24 No. 3 Germany 12-25 18:30; Dec 24 No. 4 US 12-26 00:00; Dec 24 No. 5 Canada 12-26 02:30; Dec 24 No. 1 Australia 12-26 06:30; Dec 24 No. 2 India 12-26 14:00; Dec 25 No. 3 UK 12-26 18:30; Dec 25 No. 4 US 12-27 00:00; Dec 25 No. 5 global 12-27 02:30; Dec 25 No. 1 Australia 12-27 06:30; Dec 25 No. 2 India 12-27 14:00.
+YouTube (UTC): Office chat No. 1 India 12-25 15:30; This or That No. 2 AU 12-26 05:30; Dec 25 No. 2 India 12-27 05:30; Dec 25 No. 4 US 12-28 13:30 (Buffer now allows 1 YouTube post a day, so it moved from 12-27 13:30).
+Buffer showed all 14 scheduled with no errors.
