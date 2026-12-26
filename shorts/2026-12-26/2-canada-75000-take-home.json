@@ -1,0 +1,126 @@
+{
+ "title": "C$75,000 in Toronto: what lands each month in 2027",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 13",
+ "series_color": "red",
+ "currency": "C$",
+ "room": "home",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Maple Ridge Analytics Inc.",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Data Analyst"
+    ],
+    [
+     "Location",
+     "Toronto, Ontario"
+    ]
+   ],
+   "ctc": "C$75,000",
+   "ctc_label": "Annual salary",
+   "guess": "C$6,250 a month?",
+   "guess_at": 0.9,
+   "start": 6250,
+   "real": 4769,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     1.0,
+     "Seventy-five K in Toronto. Six two fifty a month?",
+     0,
+     "C$75,000. C$6,250 a month?"
+    ],
+    [
+     1.0,
+     "No. About four thousand seven sixty-nine lands.",
+     0,
+     "No. About C$4,769 lands."
+    ],
+    [
+     1.0,
+     "Here's what twenty twenty-seven takes first.",
+     0,
+     "2027 rates. Here's the cut."
+    ]
+   ],
+   "min": 3.5,
+   "dream": "C$6,250 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 6250,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Income tax",
+     "note": "federal + Ontario",
+     "amount": -1042,
+     "icon": "shield"
+    },
+    {
+     "label": "CPP",
+     "note": "5.75% above C$3,500",
+     "amount": -342,
+     "icon": "piggy"
+    },
+    {
+     "label": "EI",
+     "note": "1.64%, to C$70,800",
+     "amount": -97,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 2,
+    "text": "Part 14 next"
+   },
+   "lines": [
+    [
+     1.0,
+     "Income tax, federal and Ontario: ten forty-two a month.",
+     0,
+     "C$1,042: income tax."
+    ],
+    [
+     1.0,
+     "Pension plan: three forty-two.",
+     0,
+     "C$342: CPP."
+    ],
+    [
+     1.0,
+     "Part fourteen next. Follow.",
+     0,
+     "Part 14 next."
+    ],
+    [
+     1.0,
+     "Employment insurance: ninety-seven. Nearly fifteen hundred gone.",
+     0,
+     "C$97 EI. C$1,481 gone."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Keep 76%: *fair*?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Part 14",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "You keep about seventy-six percent. Fair? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

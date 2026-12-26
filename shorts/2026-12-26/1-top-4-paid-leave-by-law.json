@@ -1,0 +1,113 @@
+{
+ "title": "Paid leave by law: 4 countries ranked (the US gives zero)",
+ "series": "TOP 4 No. 2: PAID LEAVE",
+ "series_color": "teal",
+ "room": "library",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "PAID LEAVE BY LAW",
+   "max": 6,
+   "unit": "weeks",
+   "rows": [
+    {
+     "code": "CANADA",
+     "col": "red",
+     "amount": "2 weeks",
+     "sub": "federal + Ontario",
+     "pct": 2,
+     "line": 1
+    },
+    {
+     "code": "AUSTRALIA",
+     "col": "orange",
+     "amount": "4 weeks",
+     "sub": "full-time",
+     "pct": 4,
+     "line": 2
+    },
+    {
+     "code": "FRANCE",
+     "col": "blue",
+     "amount": "5 weeks",
+     "sub": "30 working days",
+     "pct": 5,
+     "line": 3
+    },
+    {
+     "code": "UK",
+     "col": "navy",
+     "amount": "5.6 weeks",
+     "sub": "can include bank hols",
+     "pct": 5.6,
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "No. 1: UK. US: ZERO"
+   },
+   "foot": "Legal minimum. canada.ca, Fair Work, service-public, GOV.UK, US DOL.",
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 3 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.0,
+     "Paid leave by law. The US gives zero. Who's top?",
+     0,
+     "Paid leave by law: who gives most?"
+    ],
+    [
+     1.0,
+     "Number four: Canada. Two weeks, under federal and Ontario rules.",
+     0.05,
+     "No. 4: Canada, 2 weeks"
+    ],
+    [
+     1.0,
+     "Number three: Australia. Four weeks.",
+     0.05,
+     "No. 3: Australia, 4 weeks"
+    ],
+    [
+     1.0,
+     "Number two: France. Five weeks.",
+     0.05,
+     "No. 2: France, 5 weeks"
+    ],
+    [
+     1.0,
+     "Top four, number three next. Follow."
+    ],
+    [
+     1.0,
+     "Number one: the UK. Five point six weeks. Bank holidays can count.",
+     0.05,
+     "No. 1: UK, 5.6 weeks"
+    ],
+    [
+     1.0,
+     "The US? Zero, by federal law. Yours?",
+     0.05,
+     "US: zero by federal law."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How many weeks do *you* get?",
+   "sub": "Comment a number",
+   "follow": "Next: Top 4 No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "How many weeks do you get? Comment a number."
+    ]
+   ]
+  }
+ ]
+}

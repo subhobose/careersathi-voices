@@ -1,0 +1,98 @@
+{
+ "title": "S$6,000 a month, or S$5,500 plus a 13th month?",
+ "series": "THIS OR THAT? No. 5",
+ "series_color": "pink",
+ "currency": "S$",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "S$6,000 x 12",
+    "col": "blue"
+   },
+   "right": {
+    "head": "S$5,500 x 13",
+    "col": "orange"
+   },
+   "rows": [
+    {
+     "left": "S$72,000 a year",
+     "right": "S$71,500 a year",
+     "mark": "left",
+     "line": 1
+    },
+    {
+     "left": "No bonus to wait for",
+     "right": "13th month not required",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Quit mid-year? All paid",
+     "right": "Mid-year? Per contract",
+     "mark": "left",
+     "line": 4
+    }
+   ],
+   "winner": {
+    "line": 5,
+    "text": "S$500 OR A BIG DECEMBER?"
+   },
+   "follow_banner": {
+    "line": 3,
+    "text": "No. 6 next",
+    "until": 5
+   },
+   "lines": [
+    [
+     1.0,
+     "Six thousand a month, or fifty-five hundred plus a thirteenth month?",
+     0,
+     "S$6,000, or S$5,500 + 13th month?"
+    ],
+    [
+     1.05,
+     "Over a year: seventy-two thousand, versus seventy-one five hundred.",
+     0.05,
+     "Year: S$72,000 vs S$71,500."
+    ],
+    [
+     1.05,
+     "And in Singapore, the thirteenth month isn't required by law.",
+     0.05,
+     "AWS isn't required by law."
+    ],
+    [
+     1.05,
+     "This or that, number six next. Follow."
+    ],
+    [
+     1.05,
+     "Leave mid-year? Your share depends on your contract. Source: M O M.",
+     0.05,
+     "Quit mid-year? Check your contract."
+    ],
+    [
+     1.05,
+     "So: five hundred dollars more, or one big December payday?",
+     0.05,
+     "S$500 more, or a big December?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which would *you* take?",
+   "sub": "Comment 12 or 13",
+   "follow": "Next: This or that No. 6",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.05,
+     "Twelve or thirteen? Comment one."
+    ]
+   ]
+  }
+ ]
+}

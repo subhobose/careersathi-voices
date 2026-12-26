@@ -51,3 +51,8 @@
 - 2026-12-25 Nobody tells you #4: leaving a job, unused holiday paid even if sacked, no docking extra leave, final pay date (UK)
 - 2026-12-25 This or That No. 4: $70K W-2 vs $80K 1099 after payroll tax (US, IRS)
 - 2026-12-25 You're doing it wrong No. 3: a 3.5% raise vs 2.8% inflation, real raises 2027 (US, UK, India; ECA)
+- 2026-12-26 Top 4 No. 2: paid leave by law, UK 5.6 / France 5 / Australia 4 / Canada 2 weeks, US zero (global)
+- 2026-12-26 Part 13: C$75,000 in Toronto, 2027 CRA payroll rates, about C$4,769 a month (Canada)
+- 2026-12-26 Office chat No. 4: discussing pay with coworkers is protected, NLRB (US)
+- 2026-12-26 This or That No. 5: S$6,000 x 12 vs S$5,500 x 13, AWS not required by law (Singapore)
+- 2026-12-26 You're doing it wrong No. 4: full and final, wages due in 2 working days, Code on Wages s.17(2) (India)

@@ -1,0 +1,106 @@
+{
+ "title": "Boss says don't discuss pay? In the US, you can",
+ "series": "OFFICE CHAT No. 4",
+ "series_color": "orange",
+ "currency": "$",
+ "room": "office",
+ "slides": [
+  {
+   "kind": "phone",
+   "contact": "Work chat",
+   "status": "4 online",
+   "messages": [
+    "Manager says salaries are confidential. Can I ask Jay his pay?",
+    "Yes. Federal law protects talking pay with coworkers.",
+    "A rule banning pay talk is unlawful, says the NLRB.",
+    "Ask, compare, then take the number to your raise talk."
+   ],
+   "verdict": {
+    "text": "YES",
+    "line": 1
+   },
+   "flags": [
+    {
+     "msg": 1,
+     "label": "Protected",
+     "line": 2
+    },
+    {
+     "msg": 2,
+     "label": "Ban unlawful",
+     "line": 3
+    },
+    {
+     "msg": 3,
+     "label": "Use it",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 5 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.0,
+     "Boss says don't talk salary? In the US, you can.",
+     0,
+     "Boss says don't discuss pay? You can."
+    ],
+    [
+     1.0,
+     "Federal labor law protects talking pay with coworkers.",
+     0.1,
+     "Talking pay is protected."
+    ],
+    [
+     1.0,
+     "The labor board says a rule banning it is unlawful.",
+     0.1,
+     "A ban is unlawful: NLRB."
+    ],
+    [
+     1.0,
+     "Office chat five next. Follow.",
+     0.05
+    ],
+    [
+     1.0,
+     "So ask, compare, and bring the number to your raise talk.",
+     0.1,
+     "Ask. Compare. Then ask for more."
+    ],
+    [
+     1.0,
+     "Most private-sector workers are covered. Source: N L R B.",
+     0.1,
+     "Most private jobs are covered."
+    ],
+    [
+     1.0,
+     "Would you ask your coworker?",
+     0.05
+    ]
+   ],
+   "outro": {
+    "text": "Know your number.",
+    "line": 6
+   },
+   "no_villain": true
+  },
+  {
+   "kind": "cta",
+   "question": "Would *you* ask a coworker?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Office chat No. 5",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Would you ask a coworker? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

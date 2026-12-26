@@ -1,0 +1,88 @@
+{
+ "title": "Resigned? Your last salary is due in 2 working days (India)",
+ "series": "YOU'RE DOING IT WRONG No. 4",
+ "series_color": "lime",
+ "currency": "₹",
+ "room": "pfoffice",
+ "slides": [
+  {
+   "kind": "myth",
+   "opener": "call",
+   "gift": "FULL & FINAL: 45 DAYS?",
+   "scare": "I'll just wait.",
+   "scare_at": 1.0,
+   "verdict": {
+    "text": "WRONG",
+    "line": 1
+   },
+   "points": [
+    {
+     "text": "Wages: 2 working days",
+     "line": 2
+    },
+    {
+     "text": "Basic, DA, HRA all in",
+     "line": 3
+    },
+    {
+     "text": "Late? Ask in writing",
+     "line": 5
+    }
+   ],
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 5 next"
+   },
+   "lines": [
+    [
+     1.0,
+     "Resigned? Last salary in forty-five days?",
+     0,
+     "Resigned? Last salary in 45 days?"
+    ],
+    [
+     1.0,
+     "Wrong. The law says two working days.",
+     0.05,
+     "Wrong: 2 working days."
+    ],
+    [
+     1.0,
+     "Since November twenty twenty-five, the Code on Wages says wages are due within two working days of leaving.",
+     0.1,
+     "Code on Wages: 2 working days."
+    ],
+    [
+     1.0,
+     "That covers basic, D A and H R A up to your last day.",
+     0.1,
+     "Basic, DA, HRA: all in."
+    ],
+    [
+     1.0,
+     "Doing it wrong, number five next. Follow.",
+     0.1
+    ],
+    [
+     1.0,
+     "Late? Ask HR in writing, and quote section seventeen.",
+     0.1,
+     "Late? Ask in writing: Section 17."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How long did *your* F&F take?",
+   "sub": "Comment the days",
+   "follow": "Next: Doing it wrong No. 5",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "How long did your full and final take? Comment the days."
+    ]
+   ]
+  }
+ ]
+}
