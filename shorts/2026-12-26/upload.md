@@ -66,3 +66,14 @@ Comment the days.
 **YouTube title:** Resigned? Your last salary is due in 2 working days
 **YouTube description:** India's Code on Wages, Section 17(2): wages after resignation are due within two working days (in force since 21 Nov 2025; LiveLaw).
 #shorts #fullandfinal #labourcodes #resignation #india #salary #careeradvice #jobs #hr
+
+## Buffer drafts (all drafts, nothing scheduled)
+| No. | Platform | Post id | dueAt (UTC) |
+|---|---|---|---|
+| 1 | Instagram | 6b2f444c73b72b98a4f5a817 | 2026-12-27 18:30 |
+| 2 | Instagram | 6b2f444d2b0a8710741a82ac | 2026-12-28 00:00 |
+| 3 | Instagram | 6b2f444d9150bd720a877c02 | 2026-12-28 02:30 |
+| 4 | Instagram | 6b2f444e2b0a8710741a82ae | 2026-12-28 06:30 |
+| 5 | Instagram | 6b2f444e2b0a8710741a82af | 2026-12-28 14:00 |
+| 2 | YouTube | 6b2f444f3b7750b7ead5d9cc | 2026-12-29 13:30 |
+| 1 | YouTube | 6b2f444f73b72b98a4f5a819 | 2026-12-30 13:30 |
