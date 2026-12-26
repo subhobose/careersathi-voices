@@ -37,3 +37,11 @@
 - Stops fill far past -50%: the NVDA 110 put and MSFT 390 put closed about 93% down, because a once-a-day check sees a long-shot option only after it has collapsed. The stop doesn't limit the loss on these strikes.
 - The strikes $100 buys were 4% to 10% from the price (deltas 0.07 to 0.19): the same long shots the backtest warned about.
 - Change for week 4 (picking): skip the day if the strike that fits $100 is more than 5% from the stock's price (the candidate rule from the Dec 1 backtest, which halved drawdowns). Still log a skipped day with its QQQ price, so the benchmark stays comparable.
+
+## 2026-12-26: week 4 score (Dec 21-24; 4 trades, Dec 25 market holiday)
+- Score this week: $332.00 of paper money spent, worth $133.00 now: -$199.00 (-59.9%). Closed: MSFT 485 call -$67.50, AMZN 277.5 call -$61.50, GOOGL 280 put -$50.50. Open: NVDA 148 call (Dec 30) marked at the Dec 24 close mid 0.71 (0.68/0.74, OptionCharts, read Dec 26), -$19.50. Week 3's MSFT 470 call closed Dec 21 at +$166.50, the biggest win so far.
+- Total since Dec 1: $1,425.50 spent, worth $994.00: -$431.50 (-30.3%). Win rate: 3 of 15 closed trades (20%). QQQ benchmark ($100 on each of the 16 trade days at the logged entry prices, marked at the Dec 24 close $680.84 per OptionCharts): +$62.17 (+3.9%) total, +$4.37 (+1.1%) for week 4. Weeks 3 and 4 were both worse than -40%.
+- The 5% rule bought closer strikes (2.4% to 4.4% away, deltas 0.11 to 0.23), yet all three closed trades hit the -50% stop the next day on moves of only 0.3% to 1.1% against them. Closer strikes cost more per point of move but still decay fast with 4 to 6 days left.
+- Stops kept filling far past -50%: -78%, -63% and -88%, because one check a day sees the option only after it has dropped.
+- Small trends failed: the GOOGL put (2-day drop of 0.08% then 0.73%) and the week 2 TSLA 302.5 put (0.3% then 0.77%) both lost. The one big winner, MSFT 470, followed two days of +4.1% and +2.6%.
+- Change for week 5 (picking): count a 2-day trend only if the stock moved at least 1% the same way on each of the two days; skip the day and log its QQQ price if no name qualifies.
