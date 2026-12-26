@@ -1,0 +1,97 @@
+{
+ "title": "₹12.75 lakh or ₹13.75 lakh: which keeps more?",
+ "series": "WHICH PAYS MORE? No. 5",
+ "series_color": "purple",
+ "room": "office",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "₹12.75 LAKH",
+    "col": "teal"
+   },
+   "right": {
+    "head": "₹13.75 LAKH",
+    "col": "navy"
+   },
+   "rows": [
+    {
+     "left": "Taxable ₹12 lakh",
+     "right": "Taxable ₹13 lakh",
+     "mark": "none",
+     "line": 1
+    },
+    {
+     "left": "Tax: ₹0",
+     "right": "Tax: ₹78,000",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Keeps ₹12.75 lakh",
+     "right": "Keeps ₹12.97 lakh",
+     "mark": "right",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "+₹1 LAKH, YOU KEEP ₹22,000"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 6 next"
+   },
+   "lines": [
+    [
+     0.95,
+     "Twelve seventy-five lakh or thirteen seventy-five. Which keeps more?",
+     0,
+     "₹12.75 lakh or ₹13.75 lakh?"
+    ],
+    [
+     0.95,
+     "New regime. Take off the seventy-five thousand standard deduction.",
+     0.05
+    ],
+    [
+     0.95,
+     "Twelve lakh taxable pays zero. Thirteen lakh pays seventy-eight thousand.",
+     0.05
+    ],
+    [
+     0.95,
+     "Pause and guess.",
+     0.05
+    ],
+    [
+     0.95,
+     "Which pays more number six, next. Follow."
+    ],
+    [
+     0.95,
+     "In hand: twelve seventy-five versus twelve ninety-seven.",
+     0.05
+    ],
+    [
+     0.95,
+     "So the extra lakh leaves you just twenty-two thousand.",
+     0.05
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Would *you* take that raise?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Which pays more? No. 6",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     0.95,
+     "Would you take it? Comment yes or no."
+    ]
+   ]
+  }
+ ]
+}

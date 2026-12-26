@@ -1,0 +1,128 @@
+{
+ "title": "UK nurse, Band 5: what lands each month",
+ "series": "WHAT A JOB REALLY PAYS: No. 1",
+ "series_color": "blue",
+ "currency": "£",
+ "room": "lobby",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Riverside General Hospital",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Staff nurse, Band 5"
+    ],
+    [
+     "Location",
+     "England"
+    ]
+   ],
+   "ctc": "£32,073",
+   "ctc_label": "Starting salary",
+   "guess": "£2,673 a month?",
+   "guess_at": 0.9,
+   "start": 2673,
+   "real": 2040,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     1.0,
+     "New UK nurse. Twenty-six seventy-three a month?",
+     0,
+     "£32,073. £2,673 a month?"
+    ],
+    [
+     1.0,
+     "No. About two thousand and forty lands.",
+     0,
+     "No. About £2,040 lands."
+    ],
+    [
+     1.0,
+     "Pension, tax and N I come out first.",
+     0,
+     "Pension, tax and NI first."
+    ]
+   ],
+   "min": 4.2,
+   "dream": "£2,673 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 2673,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "NHS pension",
+     "note": "8.3% of pay, before tax",
+     "amount": -222,
+     "icon": "piggy"
+    },
+    {
+     "label": "Income tax",
+     "note": "20% above £12,570",
+     "amount": -281,
+     "icon": "shield"
+    },
+    {
+     "label": "National Insurance",
+     "note": "8% above £12,570",
+     "amount": -130,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 2,
+    "text": "No. 2 next: another job"
+   },
+   "lines": [
+    [
+     1.0,
+     "NHS pension: two twenty-two a month.",
+     0,
+     "£222 a month: NHS pension."
+    ],
+    [
+     1.0,
+     "Income tax: two eighty-one.",
+     0,
+     "£281 income tax."
+    ],
+    [
+     1.0,
+     "Another job's real pay, number two next. Follow.",
+     0,
+     "No. 2 next. Follow."
+    ],
+    [
+     1.0,
+     "National Insurance one thirty. Six thirty-three gone.",
+     0,
+     "£130 NI. £633 gone."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Keep 76%: *fair* for a nurse?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: job No. 2",
+   "follow_sub": "Follow for No. 2",
+   "lines": [
+    [
+     1.0,
+     "A new nurse keeps about seventy-six percent. Fair? Yes or no?",
+     0,
+     "Keeps about 76%. Fair?"
+    ]
+   ]
+  }
+ ]
+}

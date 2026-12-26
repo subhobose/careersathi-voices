@@ -56,3 +56,6 @@
 - 2026-12-26 Office chat No. 4: discussing pay with coworkers is protected, NLRB (US)
 - 2026-12-26 This or That No. 5: S$6,000 x 12 vs S$5,500 x 13, AWS not required by law (Singapore)
 - 2026-12-26 You're doing it wrong No. 4: full and final, wages due in 2 working days, Code on Wages s.17(2) (India)
+- 2026-12-26 (for Dec 27-28) What a job really pays No. 1: UK NHS Band 5 nurse £32,073, about £2,040 a month (76%)
+- 2026-12-26 (for Dec 28) What your salary really pays Part 14: India 8 LPA Hyderabad, about ₹50,197 a month (75%)
+- 2026-12-26 (for Dec 28) Which pays more No. 5: ₹12.75 lakh vs ₹13.75 lakh, new regime cliff, +₹1 lakh keeps ₹22,000
