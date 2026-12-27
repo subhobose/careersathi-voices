@@ -1,0 +1,130 @@
+{
+ "title": "US electrician, $30.38 an hour: what lands in Texas",
+ "series": "WHAT A JOB REALLY PAYS: No. 2",
+ "series_color": "orange",
+ "currency": "$",
+ "room": "porch",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Lone Star Electric Co.",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Electrician"
+    ],
+    [
+     "Pay",
+     "$30.38 an hour"
+    ],
+    [
+     "Location",
+     "Texas"
+    ]
+   ],
+   "ctc": "$63,190",
+   "ctc_label": "Yearly, full-time",
+   "guess": "$5,266 a month?",
+   "guess_at": 0.9,
+   "start": 5266,
+   "real": 4413,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     1.0,
+     "Electrician, thirty dollars an hour in Texas.",
+     0,
+     "$30.38 an hour. What lands?"
+    ],
+    [
+     1.0,
+     "That's fifty-two sixty-six a month. About forty-four thirteen lands.",
+     0,
+     "$5,266 a month. About $4,413 lands."
+    ],
+    [
+     1.0,
+     "No state income tax. Here's the cut.",
+     0,
+     "No state tax. Here's the cut."
+    ]
+   ],
+   "min": 3.0,
+   "dream": "$5,266 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 5266,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Federal income tax",
+     "note": "2026, single",
+     "amount": -450,
+     "icon": "shield"
+    },
+    {
+     "label": "Social Security",
+     "note": "6.2% of pay",
+     "amount": -327,
+     "icon": "piggy"
+    },
+    {
+     "label": "Medicare",
+     "note": "1.45% of pay",
+     "amount": -76,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 2,
+    "text": "No. 3 next: another job"
+   },
+   "lines": [
+    [
+     1.0,
+     "Federal income tax: four fifty a month.",
+     0,
+     "$450: federal tax."
+    ],
+    [
+     1.0,
+     "Social Security: three twenty-seven.",
+     0,
+     "$327: Social Security."
+    ],
+    [
+     1.0,
+     "Another job's real pay, number three next. Follow.",
+     0,
+     "No. 3 next. Follow."
+    ],
+    [
+     1.0,
+     "Medicare seventy-six. Eight fifty-three gone.",
+     0,
+     "$76 Medicare. $853 gone."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Keep 84%: *fair* for an electrician?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: job No. 3",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "An electrician keeps about eighty-four percent. Fair? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

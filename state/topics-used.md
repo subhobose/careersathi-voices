@@ -56,3 +56,8 @@
 - 2026-12-26 Office chat No. 4: discussing pay with coworkers is protected, NLRB (US)
 - 2026-12-26 This or That No. 5: S$6,000 x 12 vs S$5,500 x 13, AWS not required by law (Singapore)
 - 2026-12-26 You're doing it wrong No. 4: full and final, wages due in 2 working days, Code on Wages s.17(2) (India)
+- 2026-12-27 Which pays more No. 6: UK £50,000 to £60,000 raise, keep £5,838 (58%), £486 a month
+- 2026-12-27 What a job really pays No. 2: US electrician $30.38/h, $4,413 a month lands in Texas
+- 2026-12-27 Who keeps more No. 3: UK £45,000 79.8% (76.7% with Plan 2 loan) vs Toronto C$60,000 79.4%
+- 2026-12-27 Part 15: A$90,000 Sydney, A$5,890 a month after the 2026-27 tax cut (Australia)
+- 2026-12-27 This or That No. 6: ₹15L with 20% variable vs ₹14L fixed, A wins only above ₹2L paid (India)

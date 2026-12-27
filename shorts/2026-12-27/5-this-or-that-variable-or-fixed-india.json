@@ -1,0 +1,98 @@
+{
+ "title": "₹15 lakh with variable or ₹14 lakh fixed: which keeps more?",
+ "series": "THIS OR THAT? No. 6",
+ "series_color": "pink",
+ "currency": "₹",
+ "room": "bus",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "A: ₹15 LAKH",
+    "col": "orange"
+   },
+   "right": {
+    "head": "B: ₹14 LAKH",
+    "col": "teal"
+   },
+   "rows": [
+    {
+     "left": "₹3L only if targets met",
+     "right": "Every rupee fixed",
+     "mark": "right",
+     "line": 1
+    },
+    {
+     "left": "No bonus: keep ₹12.00L",
+     "right": "Keep ₹13.18L",
+     "mark": "right",
+     "line": 2
+    },
+    {
+     "left": "Full bonus: keep ₹14.03L",
+     "right": "Keep ₹13.18L",
+     "mark": "left",
+     "line": 4
+    }
+   ],
+   "winner": {
+    "line": 5,
+    "text": "A WINS ONLY ABOVE ₹2L PAID"
+   },
+   "follow_banner": {
+    "line": 3,
+    "text": "No. 7 next",
+    "until": 5
+   },
+   "lines": [
+    [
+     1.0,
+     "Fifteen lakh with twenty percent variable, or fourteen lakh fixed?",
+     0,
+     "₹15L with variable or ₹14L fixed?"
+    ],
+    [
+     1.05,
+     "Offer A's three lakh comes only if targets are met.",
+     0.05,
+     "A: ₹3L only if targets."
+    ],
+    [
+     1.05,
+     "No bonus? A keeps twelve lakh after tax. B keeps thirteen point one eight.",
+     0.05,
+     "No bonus: ₹12L vs ₹13.18L."
+    ],
+    [
+     1.05,
+     "This or that, number seven next. Follow."
+    ],
+    [
+     1.05,
+     "Full bonus? A keeps fourteen lakh three thousand.",
+     0.05,
+     "Full bonus: A ₹14.03L."
+    ],
+    [
+     1.05,
+     "A wins only if more than two lakh of the variable is paid. Which would you sign?",
+     0.05,
+     "A wins only above ₹2L paid."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Which would *you* sign?",
+   "sub": "Comment A or B",
+   "follow": "Next: This or that No. 7",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.05,
+     "A or B? Comment one letter."
+    ]
+   ]
+  }
+ ]
+}

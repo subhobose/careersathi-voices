@@ -1,0 +1,105 @@
+{
+ "title": "£50,000 to £60,000: how much of the raise lands?",
+ "series": "WHICH PAYS MORE? No. 6",
+ "series_color": "navy",
+ "currency": "£",
+ "room": "metro",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "£50,000",
+    "col": "blue"
+   },
+   "right": {
+    "head": "£60,000",
+    "col": "green"
+   },
+   "rows": [
+    {
+     "left": "£4,167 a month",
+     "right": "£5,000 a month",
+     "mark": "right",
+     "line": 1
+    },
+    {
+     "left": "Lands: £3,293",
+     "right": "Lands: £3,780",
+     "mark": "right",
+     "line": 2
+    },
+    {
+     "left": "Paper raise +£833",
+     "right": "Real raise +£486",
+     "mark": "none",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "YOU KEEP 58% OF THE RAISE"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 7 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Fifty thousand to sixty thousand pounds. Guess how much lands.",
+     0,
+     "£50,000 to £60,000. Guess what lands."
+    ],
+    [
+     1.0,
+     "On paper, eight hundred and thirty-three more a month.",
+     0.05,
+     "On paper: £833 more a month."
+    ],
+    [
+     1.0,
+     "In your bank: thirty-two ninety-three, then thirty-seven eighty.",
+     0.05,
+     "Lands: £3,293 vs £3,780."
+    ],
+    [
+     1.0,
+     "Pause and guess the real raise.",
+     0.05
+    ],
+    [
+     1.0,
+     "Which pays more, number seven next. Follow.",
+     0,
+     "No. 7 next. Follow."
+    ],
+    [
+     1.0,
+     "Only four hundred and eighty-six lands.",
+     0.05,
+     "Only £486 lands."
+    ],
+    [
+     1.0,
+     "Above fifty thousand two seventy, it's forty percent tax. How much of your raise lands?",
+     0.05,
+     "40% tax above £50,270. Yours?"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How much was *your* last raise?",
+   "sub": "Comment it in £",
+   "follow": "Next: Which pays more? No. 7",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Your last raise? Comment it in pounds."
+    ]
+   ]
+  }
+ ]
+}

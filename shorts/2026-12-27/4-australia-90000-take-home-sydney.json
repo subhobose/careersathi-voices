@@ -1,0 +1,120 @@
+{
+ "title": "A$90,000 in Sydney: what lands each month after the 2026 tax cut",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 15",
+ "series_color": "green",
+ "currency": "A$",
+ "room": "terrace",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Harbourside Digital Pty Ltd",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Marketing Manager"
+    ],
+    [
+     "Location",
+     "Sydney"
+    ]
+   ],
+   "ctc": "A$90,000",
+   "ctc_label": "Base salary",
+   "guess": "A$7,500 a month?",
+   "guess_at": 0.9,
+   "start": 7500,
+   "real": 5890,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     1.0,
+     "Ninety thousand in Sydney. Seventy-five hundred a month?",
+     0,
+     "A$90,000. A$7,500 a month?"
+    ],
+    [
+     1.0,
+     "No. About fifty-eight ninety lands.",
+     0,
+     "No. About A$5,890 lands."
+    ],
+    [
+     1.0,
+     "Even after July's tax cut. Here's the cut.",
+     0,
+     "After July's tax cut. Here's why."
+    ]
+   ],
+   "min": 3.5,
+   "dream": "A$7,500 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 7500,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Income tax",
+     "note": "2026-27, 15% then 30%",
+     "amount": -1460,
+     "icon": "shield"
+    },
+    {
+     "label": "Medicare levy",
+     "note": "2% of income",
+     "amount": -150,
+     "icon": "coin",
+     "line": 3,
+     "delay": 1.0
+    }
+   ],
+   "follow_banner": {
+    "line": 2,
+    "text": "Part 16 next"
+   },
+   "lines": [
+    [
+     1.0,
+     "Income tax: fourteen sixty a month.",
+     0,
+     "A$1,460: income tax."
+    ],
+    [
+     1.0,
+     "The first band fell to fifteen percent in July. Saves you twenty-two dollars a month.",
+     0,
+     "15% band now. A$22 a month saved."
+    ],
+    [
+     1.0,
+     "Part sixteen next. Follow.",
+     0,
+     "Part 16 next."
+    ],
+    [
+     1.0,
+     "Medicare levy one fifty. Sixteen ten gone.",
+     0,
+     "A$150 Medicare. A$1,610 gone."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Keep 79%: *fair*?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Part 16",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "You keep about seventy-nine percent. Fair? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

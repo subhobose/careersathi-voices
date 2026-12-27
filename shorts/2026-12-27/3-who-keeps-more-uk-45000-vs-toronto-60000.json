@@ -1,0 +1,103 @@
+{
+ "title": "£45,000 in the UK or C$60,000 in Toronto: who keeps more?",
+ "series": "WHO KEEPS MORE? No. 3",
+ "series_color": "cyan",
+ "room": "kitchen",
+ "slides": [
+  {
+   "kind": "barrace",
+   "head": "% OF PAY YOU KEEP",
+   "rows": [
+    {
+     "code": "TORONTO",
+     "col": "red",
+     "amount": "C$60,000",
+     "sub": "C$3,968 a month",
+     "pct": 79.4,
+     "line": 1
+    },
+    {
+     "code": "UK",
+     "col": "navy",
+     "amount": "£45,000",
+     "sub": "£2,993 a month",
+     "pct": 79.8,
+     "line": 2
+    },
+    {
+     "code": "UK + LOAN",
+     "col": "orange",
+     "amount": "£45,000",
+     "sub": "£2,876, Plan 2 loan",
+     "pct": 76.7,
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "STUDENT LOAN? TORONTO WINS"
+   },
+   "foot": "Single. UK 2026-27 (GOV.UK). Ontario, CRA tables Jan 2027.",
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 4 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     1.0,
+     "Forty-five K in the UK, or sixty K in Toronto?",
+     0,
+     "£45,000 UK or C$60,000 Toronto?"
+    ],
+    [
+     1.05,
+     "Toronto keeps seventy-nine point four percent.",
+     0.05,
+     "Toronto: 79.4% lands."
+    ],
+    [
+     1.05,
+     "The UK: seventy-nine point eight. By a hair.",
+     0.05,
+     "UK: 79.8%. By a hair."
+    ],
+    [
+     1.05,
+     "But most UK graduates repay a student loan.",
+     0.05,
+     "But: the student loan."
+    ],
+    [
+     1.05,
+     "Who keeps more, number four next. Follow."
+    ],
+    [
+     1.05,
+     "Add a Plan two loan: seventy-six point seven.",
+     0.05,
+     "With Plan 2: 76.7%."
+    ],
+    [
+     1.05,
+     "With a loan, Toronto wins. Which would you take?",
+     0.05,
+     "With a loan, Toronto wins."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Where would *you* work?",
+   "sub": "Comment UK or TORONTO",
+   "follow": "Next: Who keeps more? No. 4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.05,
+     "UK or Toronto? Comment one."
+    ]
+   ]
+  }
+ ]
+}
