@@ -67,3 +67,14 @@ Comment A or B.
 **YouTube title:** ₹15 lakh with variable or ₹14 lakh fixed?
 **YouTube description:** After tax (new regime FY 2026-27): A keeps ₹12.00 lakh with no bonus, ₹14.03 lakh with full bonus; B keeps ₹13.18 lakh. A wins only above ₹2 lakh of variable paid.
 #shorts #variablepay #ctc #salaryindia #joboffer #india #incometax #salary #careeradvice
+
+## Buffer drafts (all drafts, nothing scheduled)
+| No. | Platform | Post id | dueAt (UTC) |
+|---|---|---|---|
+| 1 | Instagram | 6b30965008ffecf39ec4e4a2 | 2026-12-28 18:30 |
+| 2 | Instagram | 6b3096513b7750b7ea4cadb6 | 2026-12-29 00:00 |
+| 3 | Instagram | 6b3096526a8dfd2bf7878742 | 2026-12-29 02:30 |
+| 4 | Instagram | 6b309652c0bef71c690e2904 | 2026-12-29 06:30 |
+| 5 | Instagram | 6b3096533b7750b7ea4cadfa | 2026-12-29 14:00 |
+| 1 | YouTube | 6b309653c0bef71c690e2906 | 2026-12-31 13:30 |
+| 5 | YouTube | 6b3096537c55a0d32576a377 | 2027-01-01 13:30 |
