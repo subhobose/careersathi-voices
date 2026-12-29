@@ -43,3 +43,5 @@ Comment your CTC.
 | 2 India 18 LPA | Instagram | 6b33381d2e0f5d2fa05346ba | 2026-12-30 06:30 |
 | 1 Dallas vs Chicago | YouTube | 6b33381d4d86a6890eb828c3 | 2027-01-02 13:30 |
 | 2 India 18 LPA | YouTube | 6b33381d4d86a6890eb828c4 | 2027-01-03 13:30 |
+
+Scheduled 2026-12-29 04:34 UTC on the user's "Schedule all 4" (04:34 UTC): the 4 Instagram posts above, status scheduled, no errors. UK, Toronto and Sydney drafts and the YouTube drafts left unscheduled.
