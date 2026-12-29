@@ -33,3 +33,13 @@ Comment your CTC.
 **YouTube title:** 18 LPA: what lands each month in Hyderabad
 **YouTube description:** About ₹1,05,474 a month lands from 18 LPA after variable pay, PF, gratuity, ₹7,718 income tax (new regime FY 2026-27) and professional tax. Example, basic 50% of CTC.
 #shorts #inhandsalary #ctc #salaryindia #hyderabad #india #incometax #salary #careeradvice
+
+## Buffer drafts (all drafts, nothing scheduled)
+| Reel | Platform | Post id | dueAt (UTC) |
+|---|---|---|---|
+| India variable vs fixed (Dec 27) | Instagram | 6b3096533b7750b7ea4cadfa | 2026-12-29 14:00 |
+| US electrician (Dec 27, moved) | Instagram | 6b3096513b7750b7ea4cadb6 | 2026-12-29 18:30 |
+| 1 Dallas vs Chicago | Instagram | 6b33381cf01cea63a0d30eee | 2026-12-30 00:00 |
+| 2 India 18 LPA | Instagram | 6b33381d2e0f5d2fa05346ba | 2026-12-30 06:30 |
+| 1 Dallas vs Chicago | YouTube | 6b33381d4d86a6890eb828c3 | 2027-01-02 13:30 |
+| 2 India 18 LPA | YouTube | 6b33381d4d86a6890eb828c4 | 2027-01-03 13:30 |
