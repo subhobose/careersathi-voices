@@ -61,3 +61,5 @@
 - 2026-12-27 Who keeps more No. 3: UK £45,000 79.8% (76.7% with Plan 2 loan) vs Toronto C$60,000 79.4%
 - 2026-12-27 Part 15: A$90,000 Sydney, A$5,890 a month after the 2026-27 tax cut (Australia)
 - 2026-12-27 This or That No. 6: ₹15L with 20% variable vs ₹14L fixed, A wins only above ₹2L paid (India)
+- 2026-12-29 Which pays more No. 6: $70,000 Dallas vs $75,000 Chicago, Dallas keeps $50 more a year (US)
+- 2026-12-29 Part 15: 18 LPA Hyderabad, ₹1,05,474 a month in hand, income tax ₹7,718 (India)

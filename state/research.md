@@ -254,3 +254,16 @@ Today's plan (5 salary reveals, 5 angles; slots from 18:30 UTC Dec 28 to 14:00 U
 5. 14:00 UTC This or That No. 6, India: ₹15L with ₹3L variable vs ₹14L fixed; B keeps ₹13.18L, A ₹12.00-14.03L; A wins only above ₹2L of variable paid. Hooks: "₹15L with variable or ₹14L fixed?" / "Your variable may never come." Share target: a friend comparing offers.
 Checked against past topics: no repeats; closest ruled out: Who keeps more No. 1 (UK vs US $80,000 Texas vs India, Dec 16), so today's US Reel is a named job and the comparison is UK vs Canada; Which pays more No. 3 (20 to 30 LPA hike, Dec 21) vs today's UK raise; ₹12.75 vs ₹13.75 lakh (Dec 28) vs today's variable pay.
 Quality pass 2026-12-27 (a frame 0 salary with currency and place, b hook <=9 words at 0 s, c take-home lands last, d loop line, e 20-30 s and no warnings, f figures checked today, g caption line 1 and one-word comment): 1 UK pass (24.4 s); 2 US pass (24.2 s); 3 UK/Canada pass (22.7 s); 4 Australia pass (24.1 s); 5 India pass (24.2 s, column heads shortened to fit).
+
+## 2026-12-29
+- Audience: India and US only, the user's words in the career-sathi chat on 2026-12-28 ("Okay stick to India and US. And plan the 30 days"). The 30-day plan itself is not approved, so the daily rules otherwise stand.
+- Illinois 2026: flat 4.95%, exemption $2,925 (illinoiscomptroller.gov Payroll Bulletin 1-26; tax.illinois.gov IL-700-T 2026). Federal 2026 single brackets and $16,100 standard deduction (irs.gov, checked 2026-12-27); FICA 7.65% (irs.gov Topic 751); Texas no personal income tax (findlaw.com).
+- India FY 2026-27 new regime slabs unchanged (businesstoday.in, cleartax.in, checked 2026-12-25); 18 LPA taxable ₹13,93,710 after employer PF, gratuity, variable and ₹75,000; tax ₹92,619 a year with cess.
+Today's plan (4 Reels, India and US; slots 14:00 and 18:30 UTC Dec 29, 00:00 and 06:30 UTC Dec 30):
+1. 14:00 This or That No. 6 India variable vs fixed (Dec 27 draft).
+2. 18:30 What a job really pays No. 2 US electrician (Dec 27 draft, moved).
+3. 00:00 Which pays more No. 6: $70,000 Dallas vs $75,000 Chicago; Dallas keeps $58,075, Chicago $58,025. Hooks: "$70K Dallas or $75K Chicago?" / "$5,000 more pay, $50 less." Share target: a friend weighing a move.
+4. 06:30 Part 15: 18 LPA Hyderabad, ₹1,05,474 in hand, tax ₹7,718 a month. Hooks: "18 LPA. ₹1.5 lakh a month?" / "This time, income tax bites." Share target: a friend with a new offer.
+Next: Which pays more No. 7 and Part 16 (India or US) on 2026-12-30.
+Checked against past topics: no repeats; closest ruled out: Who keeps more No. 1 ($80,000 Texas vs UK vs India, Dec 16), today's is two US states at different salaries; 12 LPA (Dec 7) and 15 LPA in-hand vs today's 18 LPA, where tax starts.
+Quality pass 2026-12-29: 1 Dallas vs Chicago pass (22.9 s, answer 3.2 s, winner text shortened to fit); 2 India 18 LPA pass (22.8 s, answer 2.7 s).

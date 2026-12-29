@@ -1,0 +1,105 @@
+{
+ "title": "$70,000 in Dallas or $75,000 in Chicago?",
+ "series": "WHICH PAYS MORE? No. 6",
+ "series_color": "indigo",
+ "currency": "$",
+ "room": "store",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "$70,000",
+    "col": "orange"
+   },
+   "right": {
+    "head": "$75,000",
+    "col": "blue"
+   },
+   "rows": [
+    {
+     "left": "Dallas, Texas",
+     "right": "Chicago",
+     "mark": "none",
+     "line": 0
+    },
+    {
+     "left": "State tax: $0",
+     "right": "State tax: $297",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Lands: $4,840",
+     "right": "Lands: $4,835",
+     "mark": "left",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "DALLAS WINS BY $50 A YEAR"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 7 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Seventy K in Dallas, or seventy-five in Chicago?",
+     0,
+     "$70K Dallas or $75K Chicago?"
+    ],
+    [
+     1.0,
+     "Chicago pays four seventeen more a month.",
+     0.05,
+     "On paper: +$417 a month."
+    ],
+    [
+     1.0,
+     "But Illinois takes four point nine five. Texas, zero.",
+     0.05,
+     "Illinois 4.95%. Texas 0%."
+    ],
+    [
+     1.0,
+     "Pause and guess who keeps more.",
+     0.05
+    ],
+    [
+     1.0,
+     "Which pays more, number seven next. Follow.",
+     0,
+     "No. 7 next. Follow."
+    ],
+    [
+     1.0,
+     "Dallas lands forty-eight forty. Chicago, forty-eight thirty-five.",
+     0.05,
+     "Lands: $4,840 vs $4,835."
+    ],
+    [
+     1.0,
+     "Five thousand more salary, fifty dollars less a year.",
+     0.05,
+     "$5K more pay, $50 less."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Dallas or *Chicago*?",
+   "sub": "Comment DALLAS or CHICAGO",
+   "follow": "Next: Which pays more? No. 7",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Dallas or Chicago? Comment it."
+    ]
+   ]
+  }
+ ]
+}
