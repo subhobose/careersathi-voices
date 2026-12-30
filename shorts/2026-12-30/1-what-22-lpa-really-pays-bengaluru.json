@@ -1,0 +1,58 @@
+{
+ "title": "What 22 LPA really pays each month",
+ "series": "WHAT YOUR SALARY REALLY PAYS: PART 16",
+ "series_color": "teal",
+ "currency": "₹",
+ "room": "library",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "drop",
+   "company": "Koramangala Cloud Pvt Ltd",
+   "title": "OFFER LETTER",
+   "rows": [["Role", "Senior Developer"], ["Location", "Bengaluru"]],
+   "ctc": "₹22,00,000",
+   "guess": "₹1,83,333 a month?",
+   "guess_at": 0.9,
+   "start": 183333,
+   "real": 125909,
+   "answer_line": 1,
+   "lines": [
+    [0.95, "Twenty-two L P A. One eighty-three thousand a month?", 0, "22 LPA. ₹1.83 lakh a month?"],
+    [0.95, "No. About one lakh twenty-six thousand in hand.", 0, "No. About ₹1,25,900 in hand."],
+    [0.95, "Here's where the twenty percent slab hits.", 0, "Here's where the 20% slab hits."]
+   ],
+   "min": 4.2,
+   "dream": "₹1,83,333 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 183333,
+   "end_label": "Your real in-hand",
+   "rows": [
+    {"label": "Variable pay", "note": "10%, paid only if targets are met", "amount": -18333, "icon": "target"},
+    {"label": "PF, both sides", "note": "12% of basic: yours + company's", "amount": -22000, "icon": "piggy"},
+    {"label": "Income tax", "note": "New regime: 20% slab above ₹16 lakh", "amount": -12482, "icon": "shield"},
+    {"label": "Gratuity", "note": "Only if you stay 5 years", "amount": -4409, "icon": "hourglass", "line": 4},
+    {"label": "Professional tax", "note": "₹200 a month in Karnataka", "amount": -200, "icon": "coin", "line": 4, "delay": 1.3}
+   ],
+   "follow_banner": {"line": 3, "text": "Part 17 next"},
+   "lines": [
+    [0.95, "Eighteen thousand is variable pay.", 0, "₹18,333 is variable pay."],
+    [0.95, "Twenty-two thousand goes to P F, both sides.", 0, "₹22,000 goes to PF, both sides."],
+    [0.95, "Income tax: twelve and a half thousand a month.", 0, "Income tax: ₹12,482 a month."],
+    [0.95, "Part seventeen next. Follow.", 0, "Part 17 next. Follow."],
+    [0.95, "Gratuity needs five years. Plus two hundred tax."]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "What's *your* CTC?",
+   "sub": "Comment it below",
+   "follow": "Next: Part 17",
+   "follow_sub": "Follow so you catch it",
+   "lines": [[0.95, "You keep about sixty-nine percent. Your CTC? Comment it.", 0, "You keep ~69%. Your CTC?"]]
+  }
+ ]
+}

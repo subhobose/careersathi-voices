@@ -267,3 +267,16 @@ Today's plan (4 Reels, India and US; slots 14:00 and 18:30 UTC Dec 29, 00:00 and
 Next: Which pays more No. 7 and Part 16 (India or US) on 2026-12-30.
 Checked against past topics: no repeats; closest ruled out: Who keeps more No. 1 ($80,000 Texas vs UK vs India, Dec 16), today's is two US states at different salaries; 12 LPA (Dec 7) and 15 LPA in-hand vs today's 18 LPA, where tax starts.
 Quality pass 2026-12-29: 1 Dallas vs Chicago pass (22.9 s, answer 3.2 s, winner text shortened to fit); 2 India 18 LPA pass (22.8 s, answer 2.7 s).
+
+## 2026-12-30
+- Routine changed 2026-12-29: India and US only; new types beside salary Reels (3 Reels a day: 1 new type).
+- California: all earned, unused vacation paid at final rate in the final paycheck; no use-it-or-lose-it (dir.ca.gov DLSE vacation FAQ). Texas: no Texas or federal law requires payout; written policy decides (efte.twc.texas.gov, Vacation and Sick Leave).
+- BLS OOH: software developers median $135,980, May 2025 (bls.gov). Federal 2026 single brackets: 24% above $105,700 (irs.gov, checked 2026-12-27).
+- India FY 2026-27 new regime: 20% slab ₹16-20 lakh (businesstoday.in, cleartax.in, checked 2026-12-25); Karnataka professional tax ₹200 a month (₹300 in February).
+Today's plan (3 Reels):
+1. 14:00 UTC Part 16, 22 LPA Bengaluru: ₹1,25,909 in hand, tax ₹12,482 (20% slab). Hooks: "22 LPA. ₹1.83 lakh a month?" / "Here's where the 20% slab hits." Share: a friend with a Bengaluru offer.
+2. 00:00 UTC Money you're owed No. 1: 12 unused PTO days on $90,000 = $4,154; California must pay, Texas only by policy. Hooks: "Quitting with 12 PTO days left?" / "Texas? Pause and guess." Share: a friend about to quit.
+3. 02:30 UTC What a job really pays No. 3: US software developer $135,980 in Austin, $8,684 a month (77%). Hooks: "$135,980. What lands?" / "24% bracket. Here's the cut." Share: a friend in tech.
+Next: Part 17 (India), Money you're owed No. 2, What a job really pays No. 4, Which pays more No. 7.
+Checked against past topics: no repeats; closest ruled out: UK final pay (Nobody tells you No. 4, Dec 25), today's is US state law on PTO; 25 LPA (Part 8, Dec 17) vs 22 LPA with the 20% slab angle; US nurse Florida (Part 9) vs software developer.
+Quality pass 2026-12-30: 1 India pass (24.0 s, answer 3.1 s); 2 PTO pass (20.9 s, answer 2.4 s, winner text shortened); 3 US developer pass (24.1 s, answer 3.1 s, lines shortened from 25.4 s).

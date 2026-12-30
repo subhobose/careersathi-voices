@@ -1,0 +1,137 @@
+{
+ "title": "US software developer, $135,980: what lands in Austin",
+ "series": "WHAT A JOB REALLY PAYS: No. 3",
+ "series_color": "brown",
+ "currency": "$",
+ "room": "cafe",
+ "slides": [
+  {
+   "kind": "offer",
+   "opener": "envelope",
+   "company": "Hill Country Software Inc.",
+   "title": "OFFER LETTER",
+   "rows": [
+    [
+     "Role",
+     "Software Developer"
+    ],
+    [
+     "Location",
+     "Austin, Texas"
+    ]
+   ],
+   "ctc": "$135,980",
+   "ctc_label": "Yearly, US median",
+   "guess": "$11,332 a month?",
+   "guess_at": 0.9,
+   "start": 11332,
+   "real": 8684,
+   "answer_line": 1,
+   "board_label": "a month, take-home",
+   "lines": [
+    [
+     1.0,
+     "Software developer, one thirty-six K in Austin.",
+     0,
+     "$135,980. What lands?"
+    ],
+    [
+     1.0,
+     "Eleven thousand a month. About eighty-six eighty-four lands.",
+     0,
+     "$11,332 a month. About $8,684 lands."
+    ],
+    [
+     1.0,
+     "The twenty-four percent bracket bites. Here's the cut.",
+     0,
+     "24% bracket. Here's the cut."
+    ]
+   ],
+   "min": 3.0,
+   "dream": "$11,332 a month!"
+  },
+  {
+   "kind": "breakdown",
+   "label": "Lands in your bank each month",
+   "start": 11332,
+   "end_label": "Your real take-home",
+   "rows": [
+    {
+     "label": "Federal income tax",
+     "note": "2026, single, top rate 24%",
+     "amount": -1781,
+     "icon": "shield"
+    },
+    {
+     "label": "Social Security",
+     "note": "6.2% of pay",
+     "amount": -703,
+     "icon": "piggy"
+    },
+    {
+     "label": "Medicare",
+     "note": "1.45% of pay",
+     "amount": -164,
+     "icon": "coin",
+     "line": 4
+    },
+    {
+     "label": "Texas income tax",
+     "note": "None on wages",
+     "amount": 0,
+     "icon": "target",
+     "line": 4,
+     "delay": 1.3
+    }
+   ],
+   "follow_banner": {
+    "line": 3,
+    "text": "No. 4 next"
+   },
+   "lines": [
+    [
+     0.95,
+     "Federal tax: seventeen eighty-one a month.",
+     0,
+     "Federal tax: $1,781 a month."
+    ],
+    [
+     0.95,
+     "Social Security: seven oh three.",
+     0,
+     "Social Security: $703."
+    ],
+    [
+     0.95,
+     "That's two thousand six forty-eight gone.",
+     0,
+     "$2,648 gone each month."
+    ],
+    [
+     0.95,
+     "Number four next. Follow.",
+     0,
+     "No. 4 next. Follow."
+    ],
+    [
+     0.95,
+     "Medicare one sixty-four. Texas takes nothing."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Is keeping *77%* fair?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: What a job really pays No. 4",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "You keep about seventy-seven percent. Fair? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}

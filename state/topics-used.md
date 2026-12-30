@@ -63,3 +63,6 @@
 - 2026-12-27 This or That No. 6: ₹15L with 20% variable vs ₹14L fixed, A wins only above ₹2L paid (India)
 - 2026-12-29 Which pays more No. 6: $70,000 Dallas vs $75,000 Chicago, Dallas keeps $50 more a year (US)
 - 2026-12-29 Part 15: 18 LPA Hyderabad, ₹1,05,474 a month in hand, income tax ₹7,718 (India)
+- 2026-12-30 Part 16: 22 LPA Bengaluru, ₹1,25,909 a month in hand, tax ₹12,482 at the 20% slab (India)
+- 2026-12-30 Money you're owed No. 1: unused PTO, 12 days on $90,000 = $4,154, California must pay, Texas by policy (US)
+- 2026-12-30 What a job really pays No. 3: US software developer $135,980, $8,684 a month in Austin (US)

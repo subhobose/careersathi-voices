@@ -1,0 +1,105 @@
+{
+ "title": "Quitting? Your unused PTO in California vs Texas",
+ "series": "MONEY YOU'RE OWED No. 1",
+ "series_color": "maroon",
+ "currency": "$",
+ "room": "home",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {
+    "head": "CA: $4,154",
+    "col": "green"
+   },
+   "right": {
+    "head": "TX: $0?",
+    "col": "orange"
+   },
+   "rows": [
+    {
+     "left": "12 unused days",
+     "right": "12 unused days",
+     "mark": "none",
+     "line": 1
+    },
+    {
+     "left": "Paid out by law",
+     "right": "Only if policy says",
+     "mark": "left",
+     "line": 2
+    },
+    {
+     "left": "Can't expire",
+     "right": "Can expire",
+     "mark": "left",
+     "line": 5
+    }
+   ],
+   "winner": {
+    "line": 6,
+    "text": "CHECK YOUR POLICY FIRST"
+   },
+   "follow_banner": {
+    "line": 4,
+    "text": "No. 2 next",
+    "until": 6
+   },
+   "lines": [
+    [
+     0.95,
+     "Quitting with twelve days of P T O left?",
+     0,
+     "Quitting with 12 PTO days left?"
+    ],
+    [
+     1.0,
+     "On ninety thousand a year, that's forty-one fifty-four.",
+     0.05,
+     "On $90,000: $4,154."
+    ],
+    [
+     1.0,
+     "California must pay it in your final check.",
+     0.05,
+     "California: must pay it out."
+    ],
+    [
+     1.0,
+     "Texas? Pause and guess.",
+     0.05
+    ],
+    [
+     1.0,
+     "Money you're owed, number two next. Follow.",
+     0,
+     "No. 2 next. Follow."
+    ],
+    [
+     1.0,
+     "Texas law doesn't require it. Your written policy decides.",
+     0.05,
+     "Texas: your policy decides."
+    ],
+    [
+     1.0,
+     "No policy promise, it can be zero.",
+     0.05,
+     "No promise? It can be $0."
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Did *your* PTO get paid out?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: Money you're owed No. 2",
+   "follow_sub": "Follow so you catch it",
+   "lines": [
+    [
+     1.0,
+     "Was your PTO paid when you left? Yes or no?"
+    ]
+   ]
+  }
+ ]
+}
