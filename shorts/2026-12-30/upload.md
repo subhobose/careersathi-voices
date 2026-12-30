@@ -45,3 +45,12 @@ Comment YES or NO.
 **YouTube title:** Software developer, $135,980: what lands in Austin
 **YouTube description:** US median software developer pay $135,980 (BLS, May 2025): about $8,684 a month lands in Texas after federal tax, Social Security and Medicare (2026, single).
 #shorts #softwaredeveloper #techjobs #takehomepay #austin #texas #usa #salary #personalfinance
+
+## Buffer drafts (all drafts, nothing scheduled)
+| Reel | Platform | Post id | dueAt (UTC) |
+|---|---|---|---|
+| 1 India 22 LPA | Instagram | 6b348988816c717eb7768f5a | 2026-12-30 14:00 |
+| 2 Unused PTO CA vs TX | Instagram | 6b34898928bd8daa7427149c | 2026-12-31 00:00 |
+| 3 US software developer | Instagram | 6b348989816c717eb7768f6c | 2026-12-31 02:30 |
+| 2 Unused PTO CA vs TX | YouTube | 6b34898928bd8daa7427149e | 2027-01-04 13:30 |
+| 1 India 22 LPA | YouTube | 6b34898a131484acae5212ee | 2027-01-05 13:30 |
