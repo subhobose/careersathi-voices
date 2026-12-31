@@ -1,0 +1,38 @@
+{
+ "title": "High school vs bachelor's degree: the pay gap in 2025",
+ "series": "BY THE NUMBERS No. 1",
+ "series_color": "red",
+ "currency": "$",
+ "room": "lobby",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {"head": "$966 A WEEK", "col": "orange"},
+   "right": {"head": "$1,578 A WEEK", "col": "blue"},
+   "rows": [
+    {"left": "High school", "right": "Bachelor's", "mark": "none", "line": 1},
+    {"left": "$50,232 a year", "right": "$82,056 a year", "mark": "right", "line": 2},
+    {"left": "Jobless: 4.3%", "right": "Jobless: 2.8%", "mark": "right", "line": 5}
+   ],
+   "winner": {"line": 6, "text": "DEGREE: +$31,824 A YEAR"},
+   "follow_banner": {"line": 4, "text": "No. 2 next", "until": 6},
+   "lines": [
+    [0.95, "Nine sixty-six a week, or fifteen seventy-eight?", 0, "$966 or $1,578 a week?"],
+    [1.0, "That's the 2025 US median, high school versus a bachelor's.", 0.05, "US median, 2025."],
+    [1.0, "Over a year: fifty thousand, or eighty-two thousand.", 0.05, "$50,232 vs $82,056 a year."],
+    [1.0, "Pause and guess the gap.", 0.05],
+    [1.0, "By the numbers, number two next. Follow.", 0, "No. 2 next. Follow."],
+    [1.0, "Graduates were also less likely to be jobless.", 0.05, "Jobless: 4.3% vs 2.8%."],
+    [1.0, "Thirty-one thousand eight hundred a year. Source: B L S.", 0.05, "+$31,824 a year. BLS."]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "Is a degree *worth* it?",
+   "sub": "Comment YES or NO",
+   "follow": "Next: By the numbers No. 2",
+   "follow_sub": "Follow so you catch it",
+   "lines": [[1.0, "Is a degree worth it? Yes or no?"]]
+  }
+ ]
+}

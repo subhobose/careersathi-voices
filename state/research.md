@@ -280,3 +280,15 @@ Today's plan (3 Reels):
 Next: Part 17 (India), Money you're owed No. 2, What a job really pays No. 4, Which pays more No. 7.
 Checked against past topics: no repeats; closest ruled out: UK final pay (Nobody tells you No. 4, Dec 25), today's is US state law on PTO; 25 LPA (Part 8, Dec 17) vs 22 LPA with the 20% slab angle; US nurse Florida (Part 9) vs software developer.
 Quality pass 2026-12-30: 1 India pass (24.0 s, answer 3.1 s); 2 PTO pass (20.9 s, answer 2.4 s, winner text shortened); 3 US developer pass (24.1 s, answer 3.1 s, lines shortened from 25.4 s).
+
+## 2026-12-31
+- Style: old cartoon style (the user's "Go back to old style", main chat 2026-12-30 05:40 UTC); routine file unchanged since 2026-12-29.
+- BLS Education pays 2025 (bls.gov/emp/tables/unemployment-earnings-education.htm): median weekly earnings high school $966, some college $1,062, associate's $1,135, bachelor's $1,578, master's $1,876; unemployment 4.3% vs 2.8%; 2025 values are 11-month averages without October.
+- Ruled out today: a Camry on $60,000 under the 20/4/10 rule (toyota.com showed $29,300 base MSRP, but the copy's date was unknown, so the price could not be confirmed for today; Fed G.19 60-month new-car rate 7.54%, Q3 2026, released 2026-12-07).
+- India 8 LPA and 12 LPA in hand from the Part 14 (Dec 27) and Dec 7 assumptions; both under the ₹12 lakh 87A rebate.
+Today's plan (5 Reels: 3 moved Dec 30 drafts + 2 new):
+1. 14:00 UTC Which pays more No. 7: 8 to 12 LPA switch, +₹33,333 on paper, +₹25,198 lands. Hooks: "8 to 12 LPA. Guess what lands." / "Both: zero income tax." Share: a friend who's switching.
+2. 18:30 UTC By the numbers No. 1: $966 vs $1,578 a week, $31,824 a year (BLS 2025). Hooks: "$966 or $1,578 a week?" / "Pause and guess the gap." Share: a friend deciding on college.
+Next: Which pays more No. 8, By the numbers No. 2, Part 17, Money you're owed No. 2.
+Checked against past topics: no repeats; closest ruled out: 20 to 30 LPA hike (Which pays more No. 3, Dec 21), today's is a tax-free switch below the rebate line; no-degree jobs list (69 views), today's has the money payoff.
+Quality pass 2026-12-31: 1 India pass (22.3 s, answer 3.3 s); 2 US pass (23.1 s, answer 3.0 s).

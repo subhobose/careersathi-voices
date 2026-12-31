@@ -1,0 +1,38 @@
+{
+ "title": "8 LPA to 12 LPA: how much of the jump lands?",
+ "series": "WHICH PAYS MORE? No. 7",
+ "series_color": "magenta",
+ "currency": "₹",
+ "room": "pfoffice",
+ "slides": [
+  {
+   "kind": "versus",
+   "left": {"head": "8 LPA", "col": "blue"},
+   "right": {"head": "12 LPA", "col": "green"},
+   "rows": [
+    {"left": "₹66,667 a month", "right": "₹1,00,000 a month", "mark": "right", "line": 1},
+    {"left": "Income tax: ₹0", "right": "Income tax: ₹0", "mark": "none", "line": 2},
+    {"left": "Lands: ₹50,197", "right": "Lands: ₹75,395", "mark": "right", "line": 5}
+   ],
+   "winner": {"line": 6, "text": "+₹25,198 OF ₹33,333 LANDS"},
+   "follow_banner": {"line": 4, "text": "No. 8 next", "until": 6},
+   "lines": [
+    [0.95, "Switching from eight to twelve L P A. Guess what lands.", 0, "8 to 12 LPA. Guess what lands."],
+    [1.0, "On paper, thirty-three thousand more a month.", 0.05, "On paper: +₹33,333 a month."],
+    [1.0, "And both still pay zero income tax.", 0.05, "Both: zero income tax."],
+    [1.0, "Pause and guess the real jump.", 0.05],
+    [1.0, "Which pays more, number eight next. Follow.", 0, "No. 8 next. Follow."],
+    [1.0, "In your bank: fifty thousand, then seventy-five thousand.", 0.05, "Lands: ₹50,197 vs ₹75,395."],
+    [1.0, "Twenty-five thousand lands. PF and variable take the rest.", 0.05, "PF and variable take the rest."]
+   ]
+  },
+  {
+   "kind": "cta",
+   "question": "How much was *your* last jump?",
+   "sub": "Comment it in LPA",
+   "follow": "Next: Which pays more? No. 8",
+   "follow_sub": "Follow so you catch it",
+   "lines": [[1.0, "Your last switch? Comment it in L P A."]]
+  }
+ ]
+}

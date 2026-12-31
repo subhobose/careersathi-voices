@@ -66,3 +66,5 @@
 - 2026-12-30 Part 16: 22 LPA Bengaluru, ₹1,25,909 a month in hand, tax ₹12,482 at the 20% slab (India)
 - 2026-12-30 Money you're owed No. 1: unused PTO, 12 days on $90,000 = $4,154, California must pay, Texas by policy (US)
 - 2026-12-30 What a job really pays No. 3: US software developer $135,980, $8,684 a month in Austin (US)
+- 2026-12-31 Which pays more No. 7: 8 to 12 LPA switch, +₹25,198 of +₹33,333 lands, both tax-free (India)
+- 2026-12-31 By the numbers No. 1: high school $966 vs bachelor's $1,578 a week, $31,824 a year, BLS 2025 (US)
