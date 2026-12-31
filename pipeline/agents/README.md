@@ -63,3 +63,4 @@ against the 3 closest library videos. Quinn's final look is a fresh session that
 - 2026-12-31: 3 new videos a day, each as a Reel and a Short (user: "Start at 3").
 - 2026-12-31: all posting through Buffer, both platforms.
 - 2026-12-31: anime look, story-first, global by default.
+- 2026-12-31: PC can stay on 10 PM-6 AM (user: "Yes, it can"). Scheduled task and sleep settings still need the user's yes in phase 5.
