@@ -43,6 +43,6 @@
  "render": {
   "drawings": 16,
   "clips": 7,
-  "clip_minutes_on_the_pc": 42
+  "clip_minutes_including_queue_time": 42
  }
 }
