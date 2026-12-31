@@ -16,7 +16,7 @@ Status: design only (2026-12-31). Nothing here runs on a schedule, posts, or rep
 | vik | Vik | Voice | PC | `voice.wav`, `words.json` |
 | edi | Edi | Editor | PC | `final.mp4`, `cover.png` |
 | quinn | Quinn | QA | PC checks, cloud review | `qa.json` |
-| pablo | Pablo | Publisher | PC script | `publish.json` (direct posts after the user's yes) |
+| pablo | Pablo | Publisher | cloud | `publish.json` (Buffer draft ids; schedules only after the user's yes) |
 
 ## Job folder contract
 
