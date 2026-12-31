@@ -52,3 +52,9 @@ then the part is parked and Pia swaps in the next topic. The bar is a library of
 over 5M views (first frame, hook, cuts per 10 s, captions, payoff timing, loop). Scripts must score 8/10
 against the 3 closest library videos. Quinn's final look is a fresh session that did not make the video.
 `status.json` keeps `rounds` and the last send-back reason.
+
+## Usage rules (user, 2026-12-31)
+- The cloud agents (Pia, Sam, Wren, Faraz, Ada, Pablo) run in one scheduled session per night, not one each.
+- Send-backs stop after 2 rounds; the part is parked.
+- Sam reuses state/viral-library.md nightly and refreshes it only on the Monday research run.
+- PC stages are plain scripts; a Claude session on the PC only steps in on a failure.
