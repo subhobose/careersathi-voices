@@ -1,0 +1,48 @@
+{
+ "job": "reel-entry-level-bar-us",
+ "agent": "quinn",
+ "checked_at": "2026-12-31T23:14:23Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 31.57,
+  "loudness_lufs": -14.1,
+  "peak_dbfs": -4.6
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and 18 frames of the final video",
+  "captions_readable_on_phone": "checked at 256 px wide",
+  "spoken_lines_match_script": "97% word match in an automatic transcript of the final mix; the only differences are its spelling of ZipRecruiter and one short word",
+  "numbers_match_script_and_factcheck": true
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [
+  {
+   "shot": 5,
+   "what": "clip",
+   "why": "a sheet of made-up scribbled text appeared behind the title"
+  },
+  {
+   "shot": 4,
+   "what": "edit",
+   "why": "the AI badge vanished halfway, so only the clean first half plays, forward then back"
+  }
+ ],
+ "known_small_flaws": [
+  "31.6 s instead of the planned 28 s, to keep Bit's natural pace",
+  "Bit's orange trim changes a little between shots",
+  "the paper stack in shot 3 fades out as it flies up"
+ ],
+ "render": {
+  "drawings": 16,
+  "clips": 7,
+  "clip_minutes_on_the_pc": 42
+ }
+}
