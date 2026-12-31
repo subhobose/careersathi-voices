@@ -10,3 +10,6 @@ Repo subhobose/careersathi-voices, branch claude/project-thread-sr0c59. Read pip
 6. Office board (CareerSaathi agent office page, if the db tool is available): agents and jobs with real times from `date -u`.
 
 Rules: free tools only; nothing spends money or goes past a free limit. Post, schedule or draft nothing in Buffer in this run. Parked jobs are listed in a short note at jobs/<today>/parked.md.
+
+## Office board (user 2026-12-31: "make sure it updates often without my approval")
+Writing to the CareerSaathi agent office page needs no approval. Every agent writes its desk (agents/<id>: state, doing, job, progress, updatedAt from `date -u`) whenever its state changes and at least every 5 minutes while working, and adds one event (events/<id>, with "at" as an ISO UTC time) for each finished step, send-back or park. Jobs move on the board (jobs/<id>: stage, note, updatedAt) at every stage change. Never write guessed or future times.

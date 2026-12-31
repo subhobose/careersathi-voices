@@ -4,3 +4,6 @@
 3. Push final.mp4, cover.png and qa.json for each passed job, set status to stage 7, by 6:00 AM.
 4. Update agents ani, vik, edi and quinn on the office board as you go.
 Nothing is posted or scheduled from the PC. Starting this run automatically each night needs a Windows scheduled task, which waits for the user's yes.
+
+## Office board (user 2026-12-31: "make sure it updates often without my approval")
+Writing to the CareerSaathi agent office page needs no approval. Every agent writes its desk (agents/<id>: state, doing, job, progress, updatedAt from `date -u`) whenever its state changes and at least every 5 minutes while working, and adds one event (events/<id>, with "at" as an ISO UTC time) for each finished step, send-back or park. Jobs move on the board (jobs/<id>: stage, note, updatedAt) at every stage change. Never write guessed or future times.
