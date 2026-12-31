@@ -1,0 +1,25 @@
+{
+ "job": "longform-ai-engineer",
+ "format": "youtube-longform",
+ "series": "Job Files",
+ "episode": 1,
+ "agent": "sam",
+ "made_at": "2026-12-31T21:40:00Z",
+ "user_ask": "one long-form video per job type: who hires, pay, how to prepare, interview questions, resume; anime look; same pipeline; like and subscribe ask; strong thumbnail",
+ "topic": "AI engineer",
+ "why": "LinkedIn Jobs on the Rise 2026: fastest-growing role in the US; the most searched AI career",
+ "audience": "global by default; US and India pay shown as named examples",
+ "target_length_s": [
+  420,
+  540
+ ],
+ "aspect": "16:9",
+ "sources": {
+  "levels_us": "https://www.levels.fyi/t/software-engineer/title/ai-engineer",
+  "levels_in": "https://www.levels.fyi/t/software-engineer/title/ai-engineer/locations/india.md",
+  "cbs": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+  "dice": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+  "penn": "https://careerservices.upenn.edu/blog/2026/06/25/45-ai-engineer-interview-questions-answers-2026-guide/",
+  "builtin": "https://builtin.com/articles/show-ai-skills-resume"
+ }
+}

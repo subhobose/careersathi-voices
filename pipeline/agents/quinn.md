@@ -13,3 +13,7 @@ be monetized, and the final product "must still demonstrate your creative vision
 5. Avoid a fake-expert feel: characters are clearly fictional cartoons and never present as a real person or a
    licensed adviser; money figures come with their source.
 A video that fails any line is sent back (to Sam for the story, Ada for the look) and never posted as is.
+
+
+## Long-form checks
+First 30 s states what the viewer gets; a new beat or visual change about every 20 to 30 s; chapter cards match the description; like + subscribe card and spoken ask present; thumbnail readable at 320 px; no reused keyframe.

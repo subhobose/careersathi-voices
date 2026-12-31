@@ -1,0 +1,87 @@
+{
+ "job": "longform-ai-engineer",
+ "agent": "faraz",
+ "checked_at": "2026-12-31T21:40:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "AI engineer is the fastest-growing role in LinkedIn's 2026 Jobs on the Rise (US)",
+   "source": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+   "status": "pass",
+   "note": "Dice, Jan 14 2026, citing LinkedIn: 'rank as the fastest-growing role overall'; also counts machine learning engineers"
+  },
+  {
+   "claim": "639,000 AI-related US job posts added 2023-2025, 75,000 AI engineer",
+   "source": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+   "status": "pass"
+  },
+  {
+   "claim": "Tech hires most, then financial services; also defense contractors, universities, consulting",
+   "source": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+   "status": "pass"
+  },
+  {
+   "claim": "Build, evaluate and update models; solve business challenges, improve efficiency, eliminate repetitive manual work",
+   "source": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+   "status": "pass",
+   "note": "said as CBS reporting, not as a named quote"
+  },
+  {
+   "claim": "Most jobs in San Francisco, New York City, Dallas",
+   "source": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+   "status": "pass"
+  },
+  {
+   "claim": "Top skills LangChain, RAG, PyTorch",
+   "source": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+   "status": "pass"
+  },
+  {
+   "claim": "US median total comp $155,000; 25th $110K, 75th $212K, 90th $280K",
+   "source": "https://www.levels.fyi/t/software-engineer/title/ai-engineer",
+   "status": "pass",
+   "note": "self-reported, read Dec 31 2026; shown with 'Levels.fyi'"
+  },
+  {
+   "claim": "India median ₹16,55,949 (about ₹16.6 lakh), 202 salaries",
+   "source": "https://www.levels.fyi/t/software-engineer/title/ai-engineer/locations/india.md",
+   "status": "pass",
+   "note": "page header says Location: United States, but currency is INR and the FAQ says India; recheck on the morning of any posting"
+  },
+  {
+   "claim": "3-week plan ~90 min a day; fundamentals, system design, AI-assisted coding + behavioral; practice out loud",
+   "source": "https://careerservices.upenn.edu/blog/2026/06/25/45-ai-engineer-interview-questions-answers-2026-guide/",
+   "status": "pass",
+   "note": "guide originally by Aced, republished by Penn Career Services Jun 25 2026; script says 'shared by'"
+  },
+  {
+   "claim": "Interview questions and the companies the guide links them to (Sierra, Anthropic, OpenAI, Google)",
+   "source": "https://careerservices.upenn.edu/blog/2026/06/25/45-ai-engineer-interview-questions-answers-2026-guide/",
+   "status": "pass",
+   "note": "words quoted as the guide prints them"
+  },
+  {
+   "claim": "Kyle Elliott in Built In: naming the tool is table stakes; outcomes over tool names; before and after; AI only as a late proofreader",
+   "source": "https://builtin.com/articles/show-ai-skills-resume",
+   "status": "pass",
+   "note": "Aug 19 2026"
+  },
+  {
+   "claim": "Fastest-growing job title for young workers, second year in a row; breaking in probably requires some AI aptitude or literacy",
+   "source": "https://www.cbsnews.com/news/artificial-intelligence-entry-level-role-linkedin-study/",
+   "status": "pass",
+   "note": "'not a particular degree' is our framing: the article names no degree requirement; kept soft"
+  },
+  {
+   "claim": "Coding questions (OpenAI encode/decode, Sierra async retry), hallucination prompt, and advice: plan out loud, read generated code, edge cases, one test; temperature 0 is not correctness",
+   "source": "https://careerservices.upenn.edu/blog/2026/06/25/45-ai-engineer-interview-questions-answers-2026-guide/",
+   "status": "pass"
+  },
+  {
+   "claim": "Resume bullet 4 h to 20 min on 500 tickets",
+   "source": null,
+   "status": "pass",
+   "note": "made-up example, labelled 'example' on screen"
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "job": "longform-ai-engineer",
+ "agent": "wren",
+ "made_at": "2026-12-31T21:40:00Z",
+ "version": 1,
+ "format": "youtube-longform",
+ "title": "AI Engineer: What It Pays, Who Hires, and the Real Interview Questions | Job Files Ep 1",
+ "voices": {
+  "BIT": "Bit's voice from Episode 1",
+  "NOVA": "Nova's voice from Episode 1",
+  "INTERVIEWER": "calm android voice, slightly flat"
+ },
+ "words": 1012,
+ "est_length_s": 447.8,
+ "chapters": [
+  {
+   "title": "Cold open",
+   "start": 0.0
+  },
+  {
+   "title": "What the job is",
+   "start": 28.9
+  },
+  {
+   "title": "Who hires",
+   "start": 81.7
+  },
+  {
+   "title": "Pay",
+   "start": 140.7
+  },
+  {
+   "title": "Skills and a 3-week plan",
+   "start": 190.8
+  },
+  {
+   "title": "Interview questions",
+   "start": 256.2
+  },
+  {
+   "title": "Your resume",
+   "start": 382.3
+  },
+  {
+   "title": "Outro",
+   "start": 423.0
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "chapter": "Cold open",
+   "speaker": "NOVA",
+   "line": "Every job post I open says the same two words. AI engineer.",
+   "on_screen": "",
+   "est_start": 0.0,
+   "est_end": 5.5
+  },
+  {
+   "n": 2,
+   "chapter": "Cold open",
+   "speaker": "BIT",
+   "line": "Because it's the fastest-growing job in the United States. LinkedIn ranked it number one for 2026.",
+   "on_screen": "#1 fastest-growing job in the US · LinkedIn, Jan 2026",
+   "est_start": 5.5,
+   "est_end": 12.6
+  },
+  {
+   "n": 3,
+   "chapter": "Cold open",
+   "speaker": "NOVA",
+   "line": "Okay. But what do they actually do? Who's hiring? What does it pay?",
+   "on_screen": "",
+   "est_start": 12.6,
+   "est_end": 18.5
+  },
+  {
+   "n": 4,
+   "chapter": "Cold open",
+   "speaker": "BIT",
+   "line": "And how do you get one. That's this whole video. Stay to the end, because I've got the real interview questions AI companies ask.",
+   "on_screen": "Job Files: AI Engineer",
+   "est_start": 18.5,
+   "est_end": 28.9
+  },
+  {
+   "n": 5,
+   "chapter": "What the job is",
+   "speaker": "BIT",
+   "line": "An AI engineer builds products on top of AI models. Chatbots, AI agents, search that answers your question, tools that take a boring task off someone's desk.",
+   "on_screen": "",
+   "est_start": 28.9,
+   "est_end": 40.5
+  },
+  {
+   "n": 6,
+   "chapter": "What the job is",
+   "speaker": "BIT",
+   "line": "CBS News, reporting on LinkedIn's data, put it simply: it comes down to building models, then evaluating them and updating them. Job posts say the goal is to solve business problems, improve efficiency and cut repetitive manual work.",
+   "on_screen": "Build · Evaluate · Update",
+   "est_start": 40.5,
+   "est_end": 56.6
+  },
+  {
+   "n": 7,
+   "chapter": "What the job is",
+   "speaker": "NOVA",
+   "line": "So it's not a researcher inventing new AI.",
+   "on_screen": "",
+   "est_start": 56.6,
+   "est_end": 60.5
+  },
+  {
+   "n": 8,
+   "chapter": "What the job is",
+   "speaker": "BIT",
+   "line": "Mostly, no. Researchers make the model. AI engineers make it useful, and make sure it doesn't embarrass the company.",
+   "on_screen": "",
+   "est_start": 60.5,
+   "est_end": 68.9
+  },
+  {
+   "n": 9,
+   "chapter": "What the job is",
+   "speaker": "BIT",
+   "line": "Like this. A chatbot just told a customer their refund is one million dollars.",
+   "on_screen": "Refund: $1,000,000 ✗",
+   "est_start": 68.9,
+   "est_end": 75.2
+  },
+  {
+   "n": 10,
+   "chapter": "What the job is",
+   "speaker": "NOVA",
+   "line": "Oh no.",
+   "on_screen": "",
+   "est_start": 75.2,
+   "est_end": 76.6
+  },
+  {
+   "n": 11,
+   "chapter": "What the job is",
+   "speaker": "BIT",
+   "line": "Exactly. Testing whether the AI is right is half the job.",
+   "on_screen": "",
+   "est_start": 76.6,
+   "est_end": 81.7
+  },
+  {
+   "n": 12,
+   "chapter": "Who hires",
+   "speaker": "BIT",
+   "line": "In the US, LinkedIn added 639,000 AI-related job posts between 2023 and 2025. 75,000 of them were for AI engineers.",
+   "on_screen": "639,000 AI job posts · 75,000 AI engineer · US, 2023–2025",
+   "est_start": 81.7,
+   "est_end": 90.5
+  },
+  {
+   "n": 13,
+   "chapter": "Who hires",
+   "speaker": "BIT",
+   "line": "Tech companies hire the most. Banks and financial firms come second. After that, defense contractors, universities and consulting firms.",
+   "on_screen": "Tech · Finance · Defense · Universities · Consulting",
+   "est_start": 90.5,
+   "est_end": 98.9
+  },
+  {
+   "n": 14,
+   "chapter": "Who hires",
+   "speaker": "BIT",
+   "line": "In the US, the most AI engineer jobs are in San Francisco, New York and Dallas.",
+   "on_screen": "San Francisco · New York · Dallas",
+   "est_start": 98.9,
+   "est_end": 106.0
+  },
+  {
+   "n": 15,
+   "chapter": "Who hires",
+   "speaker": "NOVA",
+   "line": "Dallas?",
+   "on_screen": "",
+   "est_start": 106.0,
+   "est_end": 107.0
+  },
+  {
+   "n": 16,
+   "chapter": "Who hires",
+   "speaker": "BIT",
+   "line": "Dallas. And it's not only America. Wherever you live, search your country's job sites for AI engineer and machine learning engineer. LinkedIn counts them as the same group.",
+   "on_screen": "Search: \"AI engineer\" + \"machine learning engineer\"",
+   "est_start": 107.0,
+   "est_end": 119.0
+  },
+  {
+   "n": 17,
+   "chapter": "Who hires",
+   "speaker": "NOVA",
+   "line": "Do I need a PhD for this?",
+   "on_screen": "",
+   "est_start": 119.0,
+   "est_end": 122.5
+  },
+  {
+   "n": 18,
+   "chapter": "Who hires",
+   "speaker": "BIT",
+   "line": "LinkedIn's data shows it's the fastest-growing job for young workers too, two years in a row. CBS reported that getting in probably takes some AI literacy, not a particular degree. The resume part of this video shows how to prove you have it.",
+   "on_screen": "Fastest-growing for young workers · 2 years running",
+   "est_start": 122.5,
+   "est_end": 140.7
+  },
+  {
+   "n": 19,
+   "chapter": "Pay",
+   "speaker": "BIT",
+   "line": "Now the part you skipped ahead for.",
+   "on_screen": "",
+   "est_start": 140.7,
+   "est_end": 144.2
+  },
+  {
+   "n": 20,
+   "chapter": "Pay",
+   "speaker": "BIT",
+   "line": "On Levels.fyi, where workers report their own pay, the median AI engineer in the United States makes 155,000 dollars a year in total pay. That's salary, bonus and stock together.",
+   "on_screen": "US median: $155,000 total pay · Levels.fyi",
+   "est_start": 144.2,
+   "est_end": 157.0
+  },
+  {
+   "n": 21,
+   "chapter": "Pay",
+   "speaker": "BIT",
+   "line": "The middle half earn between 110,000 and 212,000 dollars. The top ten percent make 280,000 or more.",
+   "on_screen": "$110K – $212K middle half · $280K+ top 10%",
+   "est_start": 157.0,
+   "est_end": 164.5
+  },
+  {
+   "n": 22,
+   "chapter": "Pay",
+   "speaker": "BIT",
+   "line": "In India, the median on the same site is about 16.6 lakh rupees a year, from 202 reported salaries.",
+   "on_screen": "India median: ₹16.6 lakh · 202 salaries · Levels.fyi",
+   "est_start": 164.5,
+   "est_end": 172.9
+  },
+  {
+   "n": 23,
+   "chapter": "Pay",
+   "speaker": "NOVA",
+   "line": "Why such a big range?",
+   "on_screen": "",
+   "est_start": 172.9,
+   "est_end": 175.5
+  },
+  {
+   "n": 24,
+   "chapter": "Pay",
+   "speaker": "BIT",
+   "line": "Company, city and level. A new grad at a bank and a senior engineer at a big AI lab are both called AI engineers. Check the numbers for your own city and level before you negotiate.",
+   "on_screen": "",
+   "est_start": 175.5,
+   "est_end": 190.8
+  },
+  {
+   "n": 25,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "BIT",
+   "line": "LinkedIn says the most common skills for AI engineers are LangChain, RAG and PyTorch.",
+   "on_screen": "LangChain · RAG · PyTorch",
+   "est_start": 190.8,
+   "est_end": 197.1
+  },
+  {
+   "n": 26,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "BIT",
+   "line": "LangChain is a toolkit for wiring AI models into apps. RAG means retrieval-augmented generation: the AI looks things up in your documents before it answers, so it makes less up. PyTorch is a library many models are built and trained in.",
+   "on_screen": "",
+   "est_start": 197.1,
+   "est_end": 214.4
+  },
+  {
+   "n": 27,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "NOVA",
+   "line": "That's a lot. Where do I even start?",
+   "on_screen": "",
+   "est_start": 214.4,
+   "est_end": 218.3
+  },
+  {
+   "n": 28,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "BIT",
+   "line": "An interview guide shared by Penn's career services lays out three weeks at about 90 minutes a day.",
+   "on_screen": "3 weeks · ~90 min a day",
+   "est_start": 218.3,
+   "est_end": 226.2
+  },
+  {
+   "n": 29,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "BIT",
+   "line": "Week one, fundamentals. Week two, system design: how you'd build and run an AI feature for real users. Week three, coding with AI tools, plus your behavioral stories.",
+   "on_screen": "Wk 1 Fundamentals · Wk 2 System design · Wk 3 AI coding + stories",
+   "est_start": 226.2,
+   "est_end": 238.2
+  },
+  {
+   "n": 30,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "BIT",
+   "line": "And practice out loud. Interviews are spoken, not typed.",
+   "on_screen": "",
+   "est_start": 238.2,
+   "est_end": 242.5
+  },
+  {
+   "n": 31,
+   "chapter": "Skills and a 3-week plan",
+   "speaker": "BIT",
+   "line": "Meanwhile, build one small project from start to finish. For example, a chatbot that answers questions from one company's help pages, with a test set that checks whether its answers are right.",
+   "on_screen": "Project: help-page chatbot + a test set",
+   "est_start": 242.5,
+   "est_end": 256.2
+  },
+  {
+   "n": 32,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Here are real questions from that guide, with the companies it links them to.",
+   "on_screen": "",
+   "est_start": 256.2,
+   "est_end": 262.5
+  },
+  {
+   "n": 33,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "Explain how RAG works.",
+   "on_screen": "\"Explain how RAG works.\" · Sierra",
+   "est_start": 262.5,
+   "est_end": 264.7
+  },
+  {
+   "n": 34,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Give a one-line definition, then a concrete example, then the trade-off.",
+   "on_screen": "",
+   "est_start": 264.7,
+   "est_end": 269.8
+  },
+  {
+   "n": 35,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "How would you evaluate an LLM feature when there's no single correct answer?",
+   "on_screen": "\"How would you evaluate an LLM feature…?\"",
+   "est_start": 269.8,
+   "est_end": 275.7
+  },
+  {
+   "n": 36,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Build a test set with known answers before you change anything, so you can measure whether a fix helped.",
+   "on_screen": "",
+   "est_start": 275.7,
+   "est_end": 284.1
+  },
+  {
+   "n": 37,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "Design an inference batching system for a single GPU, handling up to 100 inputs per batch, while users wait.",
+   "on_screen": "\"Design an inference batching system…\" · Anthropic",
+   "est_start": 284.1,
+   "est_end": 292.5
+  },
+  {
+   "n": 38,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Say the trade-off out loud. Bigger batches are cheaper, but people wait longer.",
+   "on_screen": "",
+   "est_start": 292.5,
+   "est_end": 298.4
+  },
+  {
+   "n": 39,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "Tell me about a time you were confident in a solution and later realized it was wrong.",
+   "on_screen": "\"…confident and later realized it was wrong.\" · Anthropic",
+   "est_start": 298.4,
+   "est_end": 305.9
+  },
+  {
+   "n": 40,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Use STAR: the situation, your task, what you did and the result, with a number.",
+   "on_screen": "STAR: Situation · Task · Action · Result",
+   "est_start": 305.9,
+   "est_end": 312.6
+  },
+  {
+   "n": 41,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "How do you approach GenAI safety in consumer products?",
+   "on_screen": "\"How do you approach GenAI safety…?\" · OpenAI, Anthropic, Google",
+   "est_start": 312.6,
+   "est_end": 316.9
+  },
+  {
+   "n": 42,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Guardrails, a human fallback and limits on cost. Not just the happy path.",
+   "on_screen": "",
+   "est_start": 316.9,
+   "est_end": 322.8
+  },
+  {
+   "n": 43,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "There's usually a coding round too. Two from the guide.",
+   "on_screen": "",
+   "est_start": 322.8,
+   "est_end": 327.5
+  },
+  {
+   "n": 44,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "Implement encode and decode for a list of strings.",
+   "on_screen": "\"Implement encode and decode for a list of strings.\" · OpenAI",
+   "est_start": 327.5,
+   "est_end": 331.8
+  },
+  {
+   "n": 45,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "Debug and extend a Python codebase to add an async exponential retry mechanism, with timeouts and backoff.",
+   "on_screen": "\"…add an async exponential retry mechanism…\" · Sierra",
+   "est_start": 331.8,
+   "est_end": 339.3
+  },
+  {
+   "n": 46,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "In rounds like these, say your plan before you type. If an AI tool writes code for you, read it before you run it. Handle the edge cases, and write at least one test.",
+   "on_screen": "Plan out loud · Read AI code first · Edge cases · One test",
+   "est_start": 339.3,
+   "est_end": 353.8
+  },
+  {
+   "n": 47,
+   "chapter": "Interview questions",
+   "speaker": "INTERVIEWER",
+   "line": "A deployed conversational model gives confident but factually wrong answers in high-risk contexts. What do you do?",
+   "on_screen": "\"…confident but factually wrong answers…\"",
+   "est_start": 353.8,
+   "est_end": 361.3
+  },
+  {
+   "n": 48,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "Careful here. Turning the temperature down doesn't make it right. A confident wrong answer at temperature zero is still wrong. Measure it with your test set, then fix it.",
+   "on_screen": "Temperature 0 ≠ correct",
+   "est_start": 361.3,
+   "est_end": 373.7
+  },
+  {
+   "n": 49,
+   "chapter": "Interview questions",
+   "speaker": "NOVA",
+   "line": "Okay. That last one, I would have frozen on.",
+   "on_screen": "",
+   "est_start": 373.7,
+   "est_end": 378.0
+  },
+  {
+   "n": 50,
+   "chapter": "Interview questions",
+   "speaker": "BIT",
+   "line": "That's why you practice it before the real one.",
+   "on_screen": "",
+   "est_start": 378.0,
+   "est_end": 382.3
+  },
+  {
+   "n": 51,
+   "chapter": "Your resume",
+   "speaker": "BIT",
+   "line": "Last stop: your resume.",
+   "on_screen": "",
+   "est_start": 382.3,
+   "est_end": 384.5
+  },
+  {
+   "n": 52,
+   "chapter": "Your resume",
+   "speaker": "BIT",
+   "line": "Career coach Kyle Elliott wrote in Built In that naming the tool is table stakes now. Managers want to see what changed because you used it.",
+   "on_screen": "\"Naming the tool is table stakes.\" · Built In",
+   "est_start": 384.5,
+   "est_end": 395.7
+  },
+  {
+   "n": 53,
+   "chapter": "Your resume",
+   "speaker": "BIT",
+   "line": "Weak: used LangChain and GPT. Strong: built a support chatbot with RAG that cut average reply time from four hours to twenty minutes, on a test of 500 tickets.",
+   "on_screen": "Weak ✗ \"Used LangChain and GPT\" · Strong ✓ \"Cut reply time 4 h → 20 min\" (example)",
+   "est_start": 395.7,
+   "est_end": 408.1
+  },
+  {
+   "n": 54,
+   "chapter": "Your resume",
+   "speaker": "BIT",
+   "line": "Tell it as a before and after. Be ready to explain the problem, why you picked that tool and where it fell short. And write it yourself. Use AI only to proofread at the end.",
+   "on_screen": "",
+   "est_start": 408.1,
+   "est_end": 423.0
+  },
+  {
+   "n": 55,
+   "chapter": "Outro",
+   "speaker": "NOVA",
+   "line": "So. Build things on AI, test them hard, and show what changed.",
+   "on_screen": "",
+   "est_start": 423.0,
+   "est_end": 428.5
+  },
+  {
+   "n": 56,
+   "chapter": "Outro",
+   "speaker": "BIT",
+   "line": "That's the job. If this helped, hit like, and subscribe, because every episode of Job Files takes one job apart like this. Next up: the AI product manager.",
+   "on_screen": "👍 Like · Subscribe · Next: AI Product Manager",
+   "est_start": 428.5,
+   "est_end": 440.5
+  },
+  {
+   "n": 57,
+   "chapter": "Outro",
+   "speaker": "NOVA",
+   "line": "Wait. Is that the one where you don't have to code?",
+   "on_screen": "",
+   "est_start": 440.5,
+   "est_end": 445.6
+  },
+  {
+   "n": 58,
+   "chapter": "Outro",
+   "speaker": "BIT",
+   "line": "Subscribe and find out.",
+   "on_screen": "",
+   "est_start": 445.6,
+   "est_end": 447.8
+  }
+ ],
+ "like_subscribe": {
+  "spoken_line": 48,
+  "on_screen_at_line": 48,
+  "also_card_at_s": 90,
+  "card_text": "Finding this useful? Like + Subscribe"
+ },
+ "disclaimer_on_screen": "Nova and Bit are cartoon characters. Pay is self-reported on Levels.fyi, read Dec 31, 2026. Resume numbers are an example.",
+ "score": {
+  "hook": 8,
+  "story": 8,
+  "clarity": 9,
+  "payoff": 9,
+  "pace": 8,
+  "global": 8,
+  "avg": 8.3,
+  "note": "cold open asks the 4 questions the video answers; mock interview is the centrepiece; Dallas beat lands for the US audience"
+ }
+}

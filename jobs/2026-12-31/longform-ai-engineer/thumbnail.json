@@ -1,0 +1,22 @@
+{
+ "job": "longform-ai-engineer",
+ "agent": "ada",
+ "size": "1280x720",
+ "max_bytes": 2000000,
+ "format": "png or jpg",
+ "concept": "Nova's shocked face on the left third, Bit holding up a glowing green $155K sign on the right, dark navy background with amber rim light",
+ "text": {
+  "big": "AI ENGINEER",
+  "small": "what it really pays",
+  "color": "white with a thick dark outline; $155K in green #34d399"
+ },
+ "rules": [
+  "3 words or fewer of big text",
+  "readable at phone size (check at 320 px wide)",
+  "faces large, eyes visible",
+  "no real company logos",
+  "the same number appears in the video in the first 3 minutes"
+ ],
+ "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck with a shocked open-mouth expression on the left, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms on the right holding up a glowing sign, dark navy background, strong amber rim light, big empty area at top for title text, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 16:9 thumbnail composition",
+ "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+}
