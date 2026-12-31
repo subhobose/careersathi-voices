@@ -1,0 +1,57 @@
+{
+ "job": "nova-ep1-ghosted",
+ "series": "Nova and Bit",
+ "episode": 1,
+ "frame0": {
+  "text": "0 replies",
+  "sub": "Nova's inbox, 2 a.m."
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "Every tech job in India ghosted Nova.",
+   "gap": 0
+  },
+  {
+   "who": "narrator",
+   "say": "Good degree. Real skills. Still nothing. So Bit checked the job ads.",
+   "gap": 0.3
+  },
+  {
+   "who": "bit",
+   "say": "1 in 7 now mention AI. In 2020? Under 1 in 100.",
+   "gap": 0.3,
+   "speak": "One in seven now mention AI!—In twenty twenty? Under one in a hundred."
+  },
+  {
+   "who": "nova",
+   "say": "But I use AI every day!",
+   "gap": 0.25
+  },
+  {
+   "who": "bit",
+   "say": "Your resume never says that.",
+   "gap": 0.7
+  },
+  {
+   "who": "narrator",
+   "say": "So they changed one line.",
+   "gap": 0.5,
+   "hold": 1.9
+  },
+  {
+   "who": "narrator",
+   "say": "Then, at midnight, the phone buzzed.",
+   "gap": 0.3,
+   "hold": 1.0
+  },
+  {
+   "who": "narrator",
+   "say": "But the interviewer... isn't human.",
+   "gap": 0.4,
+   "hold": 2.0
+  }
+ ],
+ "on_screen_source": "India tech job ads. Source: Naukri World AI Day Report 2026",
+ "facts": "0.9% in 2020 and 15% in 2026 (about 1 in 7), passed in ai-skills-india-tech-jobs/factcheck.json"
+}
