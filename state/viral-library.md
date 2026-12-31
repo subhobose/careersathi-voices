@@ -6,7 +6,7 @@ source; re-check counts on each Monday research run. Copy structure only, never 
 ## Rubric (0-10 each, pass = average 8 or more, no line under 6)
 1. Frame 0: a number about the viewer's own job or pay, readable muted in under 1 s.
 2. Hook: 9 words or fewer, starts at 0 s, says the topic in the first words and foreshadows the payoff.
-3. Story: beats linked by "but" and "so"; a setup, a turn, a resolution.
+3. Story: told through characters (a skit, a mini drama or an anime scene), not a list of facts; beats linked by "but" and "so"; a setup, a turn, a resolution. The fact is the twist inside the story.
 4. Pace: fast hook, medium middle, fast peak, medium resolution, fast end; one idea per screen.
 5. Payoff: the biggest number or the answer lands in the last 3 s.
 6. Loop: the last line leads back into the first.
@@ -21,4 +21,6 @@ source; re-check counts on each Monday research run. Copy structure only, never 
 | Street salary reveals | up to 10M (Dec 18 research) | logged in shorts-daily.md, re-verify | a named job and number in the first frame |
 | "Which bike can your salary afford" | 7.7M (Dec 18 research) | logged in shorts-daily.md, re-verify | one salary, a choice, the answer last |
 
-To do (Sam, next run): add 10+ AI and tech careers models with view counts read on their public pages.
+Direction (user, 2026-12-31): story first. The most viral categories are entertainment (skits, mini dramas, short films, celebrity and sports tie-ins); AI and tech jobs get told as stories with recurring anime characters.
+
+To do (Sam, next run): add story-led models (skits, mini dramas, anime shorts) with view counts, and add 10+ AI and tech careers models with view counts read on their public pages.
