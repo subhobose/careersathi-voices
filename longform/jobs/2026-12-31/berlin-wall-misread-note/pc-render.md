@@ -5,7 +5,7 @@ Post, upload, schedule, or create nothing on YouTube or Buffer. Don't install an
 Run it after the CareerSaathi jobs, never alongside them (voice.py unloads ComfyUI models).
 
 ## Inputs (this folder)
-- `script.json`: 76 narrator lines, free timing (`gap` seconds after each line). Same narrator voice every episode.
+- `script.json`: 67 narrator lines, free timing (`gap` seconds after each line). Same narrator voice every episode.
 - `storyboard.json`: 58 shots, each with `type`, `line` (the script line it starts on), keyframe_prompt, motion, on_screen, sfx.
 - `script.md`, `factcheck.json`: for reference. Don't change any wording or number; the fact check passed on this exact text.
 
