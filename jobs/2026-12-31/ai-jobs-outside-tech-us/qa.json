@@ -1,0 +1,63 @@
+{
+ "job": "ai-jobs-outside-tech-us",
+ "checked_at": "2026-12-31T17:53:12Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 28.0,
+  "loudness_lufs": -14.2
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and on sampled frames of the final video",
+  "captions_readable_on_phone": "checked at reduced size; about 96 px text on a 1080 px frame",
+  "spoken_lines_match_script": "all lines matched in an automatic transcript"
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person"
+ ],
+ "redone": [
+  {
+   "shot": 2,
+   "what": "clip",
+   "why": "smoke, then cloth-like shapes, appeared on the blank wall",
+   "takes": 2,
+   "outcome": "both takes failed; replaced with a slow camera push over the clean drawing"
+  },
+  {
+   "shot": 3,
+   "what": "clip",
+   "why": "Bit's eyes broke up",
+   "takes": 2,
+   "outcome": "second take passed"
+  },
+  {
+   "shot": "all",
+   "what": "voice",
+   "why": "re-recorded in the new narrator voice",
+   "takes": 2
+  }
+ ],
+ "notes": [
+  "Shot 3 chart shows only 2022 and 2026 bars because no verified values for the years between were supplied."
+ ],
+ "render_time": {
+  "animation_clips_s": 2365,
+  "clips_rendered": 10,
+  "includes": "all takes, and time spent queued behind other renders",
+  "keyframes": "about 18 s per drawing, 21 drawings including rejected takes"
+ },
+ "voice": {
+  "longest_overrun_s": 0,
+  "time_stretched": false
+ },
+ "models": [
+  "Anima aesthetic v1.1 (drawings)",
+  "Wan 2.2 14B image-to-video",
+  "VoxCPM2 (voice)",
+  "music and effects synthesised in code"
+ ]
+}
