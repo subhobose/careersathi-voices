@@ -8,7 +8,7 @@ Status: design only (2026-12-31). Nothing here runs on a schedule, posts, or rep
 | id | name | role | runs on | writes |
 | --- | --- | --- | --- | --- |
 | pia | Pia | Producer | cloud | `batch.json`, morning summary |
-| sam | Sam | Scout | cloud | `brief.json` |
+| sam | Sam | Researcher (AI and tech jobs and careers, new topics only) | cloud | `brief.json` |
 | wren | Wren | Writer | cloud | `script.json` |
 | faraz | Faraz | Fact-checker | cloud | `factcheck.json` |
 | ada | Ada | Art director | cloud | `storyboard.json` |
@@ -44,3 +44,11 @@ the PC worker's path is tested in phase 2.
 
 Buffer drafts only; scheduling and posting wait for the user's yes. Free and local tools only, no paid
 Krea credits, no going past a free tool's limits. No installs or PC settings without the user's yes.
+
+## Quality loop
+
+Each check that fails goes back to the agent whose part caused it, with a fix list; two rounds at most,
+then the part is parked and Pia swaps in the next topic. The bar is a library of 20-30 niche videos
+over 5M views (first frame, hook, cuts per 10 s, captions, payoff timing, loop). Scripts must score 8/10
+against the 3 closest library videos. Quinn's final look is a fresh session that did not make the video.
+`status.json` keeps `rounds` and the last send-back reason.
