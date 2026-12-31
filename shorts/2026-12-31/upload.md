@@ -45,3 +45,5 @@ Comment YES or NO.
 | Software developer (Dec 30, moved) | Instagram | 6b348989816c717eb7768f6c | 2027-01-01 02:30 |
 | 1 8 to 12 LPA switch | YouTube | 6b35d9f75871fb99d5ab4a14 | 2027-01-06 13:30 |
 | 2 Degree pay gap | YouTube | 6b35d9f7bb0f54f22dab285a | 2027-01-07 13:30 |
+
+Scheduled 2026-12-31 05:34 UTC on the user's "Schedule all" (05:34 UTC): the 5 Instagram posts above, status scheduled, no errors, within Buffer's free 10-post limit. YouTube drafts left unscheduled.
