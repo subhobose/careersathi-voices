@@ -64,3 +64,4 @@ against the 3 closest library videos. Quinn's final look is a fresh session that
 - 2026-12-31: all posting through Buffer, both platforms.
 - 2026-12-31: anime look, story-first, global by default.
 - 2026-12-31: PC can stay on 10 PM-6 AM (user: "Yes, it can"). Scheduled task and sleep settings still need the user's yes in phase 5.
+- 2026-12-31: posting slots, Dallas time: 8:30 AM, 12:30 PM, 7:00 PM on both platforms (user: "sure"); Sam reviews after week 1. Pablo drafts into these slots; scheduling waits for the morning yes.
