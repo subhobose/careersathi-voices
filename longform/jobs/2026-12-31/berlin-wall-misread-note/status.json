@@ -1,0 +1,9 @@
+{
+ "stage": 3,
+ "stage_name": "Storyboard",
+ "owner": "ada",
+ "state": "waiting",
+ "updated_at": "2026-12-31T21:00:00Z",
+ "retries": 0,
+ "note": "Waiting on the user's steer before any render. PC not used."
+}

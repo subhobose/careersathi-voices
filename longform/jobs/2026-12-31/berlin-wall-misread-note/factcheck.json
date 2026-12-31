@@ -1,0 +1,268 @@
+{
+ "job": "berlin-wall-misread-note",
+ "agent": "faraz",
+ "checked_at": "2026-12-31",
+ "round": 1,
+ "items": [
+  {
+   "as_written": "Wall built Aug 13, 1961",
+   "source_says": "Aug 13, 1961 (common date; chronicle)",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary (state civic-education agency)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "At least 140 deaths at the Wall, 1961-1989",
+   "source_says": "at least 140 killed or died in direct connection, as of 9 Aug 2017",
+   "url": "https://www.chronik-der-mauer.de/en/victims",
+   "source_kind": "own (Berlin Wall Memorial + ZZF research)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Honecker, Jan 1989: Wall stands in 50, even 100 years if reasons remain",
+   "source_says": "19 Jan 1989, same claim with the condition",
+   "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132221/19-januar-1989/",
+   "source_kind": "own (Federal Agency for Civic Education)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "May 2, 1989 Hungary to take down border fence",
+   "source_says": "May 2: announces dismantling, work begins",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Aug 19 picnic, gate ~3 h, nearly 700 crossed",
+   "source_says": "nearly 700, gate open three hours",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Night of Sep 10, Hungary opens border; ~15,000 in 3 days; ~30,000 by end of month",
+   "source_says": "midnight Sep 11; ~15,000 in three days; ~30,000 by month end",
+   "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132210/11-september-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Sep 30 Genscher on Prague embassy balcony; ~17,000 by train",
+   "source_says": "Sep 30; trains carried 17,000 in total",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Oct 7 40th anniversary with Gorbachev",
+   "source_says": "Oct 7, Gorbachev attends",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Oct 9 Leipzig: more than 70,000; units held back; ~100,000 a week later",
+   "source_says": "bpb: about 75,000, forces did not intervene; lpb: about 70,000, Oct 16 about 100,000",
+   "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132190/9-oktober-1989/",
+   "source_kind": "own + secondary",
+   "verdict": "pass (script says more than 70,000)"
+  },
+  {
+   "as_written": "Chants: no violence, we're staying, we are the people",
+   "source_says": "Keine Gewalt, Wir bleiben hier, Wir sind das Volk",
+   "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132190/9-oktober-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Oct 18 Honecker steps down for health reasons; Krenz successor",
+   "source_says": "Oct 18, 'health reasons', Krenz elected",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Nov 4 Alexanderplatz, largest protest in GDR history, hundreds of thousands",
+   "source_says": "same",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "200,000+ East Germans reached West Germany by first week of Nov 1989",
+   "source_says": "over 200,000 by end of first week of November",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Nov 9 morning: interior ministry and Stasi draft rule; planned start Nov 10",
+   "source_says": "drafted that morning; effective date planned 10 Nov",
+   "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Rule: no reason needed, permits at short notice, all crossings incl. West Berlin",
+   "source_says": "transcript of the reading",
+   "url": "https://digitalarchive.wilsoncenter.org/node/89307",
+   "source_kind": "primary (transcript)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Schabowski absent when Krenz read text to Central Committee",
+   "source_says": "Schabowski absent",
+   "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Krenz handed him the paper; said it would be world news",
+   "source_says": "Krenz pushed paper into his hand, 'This will be the world news'",
+   "url": "https://www.orte-der-einheit.de/en/press-center-of-the-gdr/",
+   "source_kind": "own (Haus der Geschichte foundation)",
+   "verdict": "pass (attributed in script)"
+  },
+  {
+   "as_written": "Press conference began 6 pm at the International Press Centre, live",
+   "source_says": "6 pm, International Press Center",
+   "url": "https://www.orte-der-einheit.de/en/press-center-of-the-gdr/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Reading came just before 7 pm",
+   "source_says": "bpb ~19:00; transcript 6:53-7:01 pm; Bundesregierung ~18:45-19:00",
+   "url": "https://digitalarchive.wilsoncenter.org/node/89307",
+   "source_kind": "primary",
+   "verdict": "pass (sources differ by minutes; script says 'just before seven')"
+  },
+  {
+   "as_written": "'As far as I know, immediately, without delay'",
+   "source_says": "'That comes into effect, according to my information, immediately, without delay'",
+   "url": "https://digitalarchive.wilsoncenter.org/node/89307",
+   "source_kind": "primary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Ehrman (ANSA) and Brinkmann (Bild) both claimed the question",
+   "source_says": "accounts differ; both claimed it",
+   "url": "https://www.orte-der-einheit.de/en/press-center-of-the-gdr/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "AP headline within minutes; Tagesschau 8 pm led with it",
+   "source_says": "AP 'DDR öffnet Grenzen'; Tagesschau 20:00",
+   "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Bundestag in Bonn interrupted, sang anthem that evening",
+   "source_says": "bpb 20:20; Bundesregierung 20:30",
+   "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+   "source_kind": "own",
+   "verdict": "pass (no time in script)"
+  },
+  {
+   "as_written": "Jäger head of passport control at Bornholmer; superiors said send people away",
+   "source_says": "Jäger in command, told to send them away",
+   "url": "https://www.orte-der-einheit.de/en/bornholmer-strasse/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "7:30 pm 50-100 people",
+   "source_says": "about 7:30 pm, 50 to 100",
+   "url": "https://www.orte-der-einheit.de/en/bornholmer-strasse/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "~35 officers vs thousands",
+   "source_says": "about 35 uniformed officers faced thousands",
+   "url": "https://www.orte-der-einheit.de/en/bornholmer-strasse/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "~9:20 pm: let loudest through, stamp over photo = no return",
+   "source_says": "9:20 pm order; stamped photos; could not return",
+   "url": "https://www.orte-der-einheit.de/en/bornholmer-strasse/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "~11:30 pm opened; 'Wir fluten jetzt'",
+   "source_says": "orte/chronikderwende ~23:30; bpb Deutschlandarchiv: flooded from 23:20, quote 'Es ist nicht mehr zu halten. Wir fluten jetzt.'",
+   "url": "https://www.bpb.de/themen/deutschlandarchiv/297811/die-maueroeffner/",
+   "source_kind": "own",
+   "verdict": "pass (script says 'about half past eleven')"
+  },
+  {
+   "as_written": "~20,000 crossed in 45 minutes",
+   "source_says": "about 20,000 in next 45 minutes",
+   "url": "https://www.orte-der-einheit.de/en/bornholmer-strasse/",
+   "source_kind": "own (single source)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Other crossings open around midnight; dancing on Wall at Brandenburg Gate",
+   "source_says": "all crossings open ~00:02 (Hertle); crowds climb wall and dance",
+   "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Sarotte book title",
+   "source_says": "The Collapse: The Accidental Opening of the Berlin Wall (2014)",
+   "url": "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski",
+   "source_kind": "secondary (citation list)",
+   "verdict": "pass (title only)"
+  },
+  {
+   "as_written": "Reunification Oct 3, 1990",
+   "source_says": "Oct 3, 1990",
+   "url": "https://www.lpb-bw.de/chronologie-mauerfall",
+   "source_kind": "secondary",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Schabowski: 1997, 3 years for manslaughter; pardoned 2000; died 2015 aged 86",
+   "source_says": "Aug 1997, 3 years manslaughter; pardoned Sep 2000; died at 86 (announced 1 Nov 2015)",
+   "url": "https://taz.de/Guenter-Schabowski-gestorben/!5247078/",
+   "source_kind": "secondary (newspaper)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "Ehrman died in Madrid Dec 2021 aged 92",
+   "source_says": "died Madrid, aged 92, article 14 Dec 2021",
+   "url": "https://www.ansa.it/english/news/general_news/2021/12/14/ansa-journalist-who-brought-down-berlin-wall-dies_85c811cd-9050-42ae-a79b-b44f5644b3b2.html",
+   "source_kind": "own (his agency)",
+   "verdict": "pass"
+  },
+  {
+   "as_written": "People chipped off pieces in the days after",
+   "source_says": "people chip off souvenirs",
+   "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/",
+   "source_kind": "own",
+   "verdict": "pass"
+  }
+ ],
+ "send_backs_fixed_in_v1": [
+  "Leipzig 70,000 -> 'more than 70,000' (bpb says 75,000)",
+  "Honecker quote given its condition",
+  "'Most East Germans' -> 'Many'",
+  "Dropped 'carried away by the people it held in' (official demolition did most of it; not sourced)",
+  "Dropped 'no one fired' wording for 'units held back' (bpb wording)",
+  "Dropped Honecker 'ruled 18 years' (not checked)"
+ ],
+ "unchecked_context": [
+  "Post-war split and Berlin as an enclave (general knowledge)",
+  "'Many of them were young and skilled' (widely reported brain drain, no source opened today)",
+  "'Many East Germans watched West German TV every night' (widely reported, no source opened today)",
+  "'Officially a defence against the West' (general knowledge)"
+ ],
+ "result": "pass with 4 general-context lines unchecked"
+}
