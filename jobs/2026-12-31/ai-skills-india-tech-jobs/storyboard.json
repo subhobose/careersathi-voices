@@ -1,0 +1,117 @@
+{
+  "job": "ai-skills-india-tech-jobs",
+  "agent": "ada",
+  "made_at": "2026-12-31T16:29:00Z",
+  "cast": [
+    "Bit",
+    "Riya"
+  ],
+  "music": "tense, quick electronic pulse, builds at 20 s, drops at 27 s",
+  "shots": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 2.8,
+      "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding up a giant glowing card reading 1 in 7, Bengaluru glass office behind, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "Bit slams the card forward toward camera, slight camera push-in",
+      "on_screen": "1 in 7",
+      "green_words": [
+        "1 in 7"
+      ],
+      "sfx": "whoosh + thud",
+      "transition": "cut"
+    },
+    {
+      "n": 2,
+      "start": 2.8,
+      "end": 5.8,
+      "keyframe_prompt": "a wall of 100 tiny job-ad cards, only one card glowing amber, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms pointing at it, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "camera pans across the wall, the single card flickers",
+      "on_screen": "2020: 0.9%",
+      "green_words": [
+        "0.9%"
+      ],
+      "sfx": "soft tick",
+      "transition": "cut"
+    },
+    {
+      "n": 3,
+      "start": 5.8,
+      "end": 11.6,
+      "keyframe_prompt": "the same wall now with roughly one in seven cards glowing amber, a rising bar labelled 17x shoots up beside it, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "glowing cards light up in a wave, bar grows upward fast",
+      "on_screen": "2026: 15%  •  17x",
+      "green_words": [
+        "15%",
+        "17x"
+      ],
+      "sfx": "rising synth + ding",
+      "transition": "cut"
+    },
+    {
+      "n": 4,
+      "start": 11.6,
+      "end": 14.0,
+      "keyframe_prompt": "Riya, Indian woman in her mid 20s, short bob, teal kurta-style top over jeans at her desk leaning in to look at Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms, who covers its mouth like sharing a secret, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "Bit leans toward camera, Riya's eyebrows rise",
+      "on_screen": "the money",
+      "green_words": [],
+      "sfx": "record scratch",
+      "transition": "cut"
+    },
+    {
+      "n": 5,
+      "start": 14.0,
+      "end": 20.2,
+      "keyframe_prompt": "three job-title badges floating over a recruiter's laptop screen: AI Product Manager, AI Solution Architect, AI Automation Engineer, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "badges pop in one by one with a small bounce",
+      "on_screen": "3 titles recruiters search for",
+      "green_words": [],
+      "sfx": "pop pop pop",
+      "transition": "cut"
+    },
+    {
+      "n": 6,
+      "start": 20.2,
+      "end": 24.0,
+      "keyframe_prompt": "two tall price tags on a salary ladder, upper rung tagged 50 lakh plus, rung below tagged 40 to 49 lakh, green arrows climbing, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "green arrows shoot up the ladder",
+      "on_screen": "₹50L+  +43%",
+      "green_words": [
+        "+43%"
+      ],
+      "sfx": "cash register",
+      "transition": "cut"
+    },
+    {
+      "n": 7,
+      "start": 24.0,
+      "end": 27.4,
+      "keyframe_prompt": "close-up of the 40 to 49 lakh tag with a big green +47% stamp landing on it, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "stamp drops and lands with a bounce",
+      "on_screen": "₹40–49L  +47%",
+      "green_words": [
+        "+47%"
+      ],
+      "sfx": "stamp thud",
+      "transition": "cut"
+    },
+    {
+      "n": 8,
+      "start": 27.4,
+      "end": 31.0,
+      "keyframe_prompt": "Riya, Indian woman in her mid 20s, short bob, teal kurta-style top over jeans opening her resume on the laptop at night, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms on her shoulder holding the 1 in 7 card again, flat 2D vector cartoon, bold dark outlines, soft cel shading, deep navy background, amber accents, 9:16 vertical, clean empty space at top third for captions",
+      "motion_prompt": "slow push-in on the screen, Bit taps the card",
+      "on_screen": "1 in 7?",
+      "green_words": [
+        "1 in 7"
+      ],
+      "sfx": "soft ping",
+      "transition": "match cut to shot 1"
+    }
+  ],
+  "cover": {
+    "text": "AI is in 1 in 7 tech jobs",
+    "frame_from_shot": 1
+  }
+}

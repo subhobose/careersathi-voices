@@ -1,0 +1,24 @@
+{
+  "job": "ai-jobs-outside-tech-us",
+  "agent": "sam",
+  "made_at": "2026-12-31T16:14:00Z",
+  "topic": "Most US job titles that now involve AI are not tech jobs",
+  "audience": "US: workers outside tech who think AI jobs are only for coders",
+  "why_now": "Indeed reported AI terms at a record share of US postings in November 2026 (news coverage, Dec 5); its own analysis found 63% of AI-touched titles are outside tech",
+  "viewer_number": "63% of AI-touched US job titles are outside tech",
+  "angle": "surprise reveal, then 3 ordinary jobs that now carry AI, then the takeaway for the viewer's own job",
+  "viral_model": "myth-flip reveal: a belief, the number that breaks it, concrete examples, the viewer takeaway last",
+  "sources_to_check": [
+    {
+      "name": "Indeed Hiring Lab, AI across job types",
+      "url": "https://hiringlab.indeed.com/?p=20706",
+      "use": "8.3% of titles (1 in 12) Q1 2026, 822 titles, tripled since 2022, 63% non-tech, example titles"
+    },
+    {
+      "name": "Crypto Briefing, 5 Dec 2026",
+      "url": "https://cryptobriefing.com/indeed-record-ai-job-postings-share/",
+      "use": "reports record 7.8% of US postings with AI terms, mid-Nov 2026; secondary"
+    }
+  ],
+  "not_old_topic": true
+}

@@ -1,0 +1,57 @@
+{
+  "job": "ai-jobs-outside-tech-us",
+  "agent": "wren",
+  "version": 1,
+  "made_at": "2026-12-31T16:16:00Z",
+  "frame0": {
+    "text": "7.8%",
+    "sub": "of US job posts now mention AI, a record"
+  },
+  "lines": [
+    {
+      "t": 0.0,
+      "say": "A record 7.8 percent of US job posts now mention AI.",
+      "screen": "7.8%"
+    },
+    {
+      "t": 3.6,
+      "say": "But here's the twist: most of those jobs aren't in tech.",
+      "screen": "not tech"
+    },
+    {
+      "t": 7.0,
+      "say": "Indeed found 63 percent of AI job titles are outside tech.",
+      "screen": "63%"
+    },
+    {
+      "t": 11.0,
+      "say": "A test driver for self-driving trucks. A physical therapist who writes notes with AI. A real estate agent with an AI lead system.",
+      "screen": "3 jobs"
+    },
+    {
+      "t": 19.5,
+      "say": "So the next AI job might be the one you already have, plus one new skill.",
+      "screen": "+1 skill"
+    }
+  ],
+  "length_s": 25,
+  "title": "Most AI jobs aren't tech jobs",
+  "caption": "",
+  "score": {
+    "frame0": 7,
+    "hook": 7,
+    "story": 8,
+    "pace": 8,
+    "payoff": 8,
+    "loop": 5,
+    "length": 9,
+    "average": 7.4,
+    "pass": false,
+    "compared_with": [
+      "Jenny Hoyos food-price Shorts",
+      "Street salary reveals",
+      "Money puzzles"
+    ],
+    "notes": "Frame 0 opens on a stat, not the twist; the twist (not tech) is the hook. Last line doesn't lead back into the first."
+  }
+}

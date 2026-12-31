@@ -1,0 +1,36 @@
+{
+  "agent": "faraz",
+  "checked_at": "2026-12-31T16:26:00Z",
+  "round": 2,
+  "result": "pass",
+  "figures": [
+    {
+      "as_written": "about 1 in 12 US job titles involve AI",
+      "source_says": "8.3% of titles with at least five postings in Q1 2026, about 1 in 12",
+      "url": "https://hiringlab.indeed.com/?p=20706",
+      "own_page": true,
+      "pass": true
+    },
+    {
+      "as_written": "more than triple 2022",
+      "source_says": "more than tripling in the US since 2022 (264 in 2022 to 822 by Q1 2026)",
+      "url": "https://hiringlab.indeed.com/?p=20706",
+      "own_page": true,
+      "pass": true
+    },
+    {
+      "as_written": "63% outside tech",
+      "source_says": "The US leads in non-tech share at 63%",
+      "url": "https://hiringlab.indeed.com/?p=20706",
+      "own_page": true,
+      "pass": true
+    },
+    {
+      "as_written": "3 example jobs",
+      "source_says": "AI Autonomous Truck Test Driver; physical therapist role with AI documentation; real estate agent role with an AI lead system",
+      "url": "https://hiringlab.indeed.com/?p=20706",
+      "own_page": true,
+      "pass": true
+    }
+  ]
+}

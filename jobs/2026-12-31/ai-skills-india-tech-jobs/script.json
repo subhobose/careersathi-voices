@@ -1,0 +1,92 @@
+{
+  "job": "ai-skills-india-tech-jobs",
+  "agent": "wren",
+  "version": 2,
+  "made_at": "2026-12-31T16:24:00Z",
+  "frame0": {
+    "text": "0.9% → 15%",
+    "sub": "Indian tech jobs that ask for AI"
+  },
+  "lines": [
+    {
+      "t": 0.0,
+      "say": "AI just got into 1 in 7 tech jobs.",
+      "screen": "1 in 7",
+      "green": [
+        "1 in 7"
+      ]
+    },
+    {
+      "t": 2.8,
+      "say": "In 2020 it was under 1 in 100.",
+      "screen": "2020: 0.9%",
+      "green": [
+        "0.9%"
+      ]
+    },
+    {
+      "t": 5.8,
+      "say": "This year, 15 percent of Indian tech job ads mention AI. Nearly 17 times more.",
+      "screen": "2026: 15%",
+      "green": [
+        "15%",
+        "17x"
+      ]
+    },
+    {
+      "t": 11.6,
+      "say": "But here's the part nobody tells you.",
+      "screen": "the money"
+    },
+    {
+      "t": 14.0,
+      "say": "Recruiters are hunting for AI product managers, AI solution architects and AI automation engineers.",
+      "screen": "3 titles"
+    },
+    {
+      "t": 20.2,
+      "say": "So the top pay grew fastest. AI hiring for 50 lakh plus roles: up 43 percent. 40 to 49 lakh: up 47.",
+      "screen": "+47%  +43%",
+      "green": [
+        "+47%",
+        "+43%"
+      ]
+    },
+    {
+      "t": 27.4,
+      "say": "Check your resume tonight, because AI is already in 1 in 7.",
+      "screen": "1 in 7?",
+      "green": [
+        "1 in 7"
+      ]
+    }
+  ],
+  "length_s": 31,
+  "title": "AI is now in 1 in 7 tech jobs in India | AI careers",
+  "caption": "AI skills in Indian tech jobs: 0.9% of job ads in 2020, 15% in 2026, nearly 17 times more (Naukri, World AI Day 2026 report).\nAI hiring for ₹40–49 LPA roles grew 47% and ₹50+ LPA roles 43% in a year, and recruiters are searching for AI product managers, AI solution architects and AI automation engineers.\nWhat's your job title? Comment it.",
+  "hashtags": [
+    "#aijobs",
+    "#techjobs",
+    "#careerindia",
+    "#ai",
+    "#naukri"
+  ],
+  "on_screen_source": "Source: Naukri World AI Day Report 2026",
+  "score": {
+    "frame0": 9,
+    "hook": 8,
+    "story": 8,
+    "pace": 8,
+    "payoff": 8,
+    "loop": 9,
+    "length": 8,
+    "average": 8.3,
+    "pass": true,
+    "compared_with": [
+      "Jenny Hoyos food-price Shorts",
+      "Paystub breakdown",
+      "Money puzzles"
+    ],
+    "notes": "8-word hook that names the number; 'but' and 'so' beats; pay numbers land last; last line returns to 1 in 7."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "agent": "faraz",
+  "checked_at": "2026-12-31T16:21:00Z",
+  "round": 1,
+  "figures": [
+    {
+      "as_written": "0.9% in 2020",
+      "source_says": "from 0.9% in 2020",
+      "url": "https://www.naukri.com/blog/world-ai-day/",
+      "own_page": true,
+      "pass": true
+    },
+    {
+      "as_written": "15.4% in 2026",
+      "source_says": "to 15% in 2026 (15.4% appears only in PTI coverage)",
+      "url": "https://www.naukri.com/blog/world-ai-day/",
+      "own_page": true,
+      "pass": false,
+      "fix": "Use 15% from Naukri's own page"
+    },
+    {
+      "as_written": "17 times",
+      "source_says": "grown nearly 17-fold since 2020",
+      "url": "https://www.naukri.com/blog/world-ai-day/",
+      "own_page": true,
+      "pass": true,
+      "fix": "Say nearly 17 times"
+    },
+    {
+      "as_written": "Rs 40-49 lakh roles +47% in a year",
+      "source_says": "₹40–49 LPA roles growing 47% (year-on-year AI hiring growth)",
+      "url": "https://www.naukri.com/blog/world-ai-day/",
+      "own_page": true,
+      "pass": true
+    },
+    {
+      "as_written": "Rs 50 lakh plus +43%",
+      "source_says": "₹50+ LPA roles growing 43%",
+      "url": "https://www.naukri.com/blog/world-ai-day/",
+      "own_page": true,
+      "pass": true
+    },
+    {
+      "as_written": "AI product manager, AI solution architect, AI automation engineer",
+      "source_says": "roles with growing recruiter searches include AI Product Manager, AI Solution Architect, AI Automation Engineer",
+      "url": "https://www.naukri.com/blog/world-ai-day/",
+      "own_page": true,
+      "pass": true
+    }
+  ],
+  "result": "send_back",
+  "to": "wren",
+  "reason": "15.4% is not on Naukri's own page, which says 15%; and say nearly 17 times"
+}
