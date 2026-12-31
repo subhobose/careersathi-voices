@@ -34,3 +34,14 @@ Comment YES or NO.
 **YouTube title:** Degree vs high school: $31,824 a year (BLS 2025)
 **YouTube description:** 2025 US median weekly earnings: $1,578 with a bachelor's, $966 with high school, about $31,824 a year apart (BLS). Unemployment 2.8% vs 4.3%.
 #shorts #college #degree #salary #usa #bls #careeradvice #personalfinance #jobs
+
+## Buffer drafts (all drafts, nothing scheduled)
+| Reel | Platform | Post id | dueAt (UTC) |
+|---|---|---|---|
+| Part 16 22 LPA (Dec 30, moved) | Instagram | 6b348988816c717eb7768f5a | 2026-12-31 06:30 |
+| 1 8 to 12 LPA switch | Instagram | 6b35d9f62d966fc1e3fce5c0 | 2026-12-31 14:00 |
+| 2 Degree pay gap | Instagram | 6b35d9f61ce30ac4b747f08a | 2026-12-31 18:30 |
+| Unused PTO (Dec 30, moved) | Instagram | 6b34898928bd8daa7427149c | 2027-01-01 00:00 |
+| Software developer (Dec 30, moved) | Instagram | 6b348989816c717eb7768f6c | 2027-01-01 02:30 |
+| 1 8 to 12 LPA switch | YouTube | 6b35d9f75871fb99d5ab4a14 | 2027-01-06 13:30 |
+| 2 Degree pay gap | YouTube | 6b35d9f7bb0f54f22dab285a | 2027-01-07 13:30 |
