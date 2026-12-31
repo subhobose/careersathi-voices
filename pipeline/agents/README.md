@@ -1,0 +1,46 @@
+# CareerSaathi multi-agent video pipeline
+
+Plan: the "CareerSaathi video pipeline plan" doc. Live view: the "CareerSaathi agent office" page.
+Status: design only (2026-12-31). Nothing here runs on a schedule, posts, or replaces the daily routine.
+
+## Agents
+
+| id | name | role | runs on | writes |
+| --- | --- | --- | --- | --- |
+| pia | Pia | Producer | cloud | `batch.json`, morning summary |
+| sam | Sam | Scout | cloud | `brief.json` |
+| wren | Wren | Writer | cloud | `script.json` |
+| faraz | Faraz | Fact-checker | cloud | `factcheck.json` |
+| ada | Ada | Art director | cloud | `storyboard.json` |
+| ani | Ani | Animator | PC (ComfyUI) | `shots/*.mp4` |
+| vik | Vik | Voice | PC | `voice.wav`, `words.json` |
+| edi | Edi | Editor | PC | `final.mp4`, `cover.png` |
+| quinn | Quinn | QA | PC checks, cloud review | `qa.json` |
+| pablo | Pablo | Publisher | cloud | `publish.json` (Buffer draft ids only) |
+
+## Job folder contract
+
+One folder per video: `jobs/<YYYY-MM-DD>/<slug>/`. Each agent reads the files before it and writes
+its own, then updates `status.json`:
+
+```json
+{"stage": 4, "stage_name": "Animate", "owner": "ani", "state": "working", "updated_at": "2026-12-31T22:10:00-06:00", "retries": 0, "note": ""}
+```
+
+Stages, in order: 0 Brief, 1 Script, 2 Facts, 3 Storyboard, 4 Animate, 5 Voice, 6 Edit, 7 QA, 8 Buffer draft, 9 Your yes.
+A failed fact check or QA sets `state` to `stuck` and the job never reaches Buffer.
+Large renders (mp4) are not committed to main; how they travel PC -> cloud is decided in phase 3.
+
+## Office board records
+
+The office page reads three collections from its own store. Cloud agents write them with db_write;
+the PC worker's path is tested in phase 2.
+
+- `agents/<id>`: `{state: working|done|waiting|stuck|off, doing, job, file, progress (0-100), gpu, updatedAt}`
+- `jobs/<id>`: `{title, note, stage (0-9), stuck, order, updatedAt}`
+- `events/<id>`: `{at (ISO time), agent, text}`, newest 30 shown
+
+## Hard limits
+
+Buffer drafts only; scheduling and posting wait for the user's yes. Free and local tools only, no paid
+Krea credits, no going past a free tool's limits. No installs or PC settings without the user's yes.
