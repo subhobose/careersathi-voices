@@ -1,9 +1,9 @@
 {
- "stage": 4,
- "stage_name": "Animate",
- "owner": "ani",
- "state": "waiting",
- "updated_at": "2026-12-31T22:05:00Z",
- "rounds": 0,
- "note": "ready for the PC; Instagram only; render before the long-form job"
+ "stage": 7,
+ "stage_name": "QA",
+ "owner": "quinn",
+ "state": "done",
+ "updated_at": "2026-12-31T23:43:00Z",
+ "rounds": 1,
+ "note": "passed QA on the PC; ready for the Buffer draft; nothing scheduled"
 }
