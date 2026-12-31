@@ -60,8 +60,8 @@ against the 3 closest library videos. Quinn's final look is a fresh session that
 - PC stages are plain scripts; a Claude session on the PC only steps in on a failure.
 
 ## Decided
-- 2026-12-31: 3 new videos a day, each as a Reel and a Short (user: "Start at 3").
+- 2026-12-31: 3 new Reels a day on Instagram (user: "Start at 3"). YouTube is long-form only, no Shorts (user: "Actually for yt let's do long form only"); long-form cadence proposed at 2 a week, waiting for the user.
 - 2026-12-31: all posting through Buffer, both platforms.
 - 2026-12-31: anime look, story-first, global by default.
 - 2026-12-31: PC can stay on 10 PM-6 AM (user: "Yes, it can"). Scheduled task and sleep settings still need the user's yes in phase 5.
-- 2026-12-31: posting slots, Dallas time: 8:30 AM, 12:30 PM, 7:00 PM on both platforms (user: "sure"); Sam reviews after week 1. Pablo drafts into these slots; scheduling waits for the morning yes.
+- 2026-12-31: posting slots, Dallas time: Instagram 8:30 AM, 12:30 PM, 7:00 PM (user: "sure"); YouTube long-form at 7:00 PM on its days, at least 24 h after the last YouTube post; Sam reviews after week 1. Pablo drafts into these slots; scheduling waits for the morning yes.
