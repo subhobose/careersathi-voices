@@ -1,0 +1,18 @@
+{
+ "job": "reel-ai-data-center-jobs-global",
+ "agent": "faraz",
+ "checked_at": "2026-12-31T22:05:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "over 600,000 new AI-enabled data center jobs created globally on LinkedIn in the last year",
+   "source": "https://news.linkedin.com/2026/2026-Davos-Press-Release",
+   "status": "pass"
+  },
+  {
+   "claim": "US jobs requiring AI literacy grew 70% year over year",
+   "source": "https://news.linkedin.com/2026/2026-Davos-Press-Release",
+   "status": "pass"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "job": "reel-entry-level-bar-us",
+ "agent": "sam",
+ "made_at": "2026-12-31T22:05:00Z",
+ "format": "instagram-reel",
+ "topic": "Entry level now asks for more experience",
+ "viral_model": "relatable skit: the job post everyone has seen",
+ "country": "United States",
+ "sources": {
+  "zip": "https://www.ziprecruiter-research.org/economic-insights-research/ai-employer-report-2026"
+ },
+ "audience": "global by default"
+}

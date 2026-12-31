@@ -1,0 +1,58 @@
+{
+ "job": "reel-ai-data-center-jobs-global",
+ "agent": "wren",
+ "made_at": "2026-12-31T22:05:00Z",
+ "version": 1,
+ "title": "AI's newest jobs come with a hard hat",
+ "hook": "AI's newest jobs come with a hard hat",
+ "frame0": {
+  "text": "600,000+",
+  "sub": "new AI-enabled data center jobs on LinkedIn, worldwide, in a year"
+ },
+ "lines": [
+  {
+   "t": 0,
+   "say": "LinkedIn counted over 600,000 new AI-enabled data center jobs worldwide in a year.",
+   "screen": "600,000+"
+  },
+  {
+   "t": 4.6,
+   "say": "Nova codes AI apps. Their friend Kai just got an AI job too.",
+   "screen": "AI job #2"
+  },
+  {
+   "t": 8.4,
+   "say": "Kai wears a hard hat. Every AI answer runs in a building someone has to build, wire and keep running.",
+   "screen": "hard hat"
+  },
+  {
+   "t": 14.4,
+   "say": "And in the US, LinkedIn says jobs asking for AI literacy grew 70 percent in a year.",
+   "screen": "+70%"
+  },
+  {
+   "t": 19.0,
+   "say": "So the AI boom isn't only for coders. Pick the part of it you'd enjoy.",
+   "screen": "not only coders"
+  },
+  {
+   "t": 23.4,
+   "say": "Which one are you, Nova or Kai?",
+   "screen": "Nova or Kai?"
+  }
+ ],
+ "length_s": 27.0,
+ "caption": "LinkedIn counted over 600,000 new AI-enabled data center jobs worldwide in a year, and in the US, jobs asking for AI literacy grew 70% (LinkedIn, Jan 14, 2026). Nova or Kai? 👇\n#aijobs #datacenter #careers #techjobs #skilledtrades #ai #careeradvice #anime",
+ "score": {
+  "frame0": 8,
+  "hook": 8,
+  "story": 8,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 7,
+  "length": 9,
+  "global": 8,
+  "average": 8.1,
+  "pass": true
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "job": "reel-deepfake-interviews-us",
+ "agent": "ada",
+ "made_at": "2026-12-31T22:05:00Z",
+ "cast": [
+  "Bit",
+  "Nova"
+ ],
+ "music": "upbeat lo-fi with a plucky bass",
+ "cover": {
+  "text": "17% caught a deepfake job candidate",
+  "frame_from_shot": 1
+ },
+ "style": "anime",
+ "version": 1,
+ "audience": "global by default",
+ "country_on_screen": "United States",
+ "shots": [
+  {
+   "n": 1,
+   "start": 0,
+   "end": 4.2,
+   "keyframe_prompt": "close-up of a laptop video call grid, one candidate's face glitching into digital blocks, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck watching from the next tile in shock, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the candidate's face flickers and glitches, Nova's eyes widen, smooth anime-style motion, stable character faces",
+   "on_screen": "17%",
+   "green_words": [
+    "17%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 2,
+   "start": 4.2,
+   "end": 9.4,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms pointing at a floating screen showing a candidate reading answers off a second glowing screen, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the hidden screen slides into view, Bit raises an eyebrow, smooth anime-style motion, stable character faces",
+   "on_screen": "46%",
+   "green_words": [
+    "46%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 3,
+   "start": 9.4,
+   "end": 12.8,
+   "keyframe_prompt": "a recruiter at a desk with three AI dashboards sorting resumes into piles, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "resumes fly into piles, smooth anime motion, smooth anime-style motion, stable character faces",
+   "on_screen": "87%",
+   "green_words": [
+    "87%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 4,
+   "start": 12.8,
+   "end": 17.6,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck looking at a small fine-print notice under a job post that says AI may be used, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms with a magnifying glass, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "camera pushes in on the fine print, smooth anime-style motion, stable character faces",
+   "on_screen": "35% tell you",
+   "green_words": [
+    "35%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 5,
+   "start": 17.6,
+   "end": 21.4,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck practicing out loud in front of a mirror at home, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding a stopwatch, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Nova gestures as they talk, Bit nods, smooth anime-style motion, stable character faces",
+   "on_screen": "practice out loud",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 6,
+   "start": 21.4,
+   "end": 25.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck confident on a video call, a green check mark beside their tile, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms giving a thumbs-up, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the green check pops in, Nova smiles, smooth anime-style motion, stable character faces",
+   "on_screen": "be the real one",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  }
+ ]
+}

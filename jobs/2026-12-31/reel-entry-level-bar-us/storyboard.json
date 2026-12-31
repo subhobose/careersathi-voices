@@ -1,0 +1,102 @@
+{
+ "job": "reel-entry-level-bar-us",
+ "agent": "ada",
+ "made_at": "2026-12-31T22:05:00Z",
+ "cast": [
+  "Bit",
+  "Nova"
+ ],
+ "music": "upbeat lo-fi with a plucky bass",
+ "cover": {
+  "text": "Entry level. 3 years' experience. Again?",
+  "frame_from_shot": 1
+ },
+ "style": "anime",
+ "version": 1,
+ "audience": "global by default",
+ "country_on_screen": "United States",
+ "shots": [
+  {
+   "n": 1,
+   "start": 0,
+   "end": 4.4,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck reading a job post on a phone that says ENTRY LEVEL and 3 YEARS EXPERIENCE, comedic disbelief, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Nova's jaw drops, the phone screen zooms, smooth anime-style motion, stable character faces",
+   "on_screen": "31%",
+   "green_words": [
+    "31%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 2,
+   "start": 4.4,
+   "end": 10.4,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms standing on a stack of resumes next to a ladder whose bottom rung is now higher off the ground, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the bottom rung slides up the ladder, smooth anime-style motion, stable character faces",
+   "on_screen": "31% raised the bar",
+   "green_words": [
+    "31%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 3,
+   "start": 10.4,
+   "end": 15.4,
+   "keyframe_prompt": "a small office where a friendly robot arm takes a stack of spreadsheet papers from a junior worker's desk, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "papers float from the desk to the robot arm, smooth anime-style motion, stable character faces",
+   "on_screen": "38% moved to AI",
+   "green_words": [
+    "38%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 4,
+   "start": 15.4,
+   "end": 19.6,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck looking at a glowing badge that reads AI SKILLS, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms pinning it on Nova's hoodie, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Bit pins the badge, it glows, smooth anime-style motion, stable character faces",
+   "on_screen": "74%",
+   "green_words": [
+    "74%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 5,
+   "start": 19.6,
+   "end": 24.6,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck at a laptop building a small AI app, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms cheering, a resume page with the project highlighted at the top, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the project line on the resume lights up green, smooth anime-style motion, stable character faces",
+   "on_screen": "1 real AI project",
+   "green_words": [
+    "1"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 6,
+   "start": 24.6,
+   "end": 28.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck back on the same job post, now with a confident smile, the bottom ladder rung in reach, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Nova steps up onto the rung, smooth anime-style motion, stable character faces",
+   "on_screen": "you",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  }
+ ]
+}

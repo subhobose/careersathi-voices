@@ -1,0 +1,99 @@
+{
+ "job": "reel-ai-data-center-jobs-global",
+ "agent": "ada",
+ "made_at": "2026-12-31T22:05:00Z",
+ "cast": [
+  "Bit",
+  "Nova",
+  "Kai"
+ ],
+ "music": "upbeat lo-fi with a plucky bass",
+ "cover": {
+  "text": "AI's newest jobs come with a hard hat",
+  "frame_from_shot": 1
+ },
+ "style": "anime",
+ "version": 1,
+ "audience": "global by default",
+ "country_on_screen": null,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0,
+   "end": 4.6,
+   "keyframe_prompt": "a huge glowing data center hall at night with endless server racks, tiny workers in hard hats, the number 600,000+ in the sky, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "slow drone push down the aisle, lights blink, smooth anime-style motion, stable character faces",
+   "on_screen": "600,000+",
+   "green_words": [
+    "600,000+"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 2,
+   "start": 4.6,
+   "end": 8.4,
+   "keyframe_prompt": "split screen: Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck coding at a laptop on the left, Kai, a friendly young technician with a neutral look, orange hard hat and hi-vis vest, waving on the right, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "both wave at each other across the split, smooth anime-style motion, stable character faces",
+   "on_screen": "AI job #2",
+   "green_words": [
+    "#2"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 3,
+   "start": 8.4,
+   "end": 14.4,
+   "keyframe_prompt": "Kai connecting thick cables in a server rack with cool blue air flowing, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding a flashlight, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "cables click in, cold air shimmers, smooth anime-style motion, stable character faces",
+   "on_screen": "hard hat",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 4,
+   "start": 14.4,
+   "end": 19.0,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms beside a glowing upward arrow labeled AI LITERACY, office workers of many backgrounds looking up, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the arrow shoots upward, smooth anime-style motion, stable character faces",
+   "on_screen": "+70%",
+   "green_words": [
+    "+70%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 5,
+   "start": 19.0,
+   "end": 23.4,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck and Kai high-fiving in front of the data center at dusk, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms between them, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "high five, sparkles, smooth anime-style motion, stable character faces",
+   "on_screen": "not only coders",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 6,
+   "start": 23.4,
+   "end": 27.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck and Kai both pointing at the camera with playful grins, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding two signs, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "both point at the viewer, smooth anime-style motion, stable character faces",
+   "on_screen": "Nova or Kai?",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  }
+ ]
+}

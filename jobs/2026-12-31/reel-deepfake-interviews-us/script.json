@@ -1,0 +1,58 @@
+{
+ "job": "reel-deepfake-interviews-us",
+ "agent": "wren",
+ "made_at": "2026-12-31T22:05:00Z",
+ "version": 1,
+ "title": "1 in 6 hiring managers caught a deepfake candidate",
+ "hook": "17% caught a deepfake job candidate",
+ "frame0": {
+  "text": "17%",
+  "sub": "of US hiring managers caught a deepfake in a video interview"
+ },
+ "lines": [
+  {
+   "t": 0,
+   "say": "17 percent of US hiring managers say they've caught a deepfake in a video interview.",
+   "screen": "17%"
+  },
+  {
+   "t": 4.2,
+   "say": "In Resume Genius's survey, nearly half have seen candidates use AI to answer interview questions.",
+   "screen": "46%"
+  },
+  {
+   "t": 9.4,
+   "say": "And 87 percent use AI themselves, somewhere in hiring.",
+   "screen": "87%"
+  },
+  {
+   "t": 12.8,
+   "say": "Only 35 percent say their company always tells candidates when AI is judging them.",
+   "screen": "35% tell you"
+  },
+  {
+   "t": 17.6,
+   "say": "So expect more live questions, and practice your answers out loud.",
+   "screen": "practice out loud"
+  },
+  {
+   "t": 21.4,
+   "say": "Because the face on the call has to be yours. Not the 17 percent.",
+   "screen": "be the real one"
+  }
+ ],
+ "length_s": 25.0,
+ "caption": "17% of US hiring managers say they've caught a deepfake in a video interview, and 46% have seen candidates use AI to answer questions (Resume Genius, 2026 AI Impact on Hiring Report). Would you notice? 👇\n#jobinterview #ai #deepfake #hiring #careeradvice #jobsearch #techjobs #anime",
+ "score": {
+  "frame0": 8,
+  "hook": 8,
+  "story": 8,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 7,
+  "length": 9,
+  "global": 7,
+  "average": 8.0,
+  "pass": true
+ }
+}

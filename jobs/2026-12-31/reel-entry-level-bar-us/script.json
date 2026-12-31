@@ -1,0 +1,58 @@
+{
+ "job": "reel-entry-level-bar-us",
+ "agent": "wren",
+ "made_at": "2026-12-31T22:05:00Z",
+ "version": 1,
+ "title": "Entry level now asks for more experience",
+ "hook": "Entry level. 3 years' experience. Again?",
+ "frame0": {
+  "text": "31%",
+  "sub": "of US employers say AI raised experience asks for entry-level roles"
+ },
+ "lines": [
+  {
+   "t": 0,
+   "say": "Entry level. Three years' experience. If that feels new, it partly is.",
+   "screen": "31%"
+  },
+  {
+   "t": 4.4,
+   "say": "31 percent of US employers told ZipRecruiter that AI has raised experience requirements for their entry-level roles.",
+   "screen": "31% raised the bar"
+  },
+  {
+   "t": 10.4,
+   "say": "38 percent have already moved basic data entry and processing off entry-level workers, to AI.",
+   "screen": "38% moved to AI"
+  },
+  {
+   "t": 15.4,
+   "say": "And 74 percent call AI skills a strong advantage, or a flat-out requirement.",
+   "screen": "74%"
+  },
+  {
+   "t": 19.6,
+   "say": "So make your first rung a real project you built with AI, and put it at the top of your resume.",
+   "screen": "1 real AI project"
+  },
+  {
+   "t": 24.6,
+   "say": "Then that entry-level post is talking to you.",
+   "screen": "you"
+  }
+ ],
+ "length_s": 28.0,
+ "caption": "31% of US employers say AI has raised experience requirements for their entry-level roles, and 74% call AI skills a strong advantage or a requirement (ZipRecruiter, 2026 AI Employer Report, survey of 1,000+ hiring professionals, June 2026). Seen this in a job post? 👇\n#entrylevel #firstjob #ai #jobsearch #resume #careeradvice #techjobs #anime",
+ "score": {
+  "frame0": 8,
+  "hook": 8,
+  "story": 8,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 7,
+  "length": 9,
+  "global": 7,
+  "average": 8.0,
+  "pass": true
+ }
+}

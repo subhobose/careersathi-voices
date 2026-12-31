@@ -1,0 +1,23 @@
+{
+ "job": "reel-entry-level-bar-us",
+ "agent": "faraz",
+ "checked_at": "2026-12-31T22:05:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "31% say AI has raised experience requirements for their entry-level roles",
+   "source": "https://www.ziprecruiter-research.org/economic-insights-research/ai-employer-report-2026",
+   "status": "pass"
+  },
+  {
+   "claim": "38% have moved basic data entry and processing off entry-level workers",
+   "source": "https://www.ziprecruiter-research.org/economic-insights-research/ai-employer-report-2026",
+   "status": "pass"
+  },
+  {
+   "claim": "74% call AI skills a strong advantage or a flat-out requirement",
+   "source": "https://www.ziprecruiter-research.org/economic-insights-research/ai-employer-report-2026",
+   "status": "pass"
+  }
+ ]
+}
