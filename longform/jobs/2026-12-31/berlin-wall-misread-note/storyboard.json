@@ -19,7 +19,8 @@
    "motion": "slow push-in on the paper",
    "on_screen": "November 9, 1989",
    "sfx": "room tone, paper rustle",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 0
   },
   {
    "n": 2,
@@ -31,7 +32,8 @@
    "motion": "slow lateral drift",
    "on_screen": "East Berlin",
    "sfx": "murmur",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 1
   },
   {
    "n": 3,
@@ -43,7 +45,8 @@
    "motion": "he shuffles papers and glances up, subtle motion only",
    "on_screen": "",
    "sfx": "paper shuffle",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 2
   },
   {
    "n": 4,
@@ -55,7 +58,8 @@
    "motion": "the strip slides in, amber underline draws",
    "on_screen": "\"Immediately\"",
    "sfx": "typewriter clack",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 2
   },
   {
    "n": 5,
@@ -67,7 +71,8 @@
    "motion": "the crowd surges forward through the gate, gentle camera push",
    "on_screen": "",
    "sfx": "crowd swell",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 3
   },
   {
    "n": 6,
@@ -79,7 +84,8 @@
    "motion": "fuse spark travels a short distance; title fades in",
    "on_screen": "THE LONG FUSE",
    "sfx": "fuse hiss, low drum",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 4
   },
   {
    "n": 7,
@@ -91,7 +97,8 @@
    "motion": "East and West halves tint blue and grey, Berlin highlights amber",
    "on_screen": "1945-1949",
    "sfx": "map rustle",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 5
   },
   {
    "n": 8,
@@ -103,7 +110,8 @@
    "motion": "slow parallax, foreground figures drift",
    "on_screen": "",
    "sfx": "street ambience",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 6
   },
   {
    "n": 9,
@@ -115,7 +123,8 @@
    "motion": "slow push-in",
    "on_screen": "August 13, 1961",
    "sfx": "wire scrape",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 7
   },
   {
    "n": 10,
@@ -127,7 +136,8 @@
    "motion": "layers build left to right with labels",
    "on_screen": "the death strip",
    "sfx": "pencil sketch sounds",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 8
   },
   {
    "n": 11,
@@ -139,7 +149,8 @@
    "motion": "candles light one row at a time",
    "on_screen": "at least 140 people died at the Wall, 1961-1989",
    "sfx": "soft tone",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 10
   },
   {
    "n": 12,
@@ -151,7 +162,8 @@
    "motion": "slow push-in",
    "on_screen": "January 1989",
    "sfx": "applause, distant",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 11
   },
   {
    "n": 13,
@@ -163,7 +175,8 @@
    "motion": "spark jumps south-east",
    "on_screen": "",
    "sfx": "fuse hiss",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 12
   },
   {
    "n": 14,
@@ -175,7 +188,8 @@
    "motion": "fence line dissolves segment by segment",
    "on_screen": "May 2, 1989",
    "sfx": "snip sounds",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 13
   },
   {
    "n": 15,
@@ -187,7 +201,8 @@
    "motion": "people walk through the gate, guards do not move, soft sunlight",
    "on_screen": "August 19, 1989 - nearly 700 people",
    "sfx": "birds, footsteps",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 14
   },
   {
    "n": 16,
@@ -199,7 +214,8 @@
    "motion": "headlights flicker, slow pan",
    "on_screen": "about 15,000 in three days",
    "sfx": "engines idling",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 15
   },
   {
    "n": 17,
@@ -211,7 +227,8 @@
    "motion": "slow drift",
    "on_screen": "Prague, September 1989",
    "sfx": "crowd murmur",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 16
   },
   {
    "n": 18,
@@ -223,7 +240,8 @@
    "motion": "crowd cheers, slight camera tilt down",
    "on_screen": "September 30, 1989",
    "sfx": "cheer",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 17
   },
   {
    "n": 19,
@@ -235,7 +253,8 @@
    "motion": "arrows draw around the Wall",
    "on_screen": "about 17,000 by train",
    "sfx": "map rustle",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 18
   },
   {
    "n": 20,
@@ -247,7 +266,8 @@
    "motion": "slow push-in",
    "on_screen": "Leipzig, October 9, 1989",
    "sfx": "crowd hum",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 19
   },
   {
    "n": 21,
@@ -259,7 +279,8 @@
    "motion": "crowd moves, police stay still",
    "on_screen": "more than 70,000",
    "sfx": "footsteps",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 20
   },
   {
    "n": 22,
@@ -271,7 +292,8 @@
    "motion": "banners rise one by one",
    "on_screen": "",
    "sfx": "chant, distant",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 21
   },
   {
    "n": 23,
@@ -283,7 +305,8 @@
    "motion": "slow pan",
    "on_screen": "40th anniversary, October 7",
    "sfx": "brass band, muffled",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 22
   },
   {
    "n": 24,
@@ -295,7 +318,8 @@
    "motion": "nameplate tips over",
    "on_screen": "Honecker steps down, October 18",
    "sfx": "thud",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 24
   },
   {
    "n": 25,
@@ -307,7 +331,8 @@
    "motion": "slow wide drift",
    "on_screen": "November 4, 1989",
    "sfx": "massive crowd",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 25
   },
   {
    "n": 26,
@@ -319,7 +344,8 @@
    "motion": "counter ticks up",
    "on_screen": "200,000+ left in 1989 by early November",
    "sfx": "ticking",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 26
   },
   {
    "n": 27,
@@ -331,7 +357,8 @@
    "motion": "slow push-in on the typewriter",
    "on_screen": "November 9, morning",
    "sfx": "typing",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 27
   },
   {
    "n": 28,
@@ -343,7 +370,8 @@
    "motion": "highlights draw line by line",
    "on_screen": "",
    "sfx": "highlighter squeak",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 28
   },
   {
    "n": 29,
@@ -355,7 +383,8 @@
    "motion": "circle draws",
    "on_screen": "planned start: November 10",
    "sfx": "pen",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 29
   },
   {
    "n": 30,
@@ -367,7 +396,8 @@
    "motion": "slow push to the empty chair",
    "on_screen": "",
    "sfx": "room murmur",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 31
   },
   {
    "n": 31,
@@ -379,7 +409,8 @@
    "motion": "quick handover, both keep walking",
    "on_screen": "",
    "sfx": "footsteps",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 32
   },
   {
    "n": 32,
@@ -391,7 +422,8 @@
    "motion": "clock hands advance quickly",
    "on_screen": "6:00 p.m.",
    "sfx": "clock tick",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 33
   },
   {
    "n": 33,
@@ -403,7 +435,8 @@
    "motion": "he reads, glances down",
    "on_screen": "just before 7:00 p.m.",
    "sfx": "voice under",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 34
   },
   {
    "n": 34,
@@ -415,7 +448,8 @@
    "motion": "hand rises",
    "on_screen": "\"When does it take effect?\"",
    "sfx": "chairs creak",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 35
   },
   {
    "n": 35,
@@ -427,7 +461,8 @@
    "motion": "slow push",
    "on_screen": "two reporters later claimed the question",
    "sfx": "soft tone",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 37
   },
   {
    "n": 36,
@@ -439,7 +474,8 @@
    "motion": "pages flip, a pause",
    "on_screen": "",
    "sfx": "paper flip, silence",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 38
   },
   {
    "n": 37,
@@ -451,7 +487,8 @@
    "motion": "words stamp on",
    "on_screen": "\"Immediately, without delay\"",
    "sfx": "stamp, stamp",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 39
   },
   {
    "n": 38,
@@ -463,7 +500,8 @@
    "motion": "paper scrolls",
    "on_screen": "AP: East Germany opens its borders",
    "sfx": "teleprinter",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 40
   },
   {
    "n": 39,
@@ -475,7 +513,8 @@
    "motion": "TV light flickers on faces",
    "on_screen": "8:00 p.m. - Tagesschau",
    "sfx": "TV news jingle-like tone (original)",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 41
   },
   {
    "n": 40,
@@ -487,7 +526,8 @@
    "motion": "members rise",
    "on_screen": "Bonn, that evening",
    "sfx": "hum of singing, muffled",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 43
   },
   {
    "n": 41,
@@ -499,7 +539,8 @@
    "motion": "slow push to the silent phone",
    "on_screen": "no orders",
    "sfx": "silence, buzz of lights",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 44
   },
   {
    "n": 42,
@@ -511,7 +552,8 @@
    "motion": "zoom in",
    "on_screen": "Bornholmer Strasse",
    "sfx": "map rustle",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 45
   },
   {
    "n": 43,
@@ -523,7 +565,8 @@
    "motion": "he stops chewing, stares",
    "on_screen": "",
    "sfx": "TV voice, muffled",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 46
   },
   {
    "n": 44,
@@ -535,7 +578,8 @@
    "motion": "slow push-in",
    "on_screen": "7:30 p.m. - 50 to 100 people",
    "sfx": "murmur",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 47
   },
   {
    "n": 45,
@@ -547,7 +591,8 @@
    "motion": "slow pull-out reveals the crowd size",
    "on_screen": "about 35 officers, thousands of people",
    "sfx": "crowd louder",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 48
   },
   {
    "n": 46,
@@ -559,7 +604,8 @@
    "motion": "stamp comes down",
    "on_screen": "9:20 p.m.",
    "sfx": "stamp",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 49
   },
   {
    "n": 47,
@@ -571,7 +617,8 @@
    "motion": "heads bob, slow drift",
    "on_screen": "\"Open the gate!\"",
    "sfx": "chant",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 51
   },
   {
    "n": 48,
@@ -583,7 +630,8 @@
    "motion": "receiver goes down",
    "on_screen": "",
    "sfx": "click",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 52
   },
   {
    "n": 49,
@@ -595,7 +643,8 @@
    "motion": "words write on",
    "on_screen": "about 11:30 p.m.",
    "sfx": "pen scratch",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 53
   },
   {
    "n": 50,
@@ -607,7 +656,8 @@
    "motion": "gate opens, crowd surges across",
    "on_screen": "about 20,000 in 45 minutes",
    "sfx": "roar",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 54
   },
   {
    "n": 51,
@@ -619,7 +669,8 @@
    "motion": "people dance, sparks",
    "on_screen": "around midnight",
    "sfx": "celebration",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 55
   },
   {
    "n": 52,
@@ -631,7 +682,8 @@
    "motion": "camera tracks along the fuse",
    "on_screen": "",
    "sfx": "fuse hiss",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 56
   },
   {
    "n": 53,
@@ -643,7 +695,8 @@
    "motion": "slow push",
    "on_screen": "The Collapse (Sarotte)",
    "sfx": "quiet",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 58
   },
   {
    "n": 54,
@@ -655,7 +708,8 @@
    "motion": "slow drift across",
    "on_screen": "both can be true",
    "sfx": "soft tone",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 60
   },
   {
    "n": 55,
@@ -667,7 +721,8 @@
    "motion": "slow push",
    "on_screen": "October 3, 1990",
    "sfx": "bells",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 62
   },
   {
    "n": 56,
@@ -679,7 +734,8 @@
    "motion": "slow push",
    "on_screen": "1997: sentenced, 2000: pardoned",
    "sfx": "gavel",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 63
   },
   {
    "n": 57,
@@ -691,7 +747,8 @@
    "motion": "chisel taps",
    "on_screen": "",
    "sfx": "chip, chip",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 64
   },
   {
    "n": 58,
@@ -703,7 +760,8 @@
    "motion": "page turns",
    "on_screen": "next: 1983",
    "sfx": "page turn, low drone",
-   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood"
+   "negative_prompt": "photorealistic, photo, 3D render, real news footage look, extra fingers, warped hands, distorted face, garbled text, watermark, gore, blood",
+   "line": 66
   }
  ]
 }

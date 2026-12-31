@@ -1,0 +1,479 @@
+{
+ "job": "berlin-wall-misread-note",
+ "agent": "wren",
+ "version": 1,
+ "made_at": "2026-12-31T20:55:00Z",
+ "free_timing": true,
+ "voice": "one calm narrator, same every episode; English; no time-stretching",
+ "lines": [
+  {
+   "n": 0,
+   "who": "narrator",
+   "say": "On the evening of November 9th, 1989, a tired government spokesman in East Berlin was handed a sheet of paper he hadn't read.",
+   "gap": 0.45,
+   "chapter": "Cold open"
+  },
+  {
+   "n": 1,
+   "who": "narrator",
+   "say": "He read it out live on television. A reporter asked one question: when does this start?",
+   "gap": 0.45,
+   "chapter": "Cold open"
+  },
+  {
+   "n": 2,
+   "who": "narrator",
+   "say": "He looked down, shuffled his notes, and guessed.",
+   "gap": 0.45,
+   "chapter": "Cold open"
+  },
+  {
+   "n": 3,
+   "who": "narrator",
+   "say": "Five hours later, the Berlin Wall was open. Not because anyone ordered it. Because nobody could take the words back.",
+   "gap": 0.45,
+   "chapter": "Cold open"
+  },
+  {
+   "n": 4,
+   "who": "narrator",
+   "say": "This is the story of the most important wrong answer of the twentieth century. And of the long fuse that made it explode.",
+   "gap": 1.0,
+   "chapter": "Cold open"
+  },
+  {
+   "n": 5,
+   "who": "narrator",
+   "say": "To understand that night, you have to know what the Wall was for.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 6,
+   "who": "narrator",
+   "say": "After the Second World War, Germany was split in two. The West became a democracy allied with the United States. The East, the German Democratic Republic, was a one-party state run by the Socialist Unity Party, under the shadow of the Soviet Union.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 7,
+   "who": "narrator",
+   "say": "Berlin sat deep inside East Germany, but it was split too. And through the gap in the middle of the city, people kept leaving. Many of them were young, and many were skilled. The East was losing the people it needed most.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 8,
+   "who": "narrator",
+   "say": "So on August 13th, 1961, it closed the gap. First barbed wire, then concrete. Over the years it grew into a strip of walls, fences, floodlights and guard towers.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 9,
+   "who": "narrator",
+   "say": "Officially it was a defence against the West. In practice, it pointed inward.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 10,
+   "who": "narrator",
+   "say": "Researchers at the Berlin Wall Memorial have counted at least 140 people who were killed at the Wall, or died in ways directly tied to it, between 1961 and 1989.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 11,
+   "who": "narrator",
+   "say": "For twenty-eight years, that was simply how things were. As late as January 1989, Erich Honecker, the man who ran East Germany, said the Wall would still be standing in fifty, even a hundred years, if the reasons for building it hadn't gone away.",
+   "gap": 0.45,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 12,
+   "who": "narrator",
+   "say": "Then, in 1989, the fuse was lit somewhere else entirely.",
+   "gap": 1.0,
+   "chapter": "1. A wall built to stop people leaving"
+  },
+  {
+   "n": 13,
+   "who": "narrator",
+   "say": "On May 2nd, 1989, Hungary, another country in the Soviet bloc, announced it would take down the electric fence along its border with Austria.",
+   "gap": 0.45,
+   "chapter": "2. The summer the leak began"
+  },
+  {
+   "n": 14,
+   "who": "narrator",
+   "say": "It sounded like a technical decision. It wasn't. East Germans were allowed to holiday in Hungary. And Austria was the West.",
+   "gap": 0.45,
+   "chapter": "2. The summer the leak began"
+  },
+  {
+   "n": 15,
+   "who": "narrator",
+   "say": "On August 19th, at a picnic near the Hungarian town of Sopron, a border gate was opened for about three hours. Nearly 700 East Germans walked through it. The Hungarian guards let them go.",
+   "gap": 0.45,
+   "chapter": "2. The summer the leak began"
+  },
+  {
+   "n": 16,
+   "who": "narrator",
+   "say": "On the night of September 10th, Hungary went further and opened its western border to East Germans completely. About fifteen thousand crossed in the first three days. By the end of the month, around thirty thousand had gone.",
+   "gap": 0.45,
+   "chapter": "2. The summer the leak began"
+  },
+  {
+   "n": 17,
+   "who": "narrator",
+   "say": "Others climbed into the gardens of the West German embassy in Prague and refused to leave. On September 30th, West Germany's foreign minister, Hans-Dietrich Genscher, stood on the embassy balcony and told them they could go. Trains carried about seventeen thousand of them to the West.",
+   "gap": 0.45,
+   "chapter": "2. The summer the leak began"
+  },
+  {
+   "n": 18,
+   "who": "narrator",
+   "say": "The Wall was still standing. But it had stopped working. You could now leave East Germany by taking the long way round.",
+   "gap": 1.0,
+   "chapter": "2. The summer the leak began"
+  },
+  {
+   "n": 19,
+   "who": "narrator",
+   "say": "And the people who didn't leave started to speak.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 20,
+   "who": "narrator",
+   "say": "Every Monday in the city of Leipzig, crowds gathered after prayers in the city's churches and marched. On October 9th, more than seventy thousand people walked through the city, even though police and armed units had been sent in. The units held back. A week later, there were about a hundred thousand.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 21,
+   "who": "narrator",
+   "say": "Their chants were simple. No violence. We're staying here. We are the people.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 22,
+   "who": "narrator",
+   "say": "The government had celebrated East Germany's fortieth birthday just two days before that Leipzig march, with the Soviet leader Mikhail Gorbachev as a guest. Within days, it was coming apart.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 23,
+   "who": "narrator",
+   "say": "On October 18th, Erich Honecker stepped down, officially for health reasons. His replacement, Egon Krenz, promised change.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 24,
+   "who": "narrator",
+   "say": "On November 4th, the largest protest in East Germany's history filled Alexanderplatz in East Berlin. Hundreds of thousands of people demanded free elections and a free press.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 25,
+   "who": "narrator",
+   "say": "By the end of the first week of November, more than two hundred thousand East Germans had already reached West Germany that year.",
+   "gap": 0.45,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 26,
+   "who": "narrator",
+   "say": "The new leadership needed a release valve. Fast.",
+   "gap": 1.0,
+   "chapter": "3. The people who stayed"
+  },
+  {
+   "n": 27,
+   "who": "narrator",
+   "say": "Their answer was a new travel rule.",
+   "gap": 0.45,
+   "chapter": "4. The fix"
+  },
+  {
+   "n": 28,
+   "who": "narrator",
+   "say": "On the morning of November 9th, officials from the interior ministry and the secret police, the Stasi, drafted it. East Germans could apply to travel or move to the West without giving a reason. Permits would be issued at short notice. People could leave through East Germany's own border crossings, including into West Berlin.",
+   "gap": 0.45,
+   "chapter": "4. The fix"
+  },
+  {
+   "n": 29,
+   "who": "narrator",
+   "say": "The plan was to announce it the next day, November 10th. That would give the border guards time to get their orders.",
+   "gap": 0.45,
+   "chapter": "4. The fix"
+  },
+  {
+   "n": 30,
+   "who": "narrator",
+   "say": "That afternoon, Egon Krenz read the text to the party's Central Committee. One man wasn't in the room: Günter Schabowski, the Politburo member who had become the government's spokesman.",
+   "gap": 0.45,
+   "chapter": "4. The fix"
+  },
+  {
+   "n": 31,
+   "who": "narrator",
+   "say": "Before Schabowski left for his evening press conference, Krenz handed him the paper. According to an account by Germany's Haus der Geschichte foundation, Krenz told him it would be world news.",
+   "gap": 0.45,
+   "chapter": "4. The fix"
+  },
+  {
+   "n": 32,
+   "who": "narrator",
+   "say": "Nobody told Schabowski about the start date.",
+   "gap": 1.0,
+   "chapter": "4. The fix"
+  },
+  {
+   "n": 33,
+   "who": "narrator",
+   "say": "The press conference began at six in the evening at the International Press Centre in East Berlin, live on East German television.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 34,
+   "who": "narrator",
+   "say": "It was long and dull. Committee changes. Reform plans. Reporters waited.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 35,
+   "who": "narrator",
+   "say": "Just before seven, near the very end, Schabowski reached the travel rule. He read it out, hesitantly, from the paper.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 36,
+   "who": "narrator",
+   "say": "The room woke up.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 37,
+   "who": "narrator",
+   "say": "A reporter asked: when does it take effect?",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 38,
+   "who": "narrator",
+   "say": "Two journalists would later both say the key question was theirs: Riccardo Ehrman of the Italian news agency ANSA, and Peter Brinkmann of the West German paper Bild.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 39,
+   "who": "narrator",
+   "say": "Schabowski scanned the page. The date wasn't where he looked. So he answered from what he thought the paper meant.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 40,
+   "who": "narrator",
+   "say": "As far as I know, he said, it comes into effect immediately. Without delay.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 41,
+   "who": "narrator",
+   "say": "Two small words. Sofort. Unverzüglich.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 42,
+   "who": "narrator",
+   "say": "Within minutes, the news agency AP ran a headline: East Germany opens its borders. At eight o'clock, West German television's evening news, the Tagesschau, led with the same line. Many East Germans watched West German TV every night.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 43,
+   "who": "narrator",
+   "say": "That evening, in Bonn, the West German parliament interrupted its session. The members stood up and sang the national anthem.",
+   "gap": 0.45,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 44,
+   "who": "narrator",
+   "say": "But at the Wall itself, nothing had changed. The guards had no orders. The rule they had been told about didn't start until tomorrow.",
+   "gap": 1.0,
+   "chapter": "5. Just before seven"
+  },
+  {
+   "n": 45,
+   "who": "narrator",
+   "say": "At the Bornholmer Strasse crossing in the north of the city, the officer in charge of passport control was Harald Jäger.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 46,
+   "who": "narrator",
+   "say": "He heard the announcement on television like everyone else. He called his superiors. Send people away, they told him.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 47,
+   "who": "narrator",
+   "say": "By half past seven, between fifty and a hundred East Berliners were waiting at the gate. Nobody went home. After eight o'clock, after the Tagesschau, the crowd kept growing.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 48,
+   "who": "narrator",
+   "say": "By the end of the evening, about thirty-five uniformed officers stood facing thousands of people.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 49,
+   "who": "narrator",
+   "say": "At around twenty past nine, Jäger was told to try a trick. Let the loudest ones through, and stamp their ID cards over the photo. The stamp meant they could never come back. They were, in effect, being expelled.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 50,
+   "who": "narrator",
+   "say": "It didn't work. Every person let through made the crowd louder. They chanted for the gate to open.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 51,
+   "who": "narrator",
+   "say": "Jäger and the other commanders had a choice. Hold the line with force, or open.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 52,
+   "who": "narrator",
+   "say": "At about half past eleven, they gave up on orders that weren't coming. Jäger's last report to his superiors was short: we can't hold it any more. We're flooding now.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 53,
+   "who": "narrator",
+   "say": "The gate opened. In the next forty-five minutes, about twenty thousand people crossed the bridge into West Berlin.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 54,
+   "who": "narrator",
+   "say": "By around midnight, the other crossings in Berlin were open too. At the Brandenburg Gate, people climbed onto the Wall and danced on top of it.",
+   "gap": 0.45,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 55,
+   "who": "narrator",
+   "say": "Nobody in power had decided to open the Berlin Wall. A crowd had, and a handful of officers who chose not to stop them.",
+   "gap": 1.0,
+   "chapter": "6. Bornholmer Strasse"
+  },
+  {
+   "n": 56,
+   "who": "narrator",
+   "say": "So did a misread note bring down the Wall?",
+   "gap": 0.45,
+   "chapter": "7. Was it really an accident?"
+  },
+  {
+   "n": 57,
+   "who": "narrator",
+   "say": "Yes, and no.",
+   "gap": 0.45,
+   "chapter": "7. Was it really an accident?"
+  },
+  {
+   "n": 58,
+   "who": "narrator",
+   "say": "The note decided the timing. If Schabowski had read the date correctly, the rule would have started the next day, with queues, forms and border guards who knew what to do. The opening would have been an official decision, made slowly, on the government's terms.",
+   "gap": 0.45,
+   "chapter": "7. Was it really an accident?"
+  },
+  {
+   "n": 59,
+   "who": "narrator",
+   "say": "The historian Mary Elise Sarotte called her book on that night The Collapse: The Accidental Opening of the Berlin Wall.",
+   "gap": 0.45,
+   "chapter": "7. Was it really an accident?"
+  },
+  {
+   "n": 60,
+   "who": "narrator",
+   "say": "But the note didn't create the pressure. Hungary's open border, the embassy crowds, the Monday marches and the security forces holding back in Leipzig had already made the Wall almost impossible to defend. Many people who lived through it give the credit to the crowds, not the paper.",
+   "gap": 0.45,
+   "chapter": "7. Was it really an accident?"
+  },
+  {
+   "n": 61,
+   "who": "narrator",
+   "say": "Both can be true. The fuse was long. The spark was small.",
+   "gap": 1.0,
+   "chapter": "7. Was it really an accident?"
+  },
+  {
+   "n": 62,
+   "who": "narrator",
+   "say": "Less than a year later, on October 3rd, 1990, Germany was reunited.",
+   "gap": 0.45,
+   "chapter": "8. What came after"
+  },
+  {
+   "n": 63,
+   "who": "narrator",
+   "say": "Günter Schabowski was later convicted alongside other former leaders over the deaths at the border. In 1997 a Berlin court sentenced him to three years in prison for manslaughter. He was pardoned in 2000 and died in 2015, aged eighty-six.",
+   "gap": 0.45,
+   "chapter": "8. What came after"
+  },
+  {
+   "n": 64,
+   "who": "narrator",
+   "say": "Riccardo Ehrman, one of the two reporters who said they asked the question, died in Madrid in December 2021, aged ninety-two.",
+   "gap": 0.45,
+   "chapter": "8. What came after"
+  },
+  {
+   "n": 65,
+   "who": "narrator",
+   "say": "In the days after November 9th, people chipped off pieces of the Wall to keep. It had been built to make leaving impossible. In the end it was opened by people who simply refused to go home.",
+   "gap": 0.45,
+   "chapter": "8. What came after"
+  },
+  {
+   "n": 66,
+   "who": "narrator",
+   "say": "Next time on The Long Fuse: the night in 1983 when one officer's gut feeling may have stopped a nuclear war.",
+   "gap": 1.0,
+   "chapter": "8. What came after"
+  }
+ ]
+}
