@@ -11,6 +11,7 @@ source; re-check counts on each Monday research run. Copy structure only, never 
 5. Payoff: the biggest number or the answer lands in the last 3 s.
 6. Loop: the last line leads back into the first.
 7. Length: 20-35 s for a Short.
+8. Global: understood anywhere; country details only when the data is one country's, and then named in the first line.
 
 ## Entries
 | Model | Views | Source | Structure kept |

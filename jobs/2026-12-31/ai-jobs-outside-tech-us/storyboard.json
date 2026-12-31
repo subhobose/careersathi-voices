@@ -4,7 +4,7 @@
   "made_at": "2026-12-31T16:36:00Z",
   "cast": [
     "Bit",
-    "Jordan"
+    "Nova"
   ],
   "music": "upbeat lo-fi with a plucky bass, lift at 12.8 s",
   "shots": [
@@ -26,7 +26,7 @@
       "n": 2,
       "start": 2.8,
       "end": 7.0,
-      "keyframe_prompt": "a grid of 12 job-title cards on a US office wall, one card glowing amber, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+      "keyframe_prompt": "a grid of 12 job-title cards on an office wall, one card glowing amber, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
       "motion_prompt": "camera slides along the grid, the glowing card pulses, smooth anime-style motion, stable character faces",
       "on_screen": "1 in 12",
       "green_words": [
@@ -104,7 +104,7 @@
       "n": 8,
       "start": 21.2,
       "end": 28.0,
-      "keyframe_prompt": "Jordan, American in their late 20s, olive bomber jacket and cap at a workbench adding a glowing +1 skill badge to their jacket, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms cheering, the crossed-out coder sign from shot 1 in the background, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+      "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral, globally relatable look, navy hoodie over a white tee, headphones around the neck at a workbench adding a glowing +1 skill badge to their jacket, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms cheering, the crossed-out coder sign from shot 1 in the background, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
       "motion_prompt": "badge clicks on with a sparkle, camera pulls back to the shot 1 sign, smooth anime-style motion, stable character faces",
       "on_screen": "+1 skill",
       "green_words": [
@@ -120,6 +120,7 @@
     "frame_from_shot": 1
   },
   "style": "anime",
-  "version": 2,
-  "model_note": "Keyframes from the anime image model on the PC, motion from Wan 2.2 image-to-video"
+  "version": 3,
+  "model_note": "Keyframes from the anime image model on the PC, motion from Wan 2.2 image-to-video",
+  "audience": "global by default"
 }

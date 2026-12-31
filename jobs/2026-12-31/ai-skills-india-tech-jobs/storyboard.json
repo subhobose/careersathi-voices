@@ -4,7 +4,7 @@
   "made_at": "2026-12-31T16:36:00Z",
   "cast": [
     "Bit",
-    "Riya"
+    "Nova"
   ],
   "music": "tense, quick electronic pulse, builds at 20 s, drops at 27 s",
   "shots": [
@@ -12,7 +12,7 @@
       "n": 1,
       "start": 0.0,
       "end": 2.8,
-      "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding up a giant glowing card reading 1 in 7, Bengaluru glass office behind, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+      "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding up a giant glowing card reading 1 in 7, modern glass-walled tech office behind, no country markers, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
       "motion_prompt": "Bit slams the card forward toward camera, slight camera push-in, smooth anime-style motion, stable character faces",
       "on_screen": "1 in 7",
       "green_words": [
@@ -55,7 +55,7 @@
       "n": 4,
       "start": 11.6,
       "end": 14.0,
-      "keyframe_prompt": "Riya, Indian woman in her mid 20s, short bob, teal kurta-style top over jeans at her desk leaning in to look at Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms, who covers its mouth like sharing a secret, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+      "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral, globally relatable look, navy hoodie over a white tee, headphones around the neck at her desk leaning in to look at Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms, who covers its mouth like sharing a secret, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
       "motion_prompt": "Bit leans toward camera, Riya's eyebrows rise, smooth anime-style motion, stable character faces",
       "on_screen": "the money",
       "green_words": [],
@@ -107,7 +107,7 @@
       "n": 8,
       "start": 27.4,
       "end": 31.0,
-      "keyframe_prompt": "Riya, Indian woman in her mid 20s, short bob, teal kurta-style top over jeans opening her resume on the laptop at night, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms on her shoulder holding the 1 in 7 card again, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+      "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral, globally relatable look, navy hoodie over a white tee, headphones around the neck opening her resume on the laptop at night, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms on her shoulder holding the 1 in 7 card again, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
       "motion_prompt": "slow push-in on the screen, Bit taps the card, smooth anime-style motion, stable character faces",
       "on_screen": "1 in 7?",
       "green_words": [
@@ -123,6 +123,8 @@
     "frame_from_shot": 1
   },
   "style": "anime",
-  "version": 2,
-  "model_note": "Keyframes from the anime image model on the PC, motion from Wan 2.2 image-to-video"
+  "version": 3,
+  "model_note": "Keyframes from the anime image model on the PC, motion from Wan 2.2 image-to-video",
+  "audience": "global by default",
+  "country_note": "India video: India label and rupee figures stay because the data is India’s; cast and setting stay global"
 }
