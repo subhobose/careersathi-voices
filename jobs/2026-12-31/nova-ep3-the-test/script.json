@@ -1,0 +1,86 @@
+{
+ "job": "nova-ep3-the-test",
+ "series": "Nova and Bit",
+ "episode": 3,
+ "agent": "wren",
+ "made_at": "2027-01-01T03:40:00Z",
+ "version": 1,
+ "title": "The test: AI is allowed",
+ "hook": "AI is allowed. That's the trap.",
+ "frame0": {
+  "text": "66%",
+  "sub": "of hiring teams that allow AI say catching its mistakes shows real skill"
+ },
+ "voices": {
+  "narrator": "as in Episode 1",
+  "bit": "Bit's voice",
+  "nova": "Nova's voice",
+  "interviewer": "calm, slightly flat android voice (same as the long-form interviewer)"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "The test. AI is allowed. That's the trap.",
+   "screen": "66%",
+   "t": 0.0
+  },
+  {
+   "who": "interviewer",
+   "say": "Use any AI tool you like. You have ten minutes.",
+   "screen": "",
+   "t": 3.5
+  },
+  {
+   "who": "nova",
+   "say": "Great. It wrote the whole thing!",
+   "screen": "",
+   "t": 7.0
+  },
+  {
+   "who": "bit",
+   "say": "Read it first. In CoderPad's 2026 survey, 66 percent of hiring teams that allow AI said catching its mistakes shows real skill.",
+   "screen": "66%: catch AI mistakes",
+   "t": 10.5
+  },
+  {
+   "who": "nova",
+   "say": "Wait. Line 12 deletes every user.",
+   "screen": "line 12",
+   "t": 14.0
+  },
+  {
+   "who": "bit",
+   "say": "And 54 percent of developers say losing AI tools would cut their productivity by 10 percent or more. Keep the skill.",
+   "screen": "54%",
+   "t": 17.5
+  },
+  {
+   "who": "interviewer",
+   "say": "You found it. Nobody else did.",
+   "screen": "",
+   "t": 21.0
+  },
+  {
+   "who": "narrator",
+   "say": "Then the offer came. With a number.",
+   "screen": "Episode 4: the offer",
+   "t": 24.5
+  }
+ ],
+ "length_s": 28.0,
+ "on_screen_source": "CoderPad, State of Tech Hiring 2026 (650+ developers and recruiters worldwide)",
+ "caption": "Episode 3: AI is allowed, and that's the trap. 66% of hiring teams that allow AI say catching its mistakes shows real skill (CoderPad, State of Tech Hiring 2026). Would you have spotted line 12? Episode 4 tomorrow 👇\n#novaandbit #coding #codinginterview #ai #developers #techjobs #careeradvice #anime",
+ "previously": "Episode 1 'Ghosted': Nova gets 0 replies, fixes one resume line, gets an interview invite; the interviewer isn't human",
+ "score": {
+  "frame0": 8,
+  "hook": 9,
+  "story": 9,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 8,
+  "length": 9,
+  "global": 8,
+  "average": 8.4,
+  "pass": true
+ }
+}

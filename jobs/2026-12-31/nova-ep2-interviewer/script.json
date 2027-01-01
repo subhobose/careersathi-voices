@@ -1,0 +1,86 @@
+{
+ "job": "nova-ep2-interviewer",
+ "series": "Nova and Bit",
+ "episode": 2,
+ "agent": "wren",
+ "made_at": "2027-01-01T03:40:00Z",
+ "version": 1,
+ "title": "The interviewer isn't human",
+ "hook": "Nova's interviewer isn't human.",
+ "frame0": {
+  "text": "17%",
+  "sub": "of US hiring managers caught a deepfake in a video interview"
+ },
+ "voices": {
+  "narrator": "as in Episode 1",
+  "bit": "Bit's voice",
+  "nova": "Nova's voice",
+  "interviewer": "calm, slightly flat android voice (same as the long-form interviewer)"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "Nova's interviewer isn't human.",
+   "screen": "17%",
+   "t": 0.0
+  },
+  {
+   "who": "interviewer",
+   "say": "Before we begin, I need to confirm you are real.",
+   "screen": "",
+   "t": 3.5
+  },
+  {
+   "who": "nova",
+   "say": "You're checking if I'm real?",
+   "screen": "",
+   "t": 7.0
+  },
+  {
+   "who": "bit",
+   "say": "17 percent of US hiring managers say they've caught a deepfake in a video interview.",
+   "screen": "17% caught deepfakes",
+   "t": 10.5
+  },
+  {
+   "who": "bit",
+   "say": "And nearly half have seen candidates use AI to answer the questions.",
+   "screen": "46%",
+   "t": 14.0
+  },
+  {
+   "who": "nova",
+   "say": "So what do I do?",
+   "screen": "",
+   "t": 17.5
+  },
+  {
+   "who": "bit",
+   "say": "Answer live. Out loud. Be the real one.",
+   "screen": "be the real one",
+   "t": 21.0
+  },
+  {
+   "who": "interviewer",
+   "say": "Verified. Now, a test. AI is allowed.",
+   "screen": "Episode 3: the test",
+   "t": 24.5
+  }
+ ],
+ "length_s": 28.0,
+ "on_screen_source": "Resume Genius, 2026 AI Impact on Hiring Report (US hiring managers)",
+ "caption": "Episode 2: the interviewer isn't human. 17% of US hiring managers say they've caught a deepfake in a video interview, and 46% have seen candidates use AI to answer (Resume Genius, 2026 AI Impact on Hiring Report). Episode 3 tomorrow 👇\n#novaandbit #jobinterview #ai #deepfake #jobsearch #careeradvice #anime #techjobs",
+ "previously": "Episode 1 'Ghosted': Nova gets 0 replies, fixes one resume line, gets an interview invite; the interviewer isn't human",
+ "score": {
+  "frame0": 8,
+  "hook": 9,
+  "story": 9,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 8,
+  "length": 9,
+  "global": 8,
+  "average": 8.4,
+  "pass": true
+ }
+}

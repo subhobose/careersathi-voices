@@ -1,0 +1,86 @@
+{
+ "job": "nova-ep4-the-offer",
+ "series": "Nova and Bit",
+ "episode": 4,
+ "agent": "wren",
+ "made_at": "2027-01-01T03:40:00Z",
+ "version": 1,
+ "title": "The offer: ask for the AI premium",
+ "hook": "The offer came in. Nova said no.",
+ "frame0": {
+  "text": "62%",
+  "sub": "wage premium for workers with AI skills, in PwC's study of job ads worldwide"
+ },
+ "voices": {
+  "narrator": "as in Episode 1",
+  "bit": "Bit's voice",
+  "nova": "Nova's voice",
+  "interviewer": "calm, slightly flat android voice (same as the long-form interviewer)"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "The offer came in. Nova almost said yes.",
+   "screen": "62%",
+   "t": 0.0
+  },
+  {
+   "who": "bit",
+   "say": "Wait. PwC studied over a billion job ads worldwide. Workers with AI skills get a 62 percent wage premium.",
+   "screen": "62% premium",
+   "t": 3.5
+  },
+  {
+   "who": "bit",
+   "say": "Last year it was 57 percent.",
+   "screen": "57% → 62%",
+   "t": 7.0
+  },
+  {
+   "who": "nova",
+   "say": "So the AI skills I showed in the test...",
+   "screen": "the test",
+   "t": 10.5
+  },
+  {
+   "who": "bit",
+   "say": "Are worth asking for. Name the skill, and ask for a number.",
+   "screen": "ask",
+   "t": 14.0
+  },
+  {
+   "who": "nova",
+   "say": "I'd like to talk about the salary.",
+   "screen": "",
+   "t": 17.5
+  },
+  {
+   "who": "interviewer",
+   "say": "...Let me check.",
+   "screen": "",
+   "t": 21.0
+  },
+  {
+   "who": "narrator",
+   "say": "Day one. A coworker says: just ask AI.",
+   "screen": "Episode 5: day one",
+   "t": 24.5
+  }
+ ],
+ "length_s": 28.0,
+ "on_screen_source": "PwC, 2026 Global AI Jobs Barometer (over 1 billion job ads worldwide)",
+ "caption": "Episode 4: the offer. Workers with AI skills get a 62% wage premium, up from 57% a year earlier (PwC, 2026 Global AI Jobs Barometer, over 1 billion job ads worldwide). Would you negotiate? Episode 5 next 👇\n#novaandbit #salary #negotiation #joboffer #aiskills #careeradvice #anime #techjobs",
+ "previously": "Episode 1 'Ghosted': Nova gets 0 replies, fixes one resume line, gets an interview invite; the interviewer isn't human",
+ "score": {
+  "frame0": 8,
+  "hook": 9,
+  "story": 9,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 8,
+  "length": 9,
+  "global": 8,
+  "average": 8.4,
+  "pass": true
+ }
+}

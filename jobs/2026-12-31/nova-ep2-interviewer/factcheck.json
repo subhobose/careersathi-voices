@@ -1,0 +1,18 @@
+{
+ "job": "nova-ep2-interviewer",
+ "agent": "faraz",
+ "checked_at": "2027-01-01T03:40:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "17% caught candidates using deepfakes during video interviews",
+   "source": "https://resumegenius.com/blog/job-hunting/ai-impact-on-hiring-2026",
+   "status": "pass"
+  },
+  {
+   "claim": "46% have seen candidates use AI to answer interview questions",
+   "source": "https://resumegenius.com/blog/job-hunting/ai-impact-on-hiring-2026",
+   "status": "pass"
+  }
+ ]
+}

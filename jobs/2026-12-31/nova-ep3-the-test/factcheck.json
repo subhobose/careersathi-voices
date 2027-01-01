@@ -1,0 +1,18 @@
+{
+ "job": "nova-ep3-the-test",
+ "agent": "faraz",
+ "checked_at": "2027-01-01T03:40:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "66% (of respondents who allow AI) say catching and fixing AI mistakes is a signal of real skill",
+   "source": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/",
+   "status": "pass"
+  },
+  {
+   "claim": "54% of developers say productivity would drop 10% or more if AI tools were removed",
+   "source": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/",
+   "status": "pass"
+  }
+ ]
+}
