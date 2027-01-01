@@ -1,9 +1,9 @@
 {
- "stage": 4,
- "stage_name": "Animate",
- "owner": "ani",
- "state": "waiting",
- "updated_at": "2027-01-01T03:40:00Z",
- "rounds": 0,
- "note": "Episode 3 for Jan 1; 10 PM night run"
+ "stage": 7,
+ "stage_name": "QA",
+ "owner": "quinn",
+ "state": "done",
+ "updated_at": "2027-01-01T05:22:59Z",
+ "rounds": 1,
+ "note": "passed QA on the PC; ready for the Buffer draft; nothing scheduled"
 }

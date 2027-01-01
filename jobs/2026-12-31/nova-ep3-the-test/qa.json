@@ -1,0 +1,43 @@
+{
+ "job": "nova-ep3-the-test",
+ "agent": "quinn",
+ "checked_at": "2027-01-01T05:22:59Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 31.68,
+  "loudness_lufs": -14.1,
+  "peak_dbfs": -4.6
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and 18 frames of the final video",
+  "captions_readable_on_phone": "checked at 256 px wide",
+  "spoken_lines_match_script": "98% word match in an automatic transcript of the final mix; the only differences are that it writes ten as a digit and spells CoderPad differently",
+  "numbers_match_script_and_factcheck": true
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [
+  {
+   "shot": 3,
+   "what": "edit",
+   "why": "Nova's raised hand deformed near the end, so only the clean first part plays, forward then back"
+  }
+ ],
+ "known_small_flaws": [
+  "31.7 s instead of the planned 28 s, to keep every line at its natural pace",
+  "the android interviewer is drawn a little brighter and more machine-like here than in Episode 2",
+  "shots 4 and 6 play slower than real time, because their spoken lines are long"
+ ],
+ "render": {
+  "drawings": 12,
+  "clips": 8,
+  "clip_minutes_including_queue_time": 21
+ }
+}
