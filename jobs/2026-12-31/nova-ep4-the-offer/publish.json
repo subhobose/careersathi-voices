@@ -5,7 +5,8 @@
  "channel": "instagram careersathi_",
  "buffer_post_id": "6b3798c94ded4d9c91ec1e52",
  "buffer_asset_id": "6b3798b6ab26feef8bb4043f",
- "status": "draft",
- "scheduled": null,
- "fresh_eyes": "pass"
+ "status": "scheduled",
+ "scheduled": "2027-01-02T04:00:00Z",
+ "fresh_eyes": "pass",
+ "approved": "user 'Go ahead' 2027-01-01T20:40Z"
 }
