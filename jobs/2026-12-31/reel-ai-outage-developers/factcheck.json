@@ -1,0 +1,23 @@
+{
+ "job": "reel-ai-outage-developers",
+ "agent": "faraz",
+ "checked_at": "2027-01-01T01:05:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "54% of developers say their productivity would drop by 10% or more if AI tools were removed",
+   "source": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/",
+   "status": "pass"
+  },
+  {
+   "claim": "82% of developers find GenAI at least somewhat useful, up from 76% in 2025",
+   "source": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/",
+   "status": "pass"
+  },
+  {
+   "claim": "66% (of respondents who allow AI) say catching and fixing AI mistakes is a signal of real skill",
+   "source": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/",
+   "status": "pass"
+  }
+ ]
+}

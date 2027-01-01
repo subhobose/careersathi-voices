@@ -1,0 +1,23 @@
+{
+ "job": "reel-ai-skills-pay-premium-global",
+ "agent": "faraz",
+ "checked_at": "2027-01-01T01:05:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "Wage premiums for workers with AI skills have risen to 62% (from 57% in last year's Barometer)",
+   "source": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-global-findings.pdf",
+   "status": "pass"
+  },
+  {
+   "claim": "Over 1 billion job advertisements analysed globally",
+   "source": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-global-findings.pdf",
+   "status": "pass"
+  },
+  {
+   "claim": "Skills for the most AI-exposed jobs are changing twice as fast as in least exposed roles",
+   "source": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-global-findings.pdf",
+   "status": "pass"
+  }
+ ]
+}

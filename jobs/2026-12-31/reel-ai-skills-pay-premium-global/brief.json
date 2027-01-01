@@ -1,0 +1,14 @@
+{
+ "job": "reel-ai-skills-pay-premium-global",
+ "agent": "sam",
+ "made_at": "2027-01-01T01:05:00Z",
+ "format": "instagram-reel",
+ "for_date": "2027-01-01",
+ "topic": "Same job, 62% more pay",
+ "viral_model": "side-by-side comparison with a money twist",
+ "country": "global",
+ "sources": {
+  "pwc": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-global-findings.pdf"
+ },
+ "audience": "global by default"
+}

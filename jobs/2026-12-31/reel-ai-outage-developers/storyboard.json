@@ -1,0 +1,102 @@
+{
+ "job": "reel-ai-outage-developers",
+ "agent": "ada",
+ "made_at": "2027-01-01T01:05:00Z",
+ "cast": [
+  "Bit",
+  "Nova"
+ ],
+ "music": "upbeat lo-fi with a plucky bass",
+ "cover": {
+  "text": "The AI tools went down. Then this happened.",
+  "frame_from_shot": 1
+ },
+ "style": "anime",
+ "version": 1,
+ "audience": "global by default",
+ "country_on_screen": null,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0,
+   "end": 4.2,
+   "keyframe_prompt": "a tech office where every monitor shows a red AI UNAVAILABLE banner, developers freezing mid-typing, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck in the middle, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "banners flash red one by one, developers freeze, smooth anime-style motion, stable character faces",
+   "on_screen": "54%",
+   "green_words": [
+    "54%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 2,
+   "start": 4.2,
+   "end": 11.0,
+   "keyframe_prompt": "a developer dramatically clutching a keyboard in slow motion panic, papers flying, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding a 54% sign, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "papers fly in slow motion, comedic, smooth anime-style motion, stable character faces",
+   "on_screen": "54%: −10% or more",
+   "green_words": [
+    "54%:",
+    "−10%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 3,
+   "start": 11.0,
+   "end": 15.2,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms beside a glowing bar going from 76 to 82 labeled useful, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck nodding, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the bar rises with a spark, smooth anime-style motion, stable character faces",
+   "on_screen": "76% → 82%",
+   "green_words": [
+    "76%",
+    "82%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 4,
+   "start": 15.2,
+   "end": 21.0,
+   "keyframe_prompt": "interview room, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck pointing out a red underlined bug in AI-written code on a big screen, an impressed interviewer, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the bug line highlights red, the interviewer's eyebrows rise, smooth anime-style motion, stable character faces",
+   "on_screen": "66%: catch AI mistakes",
+   "green_words": [
+    "66%:"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 5,
+   "start": 21.0,
+   "end": 24.6,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck calmly typing code by hand while the red banners turn green, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms relieved, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the banners switch to green, smooth anime-style motion, stable character faces",
+   "on_screen": "keep the skill",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 6,
+   "start": 24.6,
+   "end": 28.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck and Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms looking at the camera, Bit holding a sign with a question mark, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "both lean toward the viewer, smooth anime-style motion, stable character faces",
+   "on_screen": "could you?",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  }
+ ]
+}

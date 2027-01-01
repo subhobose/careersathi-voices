@@ -1,0 +1,58 @@
+{
+ "job": "reel-ai-skills-pay-premium-global",
+ "agent": "wren",
+ "made_at": "2027-01-01T01:05:00Z",
+ "version": 1,
+ "title": "Same job, 62% more pay",
+ "hook": "Same job. One of them earns 62% more.",
+ "frame0": {
+  "text": "62%",
+  "sub": "wage premium for workers with AI skills, in PwC's study of job ads worldwide"
+ },
+ "lines": [
+  {
+   "t": 0,
+   "say": "Same job title. Same desk. One of them earns 62 percent more.",
+   "screen": "62%"
+  },
+  {
+   "t": 4.0,
+   "say": "PwC looked at over a billion job ads around the world. Workers with AI skills get a 62 percent wage premium.",
+   "screen": "1 billion job ads"
+  },
+  {
+   "t": 10.2,
+   "say": "Last year it was 57 percent. The gap is growing.",
+   "screen": "57% → 62%"
+  },
+  {
+   "t": 13.6,
+   "say": "And the skills for the most AI-exposed jobs are changing twice as fast as in other jobs.",
+   "screen": "2x faster"
+  },
+  {
+   "t": 18.6,
+   "say": "So the raise isn't only in a new job. It can start with one new skill in the job you have.",
+   "screen": "+1 skill"
+  },
+  {
+   "t": 23.4,
+   "say": "Which side of the 62 percent are you on?",
+   "screen": "which side?"
+  }
+ ],
+ "length_s": 27.0,
+ "caption": "Workers with AI skills get a 62% wage premium, up from 57% a year earlier, in PwC's 2026 Global AI Jobs Barometer, which analysed over 1 billion job ads worldwide. Which side are you on? 👇\n#aiskills #salary #careergrowth #ai #jobs #careeradvice #techjobs #anime",
+ "score": {
+  "frame0": 8,
+  "hook": 8,
+  "story": 8,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 7,
+  "length": 9,
+  "global": 9,
+  "average": 8.1,
+  "pass": true
+ }
+}

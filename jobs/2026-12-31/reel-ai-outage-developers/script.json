@@ -1,0 +1,58 @@
+{
+ "job": "reel-ai-outage-developers",
+ "agent": "wren",
+ "made_at": "2027-01-01T01:05:00Z",
+ "version": 1,
+ "title": "The day the AI tools went down",
+ "hook": "The AI tools went down. Then this happened.",
+ "frame0": {
+  "text": "54%",
+  "sub": "of developers say losing AI tools would cut their productivity 10% or more"
+ },
+ "lines": [
+  {
+   "t": 0,
+   "say": "The AI tools went down at Nova's office. The developers did not take it well.",
+   "screen": "54%"
+  },
+  {
+   "t": 4.2,
+   "say": "In CoderPad's 2026 tech hiring survey, 54 percent of developers said losing AI tools would cut their productivity by 10 percent or more.",
+   "screen": "54%: −10% or more"
+  },
+  {
+   "t": 11.0,
+   "say": "82 percent said AI is at least somewhat useful, up from 76 percent a year before.",
+   "screen": "76% → 82%"
+  },
+  {
+   "t": 15.2,
+   "say": "And recruiters who allow AI in interviews said the top sign of real skill is catching and fixing the AI's mistakes.",
+   "screen": "66%: catch AI mistakes"
+  },
+  {
+   "t": 21.0,
+   "say": "So use the tools, but keep the skill that works when they don't.",
+   "screen": "keep the skill"
+  },
+  {
+   "t": 24.6,
+   "say": "Could you still do your job if the AI went down?",
+   "screen": "could you?"
+  }
+ ],
+ "length_s": 28.0,
+ "caption": "54% of developers say losing AI tools would cut their productivity by 10% or more, and 66% of respondents who allow AI say catching its mistakes shows real skill (CoderPad, State of Tech Hiring 2026, 650+ developers and recruiters worldwide). Could you work without it? 👇\n#developers #coding #ai #softwareengineer #techjobs #programming #careeradvice #anime",
+ "score": {
+  "frame0": 8,
+  "hook": 8,
+  "story": 8,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 7,
+  "length": 9,
+  "global": 9,
+  "average": 8.1,
+  "pass": true
+ }
+}

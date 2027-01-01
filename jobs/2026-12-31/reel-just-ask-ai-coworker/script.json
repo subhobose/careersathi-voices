@@ -1,0 +1,58 @@
+{
+ "job": "reel-just-ask-ai-coworker",
+ "agent": "wren",
+ "made_at": "2027-01-01T01:05:00Z",
+ "version": 1,
+ "title": "When your coworker says just ask AI",
+ "hook": "\"Have you tried asking AI?\"",
+ "frame0": {
+  "text": "1 in 4",
+  "sub": "workers who use AI have sent a colleague to AI before helping them"
+ },
+ "lines": [
+  {
+   "t": 0,
+   "say": "Nova asks a coworker for help. He says: have you tried asking AI?",
+   "screen": "1 in 4"
+  },
+  {
+   "t": 4.2,
+   "say": "In a CNBC and SurveyMonkey survey, 23 percent of workers who use AI have sent a colleague to AI before helping them.",
+   "screen": "23%"
+  },
+  {
+   "t": 10.0,
+   "say": "Three in ten workers now use AI every day at work.",
+   "screen": "3 in 10 daily"
+  },
+  {
+   "t": 13.2,
+   "say": "But 55 percent say their company has no official AI policy.",
+   "screen": "55% no policy"
+  },
+  {
+   "t": 17.2,
+   "say": "So nobody told Nova whether it's allowed. Ask your manager once, and save the answer.",
+   "screen": "ask once"
+  },
+  {
+   "t": 21.6,
+   "say": "And if a coworker asks you for help? Maybe just help them.",
+   "screen": "just help"
+  }
+ ],
+ "length_s": 25.0,
+ "caption": "23% of workers who use AI have sent a colleague to AI before helping them, and 55% say their company has no official AI policy (CNBC and SurveyMonkey, Q3 2026 AI & Jobs Survey). Has this happened to you? 👇\n#officelife #ai #chatgpt #coworkers #worklife #careeradvice #techjobs #anime",
+ "score": {
+  "frame0": 8,
+  "hook": 8,
+  "story": 8,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 7,
+  "length": 9,
+  "global": 9,
+  "average": 8.1,
+  "pass": true
+ }
+}

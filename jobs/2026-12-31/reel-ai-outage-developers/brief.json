@@ -1,0 +1,14 @@
+{
+ "job": "reel-ai-outage-developers",
+ "agent": "sam",
+ "made_at": "2027-01-01T01:05:00Z",
+ "format": "instagram-reel",
+ "for_date": "2027-01-01",
+ "topic": "The day the AI tools went down",
+ "viral_model": "comedic disaster skit",
+ "country": "global",
+ "sources": {
+  "coderpad": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/"
+ },
+ "audience": "global by default"
+}

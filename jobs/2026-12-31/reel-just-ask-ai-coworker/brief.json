@@ -1,0 +1,14 @@
+{
+ "job": "reel-just-ask-ai-coworker",
+ "agent": "sam",
+ "made_at": "2027-01-01T01:05:00Z",
+ "format": "instagram-reel",
+ "for_date": "2027-01-01",
+ "topic": "When your coworker says just ask AI",
+ "viral_model": "relatable office skit with a punchline",
+ "country": "global",
+ "sources": {
+  "cnbc": "https://www.surveymonkey.com/curiosity/cnbc-ai-work-survey-august-2026/"
+ },
+ "audience": "global by default"
+}

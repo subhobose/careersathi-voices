@@ -1,0 +1,103 @@
+{
+ "job": "reel-ai-skills-pay-premium-global",
+ "agent": "ada",
+ "made_at": "2027-01-01T01:05:00Z",
+ "cast": [
+  "Bit",
+  "Nova"
+ ],
+ "music": "upbeat lo-fi with a plucky bass",
+ "cover": {
+  "text": "Same job. One of them earns 62% more.",
+  "frame_from_shot": 1
+ },
+ "style": "anime",
+ "version": 1,
+ "audience": "global by default",
+ "country_on_screen": null,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0,
+   "end": 4.0,
+   "keyframe_prompt": "split office desk, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck on the left and an identical coworker twin on the right in the same outfit, a payslip above each, the right one glowing green with +62%, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the green payslip pops up and glows, both look at it, smooth anime-style motion, stable character faces",
+   "on_screen": "62%",
+   "green_words": [
+    "62%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 2,
+   "start": 4.0,
+   "end": 10.2,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms standing on a mountain of tiny job ad cards that stretches to the horizon, holding one up to the light, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "cards flutter like snow around Bit, smooth anime-style motion, stable character faces",
+   "on_screen": "1 billion job ads",
+   "green_words": [
+    "1"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 3,
+   "start": 10.2,
+   "end": 13.6,
+   "keyframe_prompt": "a glowing bar growing from 57 to 62 on a dark navy wall, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck watching, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the bar grows with a spark at the top, smooth anime-style motion, stable character faces",
+   "on_screen": "57% → 62%",
+   "green_words": [
+    "57%",
+    "62%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 4,
+   "start": 13.6,
+   "end": 18.6,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck running on a treadmill made of skill badges that speeds up, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding a speed dial turned to 2x, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the treadmill speeds up, comedic sweat drop, smooth anime-style motion, stable character faces",
+   "on_screen": "2x faster",
+   "green_words": [
+    "2x"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 5,
+   "start": 18.6,
+   "end": 23.4,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck at their own desk learning on a laptop, a small skill badge appearing on their hoodie, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms cheering, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the badge appears with a sparkle, smooth anime-style motion, stable character faces",
+   "on_screen": "+1 skill",
+   "green_words": [
+    "+1"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 6,
+   "start": 23.4,
+   "end": 27.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck and Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms pointing at the camera with two signs reading 57 and 62, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "both point at the viewer, the 62 sign glows, smooth anime-style motion, stable character faces",
+   "on_screen": "which side?",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  }
+ ]
+}
