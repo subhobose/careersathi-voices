@@ -1,9 +1,9 @@
 {
- "stage": 7,
- "stage_name": "QA",
- "owner": "quinn",
- "state": "done",
- "updated_at": "2027-01-01T04:49:31Z",
+ "stage": 9,
+ "stage_name": "Your yes",
+ "owner": "pablo",
+ "state": "waiting",
+ "updated_at": "2027-01-01T12:15:30Z",
  "rounds": 1,
- "note": "passed QA on the PC; ready for the Buffer draft; nothing scheduled"
+ "note": "Instagram draft in Buffer; waiting for your yes and a time"
 }
