@@ -1,0 +1,51 @@
+{
+ "job": "longform-ai-engineer",
+ "agent": "quinn",
+ "checked_at": "2027-01-01T02:09:51Z",
+ "result": "pass",
+ "video": {
+  "size": "1920x1080",
+  "fps": 30,
+  "duration_s": 439.97,
+  "lufs": -14.1,
+  "peak_dbfs": -4.5,
+  "megabytes": 90.7
+ },
+ "thumbnail": {
+  "size": "1280x720",
+  "megabytes": 0.6,
+  "readable_at_320px": true,
+  "number_also_in_video": "$155K is shown and said in the Pay chapter, before 3:00"
+ },
+ "passed": {
+  "no_warped_hands_or_faces": "every drawing looked at, 6 frames of each animated shot, 60 frames of the final video",
+  "captions_and_cards_readable": "checked at 330 px wide",
+  "spoken_lines_match_script": "0.952 match; the differences are number formats and the checker mishearing tech words such as LangChain, GenAI and PyTorch",
+  "numbers_match_script_and_factcheck": true,
+  "no_silent_or_black_gaps": true,
+  "chapters_in_youtube_json": "0:00, 0:25, 1:19, 2:20, 3:15, 4:20, 6:12, 6:50, from the final cut"
+ },
+ "not_checked": [
+  "how the voices, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [
+  "About 25 drawings: a second Bit, black blocks at the side, off faces",
+  "Shots 2 and 20: Bit grew a mouth while moving",
+  "Shot 2: an odd mirrored lamp painted out",
+  "Lines 20, 41, 43, 44 and 53 recorded again for clarity"
+ ],
+ "known_small_flaws": [
+  "Bit's trim and size vary a little between shots",
+  "The interviewer's head shape varies a little between close-ups and wide shots",
+  "Nova's hair shade shifts slightly with the lighting",
+  "42 of the 58 shots are still drawings with a slow camera move, as planned",
+  "In shot 16 Bit's right edge goes soft behind the search cards",
+  "final.mp4 is compressed to stay under GitHub's 100 MB limit; the higher-quality master stays on the PC"
+ ],
+ "render": {
+  "drawings_made": 103,
+  "clips_made": 18,
+  "clip_minutes": 97
+ }
+}
