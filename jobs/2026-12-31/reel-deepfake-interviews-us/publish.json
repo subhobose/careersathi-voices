@@ -7,5 +7,6 @@
  "buffer_asset_id": "6b36f7fa4d8747557a1adffa",
  "status": "draft",
  "scheduled": null,
- "fresh_eyes": "pass: frame 0 number readable, captions clear of faces, on-model cast, source on screen"
+ "fresh_eyes": "pass: frame 0 number readable, captions clear of faces, on-model cast, source on screen",
+ "note": "7:30 PM slot missed; held as draft until the user picks a new time"
 }
