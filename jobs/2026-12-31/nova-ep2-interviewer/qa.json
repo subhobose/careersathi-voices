@@ -1,0 +1,43 @@
+{
+ "job": "nova-ep2-interviewer",
+ "agent": "quinn",
+ "checked_at": "2027-01-01T04:49:31Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 24.48,
+  "loudness_lufs": -14.1,
+  "peak_dbfs": -4.7
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and 18 frames of the final video",
+  "captions_readable_on_phone": "checked at 256 px wide",
+  "spoken_lines_match_script": "98% word match in an automatic transcript of the final mix; the only difference is that it spells deepfake as two words",
+  "numbers_match_script_and_factcheck": true
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [
+  {
+   "shot": 4,
+   "what": "clip",
+   "why": "the deepfake glitch faded away after the first second and a second figure appeared beside the monitor"
+  }
+ ],
+ "known_small_flaws": [
+  "24.5 s instead of the planned 28 s, to keep every line at its natural pace",
+  "Nova closes her eyes at the end of shot 1",
+  "the robot's raised arm in shot 5 is a soft smudge"
+ ],
+ "render": {
+  "drawings": 13,
+  "clips": 9,
+  "clip_minutes_including_queue_time": 26
+ }
+}
