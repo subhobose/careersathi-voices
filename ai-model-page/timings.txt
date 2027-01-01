@@ -1,0 +1,15 @@
+AI model page samples - timings
+Model: RealVisXL_V5.0_Lightning_fp16.safetensors (SG161222/RealVisXL_V5.0_Lightning, openrail++, 6.94 GB, SHA-256 verified)
+Download time: 227.2 s (about 3 min 47 s, 30.5 MB/s)
+Settings: 832x1216, 5 steps, CFG 1.5, DPM++ SDE Karras, RTX 5070 Ti, ComfyUI
+
+Seconds per image (base render of the chosen take)
+1_emerald_rooftop        seed 54    2.36 s   touch-ups: nose stud, both hands redrawn
+2_chikankari_street      seed 46    2.37 s   touch-ups: nose stud
+3_black_anarkali_night   seed 51    2.53 s   touch-ups: nose stud, hands redrawn
+4_mirrorwork_twirl       seed 34    2.37 s   touch-ups: nose stud, top, face and one hand redrawn
+5_ivory_headshot         seed 202   2.38 s   touch-ups: nose stud
+6_pastel_chai            seed 22    2.39 s   touch-ups: nose stud
+
+The very first image took 7.78 s because it included loading the model.
+Touch-up time was not measured separately.
