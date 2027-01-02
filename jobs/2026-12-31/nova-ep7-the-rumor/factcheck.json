@@ -1,0 +1,23 @@
+{
+ "job": "nova-ep7-the-rumor",
+ "agent": "faraz",
+ "checked_at": "2027-01-02T00:55:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "AI cited in 142,393 planned job cuts year to date through November 2026",
+   "source": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "status": "pass"
+  },
+  {
+   "claim": "692,510 total planned job cuts January to November 2026 (142,393/692,510 is about 20.6%, about 1 in 5)",
+   "source": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "status": "pass"
+  },
+  {
+   "claim": "Hiring plans year to date 678,188",
+   "source": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "status": "pass"
+  }
+ ]
+}

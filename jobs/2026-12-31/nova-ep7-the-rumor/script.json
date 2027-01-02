@@ -1,0 +1,87 @@
+{
+ "job": "nova-ep7-the-rumor",
+ "series": "Nova and Bit",
+ "episode": 7,
+ "agent": "wren",
+ "made_at": "2027-01-02T00:55:00Z",
+ "version": 1,
+ "title": "The rumor: is AI taking the jobs?",
+ "hook": "The email said restructuring. Nova panicked.",
+ "frame0": {
+  "text": "142,393",
+  "sub": "planned US job cuts cited AI, Jan to Nov 2026"
+ },
+ "voices": {
+  "narrator": "as in Episode 1",
+  "bit": "Bit's voice",
+  "nova": "Nova's voice",
+  "coworker": "smug, casual young voice",
+  "manager": "warm, confident voice"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "The email said restructuring. The office went quiet.",
+   "screen": "142,393",
+   "t": 0.0
+  },
+  {
+   "who": "coworker",
+   "say": "I heard the AI is replacing all of us.",
+   "screen": "",
+   "t": 3.5
+  },
+  {
+   "who": "bit",
+   "say": "Here's the real number. Challenger says AI was cited in 142,393 planned US job cuts from January to November.",
+   "screen": "142,393 cuts cited AI",
+   "t": 7.0
+  },
+  {
+   "who": "bit",
+   "say": "That's about 1 in 5 of the 692,510 cuts announced.",
+   "screen": "about 1 in 5",
+   "t": 10.5
+  },
+  {
+   "who": "bit",
+   "say": "But in the same months, employers announced plans to hire 678,188 people.",
+   "screen": "678,188 planned hires",
+   "t": 14.0
+  },
+  {
+   "who": "nova",
+   "say": "So the jobs are moving, not just vanishing.",
+   "screen": "",
+   "t": 17.5
+  },
+  {
+   "who": "bit",
+   "say": "And the person who runs the agent is the one they keep.",
+   "screen": "run the agent",
+   "t": 21.0
+  },
+  {
+   "who": "narrator",
+   "say": "Then Nova's calendar lit up. Episode 8: the review.",
+   "screen": "Episode 8: the review",
+   "t": 24.5
+  }
+ ],
+ "length_s": 28.0,
+ "on_screen_source": "Challenger, Gray & Christmas, November 2026 report (US)",
+ "caption": "Episode 7: the rumor. AI was cited in 142,393 planned US job cuts from January to November 2026, about 1 in 5 of 692,510, while employers announced plans to hire 678,188 (Challenger, Gray & Christmas, Dec 3, 2026). Is your team worried?\nNova and Bit are fictional, and the visuals and voices are AI-made. Episode 8 next 👇\n#novaandbit #layoffs #ai #jobs #careeradvice #futureofwork #anime #techjobs",
+ "previously": "Episodes 1-4: ghosted, the android interview, the test, the offer. Episode 4 ended on 'Episode 5: day one'",
+ "score": {
+  "frame0": 8,
+  "hook": 9,
+  "story": 9,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 8,
+  "length": 9,
+  "global": 8,
+  "average": 8.4,
+  "pass": true
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "job": "nova-ep5-day-one",
+ "agent": "faraz",
+ "checked_at": "2027-01-02T00:55:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "23% of AI users (34% of daily users) have sent a colleague to AI before helping them",
+   "source": "https://www.surveymonkey.com/curiosity/cnbc-ai-work-survey-august-2026/",
+   "status": "pass"
+  },
+  {
+   "claim": "55% report no official AI policy",
+   "source": "https://www.surveymonkey.com/curiosity/cnbc-ai-work-survey-august-2026/",
+   "status": "pass"
+  }
+ ]
+}

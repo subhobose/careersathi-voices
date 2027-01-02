@@ -1,0 +1,87 @@
+{
+ "job": "nova-ep6-the-agent",
+ "series": "Nova and Bit",
+ "episode": 6,
+ "agent": "wren",
+ "made_at": "2027-01-02T00:55:00Z",
+ "version": 1,
+ "title": "The agent: Nova's new coworker is software",
+ "hook": "Nova's new teammate is an AI agent.",
+ "frame0": {
+  "text": "15x",
+  "sub": "growth in active Microsoft 365 agents in a year"
+ },
+ "voices": {
+  "narrator": "as in Episode 1",
+  "bit": "Bit's voice",
+  "nova": "Nova's voice",
+  "coworker": "smug, casual young voice",
+  "manager": "warm, confident voice"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "Nova's new teammate is an AI agent.",
+   "screen": "15x",
+   "t": 0.0
+  },
+  {
+   "who": "bit",
+   "say": "Microsoft says active agents in its Microsoft 365 apps grew 15 times in a year.",
+   "screen": "15x in a year",
+   "t": 3.5
+  },
+  {
+   "who": "nova",
+   "say": "So it takes my job?",
+   "screen": "",
+   "t": 7.0
+  },
+  {
+   "who": "bit",
+   "say": "In Microsoft's 2026 survey of 20,000 people who use AI at work, 66 percent said it gives them more time for high-value work.",
+   "screen": "66%",
+   "t": 10.5
+  },
+  {
+   "who": "nova",
+   "say": "So it does the boring part. I check it, and I do the hard part.",
+   "screen": "you check it",
+   "t": 14.0
+  },
+  {
+   "who": "bit",
+   "say": "Exactly. You're the one who knows when it's wrong.",
+   "screen": "",
+   "t": 17.5
+  },
+  {
+   "who": "narrator",
+   "say": "Then an email landed. Subject: restructuring.",
+   "screen": "restructuring",
+   "t": 21.0
+  },
+  {
+   "who": "narrator",
+   "say": "Episode 7: the rumor.",
+   "screen": "Episode 7: the rumor",
+   "t": 24.5
+  }
+ ],
+ "length_s": 28.0,
+ "on_screen_source": "Microsoft, 2026 Work Trend Index (20,000 AI users in 10 countries)",
+ "caption": "Episode 6: the agent. Active agents in Microsoft 365 grew 15x in a year, and 66% of 20,000 AI users surveyed say AI gives them more time for high-value work (Microsoft, 2026 Work Trend Index). Would you want an AI teammate?\nNova and Bit are fictional, and the visuals and voices are AI-made. Episode 7 next 👇\n#novaandbit #aiagents #futureofwork #ai #officelife #careeradvice #anime #techjobs",
+ "previously": "Episodes 1-4: ghosted, the android interview, the test, the offer. Episode 4 ended on 'Episode 5: day one'",
+ "score": {
+  "frame0": 8,
+  "hook": 9,
+  "story": 9,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 8,
+  "length": 9,
+  "global": 8,
+  "average": 8.4,
+  "pass": true
+ }
+}

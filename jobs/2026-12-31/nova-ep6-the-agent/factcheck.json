@@ -1,0 +1,18 @@
+{
+ "job": "nova-ep6-the-agent",
+ "agent": "faraz",
+ "checked_at": "2027-01-02T00:55:00Z",
+ "result": "pass",
+ "figures": [
+  {
+   "claim": "Active Microsoft 365 agents grew 15x year over year",
+   "source": "https://microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+   "status": "pass"
+  },
+  {
+   "claim": "66% of AI users surveyed say AI has allowed them to spend more time on high-value work (20,000 knowledge workers, 10 markets)",
+   "source": "https://microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+   "status": "pass"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "job": "nova-ep5-day-one",
+ "agent": "ada",
+ "made_at": "2027-01-02T00:55:00Z",
+ "series": "Nova and Bit",
+ "episode": 5,
+ "cast": [
+  "Nova",
+  "Bit",
+  "Coworker",
+  "Manager"
+ ],
+ "music": "tense electronic pulse, lift on the cliffhanger",
+ "cover": {
+  "text": "Day one. First question. \"Just ask AI.\"",
+  "frame_from_shot": 1
+ },
+ "style": "anime",
+ "version": 1,
+ "audience": "global by default",
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 3.5,
+   "keyframe_prompt": "a bright modern open-plan office on a first morning, Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck at a new desk with a welcome sticky note, holding a laptop, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Nova looks around nervously, smooth anime-style motion, stable character faces",
+   "on_screen": "day one",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 2,
+   "start": 3.5,
+   "end": 7.0,
+   "keyframe_prompt": "a smug coworker with messy dark hair and headphones around the neck, grey tee pointing lazily at a glowing AI chat window without looking up from his phone, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "he points without looking, Nova's eye twitches, smooth anime-style motion, stable character faces",
+   "on_screen": "",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 3,
+   "start": 7.0,
+   "end": 10.5,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms holding a sign reading 23%, a row of office workers behind all pointing at screens, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the row of workers point at once, comedic, smooth anime-style motion, stable character faces",
+   "on_screen": "23%",
+   "green_words": [
+    "23%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 4,
+   "start": 10.5,
+   "end": 14.0,
+   "keyframe_prompt": "close on Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck whispering to Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms, hand cupped, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Nova leans in to whisper, smooth anime-style motion, stable character faces",
+   "on_screen": "",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 5,
+   "start": 14.0,
+   "end": 17.5,
+   "keyframe_prompt": "Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms opening a company rulebook binder with blank pages, a sign reading 55%, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the binder flips open to blank pages, smooth anime-style motion, stable character faces",
+   "on_screen": "55% no policy",
+   "green_words": [
+    "55%"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 6,
+   "start": 17.5,
+   "end": 21.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck walking toward a glass office door, Bit, a small round friendly robot with a rounded screen face showing simple amber eyes, short antenna, stubby arms giving a thumbs-up, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "Nova takes a deep breath and walks, smooth anime-style motion, stable character faces",
+   "on_screen": "ask once",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 7,
+   "start": 21.0,
+   "end": 24.5,
+   "keyframe_prompt": "a friendly team manager in a teal blazer with short curly hair smiling at a glass desk, a small glowing robot-arm icon hologram rising from the desk, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the hologram rises and spins, smooth anime-style motion, stable character faces",
+   "on_screen": "",
+   "green_words": [],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  },
+  {
+   "n": 8,
+   "start": 24.5,
+   "end": 28.0,
+   "keyframe_prompt": "Nova, a young professional in their mid 20s with a neutral globally relatable look, navy hoodie over a white tee, headphones around the neck facing a large screen where a friendly glowing AI agent avatar appears, title card space at the top, modern Japanese anime style, clean cel shading, crisp line art, expressive faces, cinematic lighting with amber highlights, deep navy night palette, 9:16 vertical, clean empty space in the top third for captions",
+   "motion_prompt": "the agent avatar waves, dramatic zoom, smooth anime-style motion, stable character faces",
+   "on_screen": "Episode 6: the agent",
+   "green_words": [
+    "6:"
+   ],
+   "sfx": "soft whoosh on the cut",
+   "transition": "cut",
+   "negative_prompt": "photorealistic, 3D render, extra fingers, warped hands, distorted face, extra limbs, duplicate characters, text artifacts, watermark, flags, country landmarks"
+  }
+ ]
+}

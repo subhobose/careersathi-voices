@@ -1,0 +1,87 @@
+{
+ "job": "nova-ep5-day-one",
+ "series": "Nova and Bit",
+ "episode": 5,
+ "agent": "wren",
+ "made_at": "2027-01-02T00:55:00Z",
+ "version": 1,
+ "title": "Day one: just ask AI",
+ "hook": "Day one. First question. \"Just ask AI.\"",
+ "frame0": {
+  "text": "1 in 4",
+  "sub": "workers who use AI have sent a colleague to AI before helping them"
+ },
+ "voices": {
+  "narrator": "as in Episode 1",
+  "bit": "Bit's voice",
+  "nova": "Nova's voice",
+  "coworker": "smug, casual young voice",
+  "manager": "warm, confident voice"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "say": "Day one. Nova asks the first question.",
+   "screen": "day one",
+   "t": 0.0
+  },
+  {
+   "who": "coworker",
+   "say": "Have you tried asking AI?",
+   "screen": "",
+   "t": 3.5
+  },
+  {
+   "who": "bit",
+   "say": "In a CNBC and SurveyMonkey survey, 23 percent of workers who use AI have sent a colleague to AI before helping them.",
+   "screen": "23%",
+   "t": 7.0
+  },
+  {
+   "who": "nova",
+   "say": "Am I even allowed to use it here?",
+   "screen": "",
+   "t": 10.5
+  },
+  {
+   "who": "bit",
+   "say": "Good question. 55 percent say their company has no official AI policy.",
+   "screen": "55% no policy",
+   "t": 14.0
+  },
+  {
+   "who": "bit",
+   "say": "Ask your manager once, and save the answer.",
+   "screen": "ask once",
+   "t": 17.5
+  },
+  {
+   "who": "manager",
+   "say": "Yes. Use it. In fact, you'll be running one.",
+   "screen": "",
+   "t": 21.0
+  },
+  {
+   "who": "narrator",
+   "say": "Nova's first project: managing an AI agent.",
+   "screen": "Episode 6: the agent",
+   "t": 24.5
+  }
+ ],
+ "length_s": 28.0,
+ "on_screen_source": "CNBC and SurveyMonkey, Q3 2026 AI and Jobs Survey",
+ "caption": "Episode 5: day one. 23% of workers who use AI have sent a colleague to AI before helping them, and 55% say their company has no official AI policy (CNBC and SurveyMonkey, Q3 2026 AI & Jobs Survey). Has a coworker told you to just ask AI?\nNova and Bit are fictional, and the visuals and voices are AI-made. Episode 6 next 👇\n#novaandbit #officelife #ai #firstday #coworkers #careeradvice #anime #techjobs",
+ "previously": "Episodes 1-4: ghosted, the android interview, the test, the offer. Episode 4 ended on 'Episode 5: day one'",
+ "score": {
+  "frame0": 8,
+  "hook": 9,
+  "story": 9,
+  "pace": 8,
+  "payoff": 8,
+  "loop": 8,
+  "length": 9,
+  "global": 8,
+  "average": 8.4,
+  "pass": true
+ }
+}

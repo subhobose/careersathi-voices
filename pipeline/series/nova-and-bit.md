@@ -8,8 +8,13 @@ Cast: Nova (lead), Bit (coach), the android interviewer (from Ep 2), rotating co
 3. The test: catch the AI's mistake, 66% / 54% (CoderPad). Cliffhanger: the offer.
 4. The offer: ask for the AI skills premium, 62% vs 57% (PwC). Cliffhanger: Episode 5, day one, a coworker says "just ask AI".
 
+5. Day one: a coworker says "just ask AI", 23% / 55% no policy (CNBC and SurveyMonkey Q3 2026). Cliffhanger: Nova will run an AI agent.
+6. The agent: agents grew 15x, 66% say more high-value time (Microsoft Work Trend Index 2026). Cliffhanger: a "restructuring" email.
+7. The rumor: AI cited in 142,393 of 692,510 planned US cuts Jan-Nov 2026, 678,188 planned hires (Challenger, Dec 3 2026). Cliffhanger: Episode 8, the review.
+
 ## Next up (Sam checks facts fresh each night)
-5. Day one: "just ask AI" coworkers, 23% / 55% no AI policy (CNBC and SurveyMonkey Q3 2026; parked job reel-just-ask-ai-coworker has the checked figures).
-6+. Nova's first project, the entry-level bar for the next hire, layoffs and reskilling, the AI data center job of their friend Kai, the first performance review.
+8. The review: how managers judge AI skills in reviews.
+9+. Hiring Nova's replacement intern (the entry-level bar), Kai's AI data center job, a raise conversation, burnout and AI, a side project.
+Recurring cast added: the smug coworker (messy dark hair, headphones, grey tee), the manager (teal blazer, short curly hair).
 
 Append each new episode here in the evening run.
