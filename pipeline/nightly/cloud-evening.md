@@ -8,7 +8,7 @@ Repo subhobose/careersathi-voices, branch claude/project-thread-sr0c59. Read pip
 3. Faraz: open every source page today and recompute every number. A failed figure goes back to Wren (2 rounds at most), then park.
 4. Ada: 9:16 storyboard, 6 to 10 shots, global cast, cover frame. Quinn's originality rules apply.
 5. Append the 3 episodes to pipeline/series/nova-and-bit.md.
-6. Set status.json to stage 4 (Animate, owner ani, waiting) for each job that passed. Commit and push by 7:7:15 PM CT, so the 7:15 PM PC run can start.
+6. Set status.json to stage 4 (Animate, owner ani, waiting) for each job that passed. Commit and push by 6:10 PM CT (writing starts 5:47 PM), so the 6:15 PM PC run can start.
 6. Office board (CareerSaathi agent office page, if the db tool is available): agents and jobs with real times from `date -u`.
 
 Rules: free tools only; nothing spends money or goes past a free limit. Post, schedule or draft nothing in Buffer in this run. Parked jobs are listed in a short note at jobs/<today>/parked.md.

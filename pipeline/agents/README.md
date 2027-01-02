@@ -63,8 +63,9 @@ against the 3 closest library videos. Quinn's final look is a fresh session that
 - 2026-12-31: 3 new Reels a day on Instagram (user: "Start at 3"). YouTube is long-form only, no Shorts (user: "Actually for yt let's do long form only"); long-form cadence proposed at 2 a week, waiting for the user.
 - 2026-12-31: all posting through Buffer, both platforms.
 - 2026-12-31: anime look, story-first, global by default.
-- 2026-12-31: PC can stay on 7:15 PM-6 AM (user: "Yes, it can"). Scheduled task and sleep settings still need the user's yes in phase 5.
+- 2026-12-31: PC can stay on 10 PM-6 AM (user: "Yes, it can"). Scheduled task and sleep settings still need the user's yes in phase 5.
 - 2026-12-31: posting slots, Dallas time: Instagram 8:30 AM, 12:30 PM, 7:00 PM (user: "sure"); YouTube long-form at 7:00 PM on its days, at least 24 h after the last YouTube post; Sam reviews after week 1. Pablo drafts into these slots; scheduling waits for the morning yes.
 
 ## Office board (user 2026-12-31: "make sure it updates often without my approval")
 Writing to the CareerSaathi agent office page needs no approval. Every agent writes its desk (agents/<id>: state, doing, job, progress, updatedAt from `date -u`) whenever its state changes and at least every 5 minutes while working, and adds one event (events/<id>, with "at" as an ISO UTC time) for each finished step, send-back or park. Jobs move on the board (jobs/<id>: stage, note, updatedAt) at every stage change. Never write guessed or future times.
+- 2027-01-02: writing routine moved to 5:47 PM CT (user: "Move to 5:47 PM"); PC task to 6:15 PM, Reels done by about 8:30 PM, nothing after 11:30 PM.
