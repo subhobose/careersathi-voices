@@ -1,0 +1,32 @@
+AI model page samples, round 2 - timings
+Set A = face of round 1 shot 1 (1_emerald_rooftop). Set B = face of round 1 shot 3 (3_black_anarkali_night).
+Model: RealVisXL_V5.0_Lightning_fp16.safetensors (already on disk from round 1)
+Face lock: IP-Adapter FaceID Plus v2 for SDXL, in a separate ComfyUI on this PC
+Settings: 832x1216, 5 steps, CFG 1.5, DPM++ SDE Karras, RTX 5070 Ti
+
+New downloads: 4.68 GB in 112.4 s (about 1 min 52 s)
+  ip-adapter-faceid-plusv2_sdxl.bin                   1.49 GB   39.1 s
+  ip-adapter-faceid-plusv2_sdxl_lora.safetensors      0.37 GB   10.1 s
+  CLIP-ViT-H-14 image encoder                         2.53 GB   56.3 s
+  InsightFace buffalo_l                               0.29 GB    6.9 s
+  (Python packages for the face lock were installed separately and not timed.)
+Licence: the FaceID adapter and the InsightFace face models are released for non-commercial research use only.
+
+Seconds per image (base render of the chosen take). Face match = ArcFace similarity to the set's reference face (1.00 = identical embedding).
+Set A
+  1_emerald_rooftop        seed 34   2.64 s   face match 0.70   touch-ups: nose stud
+  2_chikankari_street      seed 23   2.62 s   face match 0.64   touch-ups: nose stud
+  3_black_anarkali_night   seed 34   2.62 s   face match 0.72   touch-ups: nose stud, hands redrawn
+  4_mirrorwork_twirl       seed 42   2.58 s   face match 0.61   touch-ups: nose stud, skirt embroidery
+  5_ivory_headshot         seed 24   2.63 s   face match 0.64   touch-ups: nose stud, reframed to a headshot, skin evened out
+  6_pastel_chai            seed 24   2.64 s   face match 0.62   touch-ups: nose stud, one hand redrawn
+Set B
+  1_emerald_rooftop        seed 34   2.64 s   face match 0.66   touch-ups: nose stud, one hand redrawn
+  2_chikankari_street      seed 23   2.62 s   face match 0.75   touch-ups: nose stud
+  3_black_anarkali_night   seed 34   2.64 s   face match 0.73   touch-ups: nose stud, hands redrawn
+  4_mirrorwork_twirl       seed 42   2.57 s   face match 0.68   touch-ups: nose stud, skirt embroidery
+  5_ivory_headshot         seed 24   2.64 s   face match 0.65   touch-ups: nose stud, reframed to a headshot, skin evened out, forehead dot removed
+  6_pastel_chai            seed 24   2.62 s   face match 0.73   touch-ups: nose stud, forehead dot removed
+
+192 takes rendered in total, median 2.63 s. The very first took 10.42 s because it included loading the models.
+Touch-up time was not measured separately.
