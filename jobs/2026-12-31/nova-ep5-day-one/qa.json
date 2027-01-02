@@ -1,0 +1,50 @@
+{
+ "job": "nova-ep5-day-one",
+ "agent": "quinn",
+ "checked_at": "2027-01-02T03:19:45Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 26.33,
+  "loudness_lufs": -14.1,
+  "peak_dbfs": -4.7
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and 18 frames of the final video",
+  "captions_readable_on_phone": "checked at 256 px wide",
+  "spoken_lines_match_script": "98% word match in an automatic transcript of the final mix; the only difference is that it writes SurveyMonkey as two words",
+  "numbers_match_script_and_factcheck": true
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [
+  {
+   "shot": 1,
+   "what": "clip",
+   "why": "Nova's eyes came out grey-green, so they were recoloured to her hazel and the clip was rendered again"
+  },
+  {
+   "shot": 5,
+   "what": "edit",
+   "why": "Bit's eyes smeared for a moment near the end, so only the clean first part plays, forward then back"
+  }
+ ],
+ "known_small_flaws": [
+  "frame 0 says 'Nearly 1 in 4' where the script's frame0 text says '1 in 4', because the source figure is 23%",
+  "26.3 s instead of the planned 28 s, to keep every line at its natural pace",
+  "the coworker wears his headphones on his ears, as in Episode 4, not around his neck as in the storyboard",
+  "shot 3 plays slower than real time, because its spoken line is long",
+  "Nova's notebook disappears during shot 6"
+ ],
+ "render": {
+  "drawings": 23,
+  "clips": 9,
+  "clip_minutes_including_queue_time": 25
+ }
+}
