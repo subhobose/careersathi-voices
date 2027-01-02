@@ -1,0 +1,39 @@
+{
+ "job": "nova-ep6-the-agent",
+ "agent": "quinn",
+ "checked_at": "2027-01-02T03:35:59Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 28.55,
+  "loudness_lufs": -14.1,
+  "peak_dbfs": -4.6
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and 18 frames of the final video",
+  "captions_readable_on_phone": "checked at 256 px wide",
+  "spoken_lines_match_script": "100% word match in an automatic transcript of the final mix",
+  "numbers_match_script_and_factcheck": true
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [],
+ "known_small_flaws": [
+  "shots 2 and 4 play slower than real time, because their spoken lines are long",
+  "the coworker and the manager are in the cast list but in none of this episode's 8 shots, so they do not appear",
+  "in shot 4 the papers rise off the stack beside a blank monitor; the agent is not on that screen",
+  "the word restructuring is shown on the email card, not as a title",
+  "Nova's headphones are missing in shots 4 and 6 and on her ears in shots 5 and 8"
+ ],
+ "render": {
+  "drawings": 23,
+  "clips": 8,
+  "clip_minutes_including_queue_time": 24
+ }
+}

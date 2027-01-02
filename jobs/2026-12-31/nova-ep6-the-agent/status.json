@@ -1,11 +1,11 @@
 {
- "stage": 4,
- "stage_name": "Animate",
- "owner": "ani",
- "state": "waiting",
- "updated_at": "2027-01-02T00:55:00Z",
+ "stage": 7,
+ "stage_name": "QA",
+ "owner": "quinn",
+ "state": "done",
+ "updated_at": "2027-01-02T03:35:59Z",
  "rounds": 0,
- "note": "rendering now in the daytime PC session; the 10 PM night run skips claimed jobs",
+ "note": "passed QA on the PC; ready for the Buffer draft; nothing scheduled",
  "claimed_by": "daytime PC session (user: run it now)",
  "claimed_at": "2027-01-02T00:53:00Z"
 }
