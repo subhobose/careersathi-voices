@@ -5,5 +5,7 @@
  "state": "waiting",
  "updated_at": "2027-01-02T00:55:00Z",
  "rounds": 0,
- "note": "Episode 6 for Jan 2; 10 PM night run"
+ "note": "rendering now in the daytime PC session; the 10 PM night run skips claimed jobs",
+ "claimed_by": "daytime PC session (user: run it now)",
+ "claimed_at": "2027-01-02T00:53:00Z"
 }
