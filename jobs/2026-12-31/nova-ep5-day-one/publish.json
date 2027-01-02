@@ -1,0 +1,13 @@
+{
+ "job": "nova-ep5-day-one",
+ "agent": "pablo",
+ "platform": "instagram",
+ "channel": "6b0f66f18541f09ecb13bc28",
+ "buffer_post_id": "6b38ea596f411e80c709ef39",
+ "asset_id": "6b38ea47be60e2654bc62149",
+ "status": "draft",
+ "planned_slot": "2027-01-02T08:30:00-06:00",
+ "scheduled": false,
+ "created_at": "2027-01-02T12:15:30Z",
+ "morning_review": "pass (fresh-eyes frame check)"
+}

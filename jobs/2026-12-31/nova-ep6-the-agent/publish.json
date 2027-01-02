@@ -1,0 +1,13 @@
+{
+ "job": "nova-ep6-the-agent",
+ "agent": "pablo",
+ "platform": "instagram",
+ "channel": "6b0f66f18541f09ecb13bc28",
+ "buffer_post_id": "6b38ea5a85d68a419cc474a7",
+ "asset_id": "6b38ea494d8747557a1ddce4",
+ "status": "draft",
+ "planned_slot": "2027-01-02T12:30:00-06:00",
+ "scheduled": false,
+ "created_at": "2027-01-02T12:15:30Z",
+ "morning_review": "pass (fresh-eyes frame check)"
+}
