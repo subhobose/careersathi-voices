@@ -1,0 +1,18 @@
+AI model page, test Reel clips, 2027-01-01
+Model: Wan 2.2 14B image-to-video (free, local, RTX 5070 Ti). LTX-Video was not installed on this PC.
+Each clip: about 5 s, 1080x1920, no sound. Rendered at 720x1280 and 16 fps, then scaled up and smoothed to 32 fps.
+
+Seconds to render each finished clip
+4_mirrorwork_twirl        291
+1_emerald_rooftop         291
+6_pastel_chai             291
+3_black_anarkali_night    291
+
+Seconds including dropped takes
+4_mirrorwork_twirl       1164  (4 takes: two grew extra arms, one was a skirt sway with no twirl)
+1_emerald_rooftop         291  (1 take)
+6_pastel_chai             582  (2 takes, neither shows steam)
+3_black_anarkali_night    291  (1 take)
+
+Scaling and smoothing adds about 10 to 20 seconds per clip.
+4_mirrorwork_twirl is not smoothed: smoothing smeared her hands in the fast spin, so it shows only real frames (16 a second).
