@@ -1,0 +1,44 @@
+{
+ "job": "nova-ep7-the-rumor",
+ "agent": "quinn",
+ "checked_at": "2027-01-02T04:14:21Z",
+ "result": "pass",
+ "video": {
+  "size": "1080x1920",
+  "fps": 30,
+  "duration_s": 33.8,
+  "loudness_lufs": -14.1,
+  "peak_dbfs": -4.7
+ },
+ "passed": {
+  "number_readable_on_frame_0": true,
+  "hook_starts_at_0s": true,
+  "payoff_in_last_3s": true,
+  "no_warped_hands_or_faces": "checked on 6 frames per clip and 18 frames of the final video",
+  "captions_readable_on_phone": "checked at 256 px wide",
+  "spoken_lines_match_script": "92.5% word match in an automatic transcript of the final mix. All numbers heard correctly. Differences: cited/sighted, 1 in 5 written as one in five, 'but in' heard as 'within', 'Then Nova's' heard as 'the Novus'; each voice line on its own was heard correctly",
+  "numbers_match_script_and_factcheck": true
+ },
+ "not_checked": [
+  "how the voice, music and effects sound to a person",
+  "every single frame"
+ ],
+ "redone": [
+  "shot 2: the coworker's hand and expression drifted",
+  "shot 4: Bit jumped and grew a mouth",
+  "shot 5: Bit's face warped in a jump",
+  "shot 8: Nova's face turned solid red"
+ ],
+ "known_small_flaws": [
+  "shots 3, 4 and 5 play slower than real time, because their spoken lines are long",
+  "shots 3 and 5 play part of their clip forward and then backward",
+  "in shot 3 a ceiling light passes behind the small text",
+  "Nova's headphones are on her neck in shots 1 and 6, on her ears in shot 8 and missing in shot 7",
+  "the coworker wears his headphones on his ears, as in Episode 4"
+ ],
+ "render": {
+  "drawings": 30,
+  "clips": 12,
+  "clip_minutes_including_queue_time": 38
+ }
+}
